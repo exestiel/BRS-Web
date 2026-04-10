@@ -1,0 +1,22 @@
+[15-Jul-2024 08:12:14 UTC] PHP Fatal error:  Uncaught TypeError: call_user_func(): Argument #1 ($callback) must be a valid callback, non-static method Sydney_Header::logo() cannot be called statically in /home/pnv2zfnq9mth/public_html/test/wp-includes/customize/class-wp-customize-partial.php:222
+Stack trace:
+#0 /home/pnv2zfnq9mth/public_html/test/wp-includes/customize/class-wp-customize-selective-refresh.php(372): WP_Customize_Partial->render()
+#1 /home/pnv2zfnq9mth/public_html/test/wp-includes/class-wp-hook.php(324): WP_Customize_Selective_Refresh->handle_render_partials_request()
+#2 /home/pnv2zfnq9mth/public_html/test/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#3 /home/pnv2zfnq9mth/public_html/test/wp-includes/plugin.php(517): WP_Hook->do_action()
+#4 /home/pnv2zfnq9mth/public_html/test/wp-includes/template-loader.php(13): do_action()
+#5 /home/pnv2zfnq9mth/public_html/test/wp-blog-header.php(19): require_once('/home/pnv2zfnq9...')
+#6 /home/pnv2zfnq9mth/public_html/test/index.php(17): require('/home/pnv2zfnq9...')
+#7 {main}
+  thrown in /home/pnv2zfnq9mth/public_html/test/wp-includes/customize/class-wp-customize-partial.php on line 222
+[16-Jul-2024 05:16:19 UTC] Cron reschedule event error for hook: elementor_1_elementor_updater_cron, Error code: invalid_schedule, Error message: Event schedule does not exist., Data: {"schedule":"elementor_1_elementor_updater_cron_interval","args":[],"interval":300}
+[25-Jul-2024 11:16:17 UTC] Cron reschedule event error for hook: elementor_1_elementor_updater_cron, Error code: invalid_schedule, Error message: Event schedule does not exist., Data: {"schedule":"elementor_1_elementor_updater_cron_interval","args":[],"interval":300}
+[13-Sep-2024 17:16:37 UTC] Cron reschedule event error for hook: elementor_1_elementor_updater_cron, Error code: invalid_schedule, Error message: Event schedule does not exist., Data: {"schedule":"elementor_1_elementor_updater_cron_interval","args":[],"interval":300}
+[14-Sep-2024 11:16:03 UTC] Cron reschedule event error for hook: elementor_1_elementor_updater_cron, Error code: invalid_schedule, Error message: Event schedule does not exist., Data: {"schedule":"elementor_1_elementor_updater_cron_interval","args":[],"interval":300}
+[19-Sep-2024 11:16:33 UTC] Cron reschedule event error for hook: elementor_1_elementor_updater_cron, Error code: invalid_schedule, Error message: Event schedule does not exist., Data: {"schedule":"elementor_1_elementor_updater_cron_interval","args":[],"interval":300}
+[17-Oct-2024 14:32:43 UTC] Cron reschedule event error for hook: elementor_1_elementor_updater_cron, Error code: invalid_schedule, Error message: Event schedule does not exist., Data: {"schedule":"elementor_1_elementor_updater_cron_interval","args":[],"interval":300}
+[01-Nov-2024 14:32:53 UTC] Cron reschedule event error for hook: elementor_1_elementor_updater_cron, Error code: invalid_schedule, Error message: Event schedule does not exist., Data: {"schedule":"elementor_1_elementor_updater_cron_interval","args":[],"interval":300}
+[04-Nov-2024 14:32:53 UTC] Cron reschedule event error for hook: elementor_1_elementor_updater_cron, Error code: invalid_schedule, Error message: Event schedule does not exist., Data: {"schedule":"elementor_1_elementor_updater_cron_interval","args":[],"interval":300}
+[20-Nov-2024 14:32:34 UTC] Cron reschedule event error for hook: elementor_1_elementor_updater_cron, Error code: invalid_schedule, Error message: Event schedule does not exist., Data: {"schedule":"elementor_1_elementor_updater_cron_interval","args":[],"interval":300}
+[21-Nov-2024 19:33:03 UTC] Cron reschedule event error for hook: elementor_1_elementor_updater_cron, Error code: invalid_schedule, Error message: Event schedule does not exist., Data: {"schedule":"elementor_1_elementor_updater_cron_interval","args":[],"interval":300}
+[13-Feb-2025 05:29:09 UTC] Cron reschedule event error for hook: wp_privacy_delete_old_export_files, Error code: could_not_set, Error message: The cron event list could not be saved., Data: {"schedule":"hourly","args":[],"interval":3600}

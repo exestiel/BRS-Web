@@ -1,0 +1,1853 @@
+<manifest alg="2" build="2018.1.1.386" opt="true" iceEnabled="true" iceMarkupVersion="2" iceEnabledOptions="link,responsive,cachebuster,textStyling" exportTarget="other" domain="50.62.141.182" resolutions="1x" timestamp="1618949267406">
+  <folder name="css">
+    <file name="site_global.css" crc="145116059"/>
+    <file name="master_a-master.css" crc="333992561" ref="clover:about:services:bars:restaurant-pos:at-your-service:cafe:facial-recognitio-fr700:cash-drawerstills:frozen-yogurt:food-trucks:scales:paperink-ribbons:stretched-thin:lathem:rapidprint:scanners:tabby:quiet-print:age-verification:sam4s-cash-registers:time-clocks:sam4s-touch-screen-terminals:focus-pos-systems:comcash-systems:retail-pos:acroprint:text-insertion:pcpoll:digital-signage:barcode-printers:ncc-pos:ct74:ipad-pos:hisense-tablets:quest-tablets:customer-displays:kitchen-video:android:index:timestamps:used"/>
+    <file name="master_b-master.css" crc="295957406" ref="contact-us"/>
+    <file name="clover.css" crc="4138122319" ref="clover"/>
+    <file name="iefonts_clover.css" crc="364947968" ref="clover"/>
+    <file name="about.css" crc="476578955" ref="about"/>
+    <file name="iefonts_about.css" crc="4232540199" ref="about"/>
+    <file name="services.css" crc="87477596" ref="services"/>
+    <file name="iefonts_services.css" crc="40504947" ref="services"/>
+    <file name="bars.css" crc="4060171249" ref="bars"/>
+    <file name="iefonts_bars.css" crc="3919383359" ref="bars"/>
+    <file name="contact-us.css" crc="4273300193" ref="contact-us"/>
+    <file name="iefonts_contact-us.css" crc="3919500824" ref="contact-us"/>
+    <file name="restaurant-pos.css" crc="151012171" ref="restaurant-pos"/>
+    <file name="iefonts_restaurant-pos.css" crc="4120428611" ref="restaurant-pos"/>
+    <file name="at-your-service.css" crc="316582226" ref="at-your-service"/>
+    <file name="iefonts_at-your-service.css" crc="498290566" ref="at-your-service"/>
+    <file name="cafe.css" crc="3861704391" ref="cafe"/>
+    <file name="iefonts_cafe.css" crc="3856556854" ref="cafe"/>
+    <file name="facial-recognitio-fr700.css" crc="3894153328" ref="facial-recognitio-fr700"/>
+    <file name="iefonts_facial-recognitio-fr700.css" crc="3768851676" ref="facial-recognitio-fr700"/>
+    <file name="cash-drawerstills.css" crc="4180275189" ref="cash-drawerstills"/>
+    <file name="iefonts_cash-drawerstills.css" crc="97577682" ref="cash-drawerstills"/>
+    <file name="frozen-yogurt.css" crc="282250806" ref="frozen-yogurt"/>
+    <file name="iefonts_frozen-yogurt.css" crc="153379613" ref="frozen-yogurt"/>
+    <file name="food-trucks.css" crc="88204889" ref="food-trucks"/>
+    <file name="iefonts_food-trucks.css" crc="4097764411" ref="food-trucks"/>
+    <file name="scales.css" crc="4188699761" ref="scales"/>
+    <file name="iefonts_scales.css" crc="49362663" ref="scales"/>
+    <file name="paperink-ribbons.css" crc="4027104709" ref="paperink-ribbons"/>
+    <file name="iefonts_paperink-ribbons.css" crc="4146155566" ref="paperink-ribbons"/>
+    <file name="stretched-thin.css" crc="3919487827" ref="stretched-thin"/>
+    <file name="iefonts_stretched-thin.css" crc="415558672" ref="stretched-thin"/>
+    <file name="lathem.css" crc="11736693" ref="lathem"/>
+    <file name="iefonts_lathem.css" crc="10628835" ref="lathem"/>
+    <file name="rapidprint.css" crc="3776285013" ref="rapidprint"/>
+    <file name="iefonts_rapidprint.css" crc="4225153263" ref="rapidprint"/>
+    <file name="scanners.css" crc="246515060" ref="scanners"/>
+    <file name="iefonts_scanners.css" crc="39744437" ref="scanners"/>
+    <file name="tabby.css" crc="230560734" ref="tabby"/>
+    <file name="iefonts_tabby.css" crc="3794795310" ref="tabby"/>
+    <file name="quiet-print.css" crc="4146415726" ref="quiet-print"/>
+    <file name="iefonts_quiet-print.css" crc="442499371" ref="quiet-print"/>
+    <file name="age-verification.css" crc="4260890981" ref="age-verification"/>
+    <file name="iefonts_age-verification.css" crc="3790166940" ref="age-verification"/>
+    <file name="sam4s-cash-registers.css" crc="99004178" ref="sam4s-cash-registers"/>
+    <file name="iefonts_sam4s-cash-registers.css" crc="54502748" ref="sam4s-cash-registers"/>
+    <file name="time-clocks.css" crc="96959921" ref="time-clocks"/>
+    <file name="iefonts_time-clocks.css" crc="4109111534" ref="time-clocks"/>
+    <file name="sam4s-touch-screen-terminals.css" crc="4147089239" ref="sam4s-touch-screen-terminals"/>
+    <file name="iefonts_sam4s-touch-screen-terminals.css" crc="4110431683" ref="sam4s-touch-screen-terminals"/>
+    <file name="focus-pos-systems.css" crc="3802473466" ref="focus-pos-systems"/>
+    <file name="iefonts_focus-pos-systems.css" crc="4268398916" ref="focus-pos-systems"/>
+    <file name="comcash-systems.css" crc="3928097115" ref="comcash-systems"/>
+    <file name="iefonts_comcash-systems.css" crc="129613249" ref="comcash-systems"/>
+    <file name="retail-pos.css" crc="438163642" ref="retail-pos"/>
+    <file name="iefonts_retail-pos.css" crc="359163055" ref="retail-pos"/>
+    <file name="acroprint.css" crc="4294726923" ref="acroprint"/>
+    <file name="iefonts_acroprint.css" crc="388126649" ref="acroprint"/>
+    <file name="text-insertion.css" crc="4141854669" ref="text-insertion"/>
+    <file name="iefonts_text-insertion.css" crc="324224514" ref="text-insertion"/>
+    <file name="pcpoll.css" crc="3815779906" ref="pcpoll"/>
+    <file name="iefonts_pcpoll.css" crc="4232540199" ref="pcpoll"/>
+    <file name="digital-signage.css" crc="4065029021" ref="digital-signage"/>
+    <file name="iefonts_digital-signage.css" crc="430050912" ref="digital-signage"/>
+    <file name="barcode-printers.css" crc="4108569885" ref="barcode-printers"/>
+    <file name="iefonts_barcode-printers.css" crc="126415191" ref="barcode-printers"/>
+    <file name="ncc-pos.css" crc="31253860" ref="ncc-pos"/>
+    <file name="iefonts_ncc-pos.css" crc="4168281938" ref="ncc-pos"/>
+    <file name="ct74.css" crc="4077854234" ref="ct74"/>
+    <file name="iefonts_ct74.css" crc="4232540199" ref="ct74"/>
+    <file name="ipad-pos.css" crc="420205519" ref="ipad-pos"/>
+    <file name="iefonts_ipad-pos.css" crc="3984474208" ref="ipad-pos"/>
+    <file name="hisense-tablets.css" crc="222595553" ref="hisense-tablets"/>
+    <file name="iefonts_hisense-tablets.css" crc="4141560469" ref="hisense-tablets"/>
+    <file name="quest-tablets.css" crc="332611249" ref="quest-tablets"/>
+    <file name="iefonts_quest-tablets.css" crc="3777996816" ref="quest-tablets"/>
+    <file name="customer-displays.css" crc="348422681" ref="customer-displays"/>
+    <file name="iefonts_customer-displays.css" crc="4262446627" ref="customer-displays"/>
+    <file name="kitchen-video.css" crc="4024137815" ref="kitchen-video"/>
+    <file name="iefonts_kitchen-video.css" crc="3916758221" ref="kitchen-video"/>
+    <file name="android.css" crc="3853306976" ref="android"/>
+    <file name="iefonts_android.css" crc="4232540199" ref="android"/>
+    <file name="index.css" crc="353781915" ref="index"/>
+    <file name="iefonts_index.css" crc="387104779" ref="index"/>
+    <file name="timestamps.css" crc="206784843" ref="timestamps"/>
+    <file name="iefonts_timestamps.css" crc="452974204" ref="timestamps"/>
+    <file name="used.css" crc="386131800" ref="used"/>
+    <file name="iefonts_used.css" crc="82420187" ref="used"/>
+  </folder>
+  <folder name="assets">
+    <file name="brsbrochure_er265.pdf" crc="4097711172" seo="true" mt="1433189138000"/>
+    <file name="brsbrochure_er-5200m_5240m.pdf" crc="400453916" seo="true" mt="1433187808000"/>
+    <file name="brsbrochure-sps-500_series.pdf" crc="27189119" seo="true" mt="1433189540000"/>
+    <file name="brsdsv4.pdf" crc="4164308807" seo="true" mt="1437003051000"/>
+    <file name="brsdsv8.pdf" crc="472299664" seo="true" mt="1441213473000"/>
+    <file name="dt2x_dt4x_browbrs.pdf" crc="58114504" seo="true" mt="1444694201000"/>
+    <file name="brochure_hm518.pdf" crc="4196735402" seo="true" mt="1460570942000"/>
+    <file name="fr700.pdf" crc="3965086522" seo="true" mt="1464732538000"/>
+    <file name="brochure_titan-160.pdf" crc="394000867" seo="true" mt="1467930965000"/>
+    <file name="brochure_epad.pdf" crc="4032215535" seo="true" mt="1468016770000"/>
+    <file name="brochure_epad2.pdf" crc="4032215535" seo="true" mt="1468016770000"/>
+    <file name="brochure_er180u.pdf" crc="519682493" seo="true" mt="1470077425000"/>
+    <file name="brochure_er180u2.pdf" crc="519682493" seo="true" mt="1470077425000"/>
+    <file name="lt5000-brochure.pdf" crc="3936712017" seo="true" mt="1475195264000"/>
+    <file name="brochure_hm388.pdf" crc="4269437019" seo="true" mt="1483985926000"/>
+    <file name="brochure_code_reader-5000_age_virification_page_1.jpg" crc="249039064" seo="true" mt="1509475948000"/>
+    <file name="tqplus-faceverify-brochure.pdf" crc="3844792533" seo="true" mt="1521747568000"/>
+    <file name="vsiprov2.pdf" crc="4280596562" seo="true" mt="1521763608000"/>
+    <file name="brochure_sap-530.pdf" crc="137371110" seo="true" mt="1537399598000"/>
+    <file name="brochure_sap-4800ii.pdf" crc="328570860" seo="true" mt="1537465192000"/>
+    <file name="brochure_sap-6600.pdf" crc="261837246" seo="true" mt="1537400418000"/>
+    <file name="brochure_titan-360.pdf" crc="4285144273" seo="true" mt="1573155268000"/>
+    <file name="brochure_er-180unew.pdf" crc="421700454" seo="true" mt="1573155025000"/>
+    <file name="brochure_sap-530new.pdf" crc="4189890826" seo="true" mt="1573157212000"/>
+    <file name="brochure_sap-4800iinew.pdf" crc="453722098" seo="true" mt="1573157407000"/>
+    <file name="brochure_sap-6600new.pdf" crc="4127033090" seo="true" mt="1573155614000"/>
+    <file name="brochure_forza-1500-1600.pdf" crc="67885889" seo="true" mt="1578594999000"/>
+  </folder>
+  <folder name="scripts">
+    <file name="jquery-1.8.3.min.js" crc="209076791" ref="phone>index:phone>about:phone>services:phone>restaurant-pos:phone>retail-pos:phone>focus-pos-systems:phone>comcash-systems:phone>sam4s-touch-screen-terminals:phone>sam4s-cash-registers:phone>tabby:phone>scanners:phone>paperink-ribbons:phone>scales:phone>cash-drawerstills:phone>facial-recognitio-fr700:phone>contact-us:phone>products:phone>digital-signage:phone>barcode-printers:phone>ncc-pos:phone>ipad-pos:phone>hisense-tablets:phone>quest-tablets:phone>kitchen-video:phone>customer-displays:phone>used:phone>timestamps:phone>clover:phone>at-your-service:phone>bars:phone>cafe:phone>food-trucks:phone>frozen-yogurt:phone>stretched-thin:phone>lathem:phone>rapidprint:phone>quiet-print:phone>age-verification:phone>time-clocks:phone>acroprint:phone>text-insertion:phone>pcpoll:phone>android:phone>ct74:tablet>index:tablet>about:tablet>services:tablet>restaurant-pos:tablet>retail-pos:tablet>focus-pos-systems:tablet>comcash-systems:tablet>sam4s-touch-screen-terminals:tablet>sam4s-cash-registers:tablet>tabby:tablet>scanners:tablet>paperink-ribbons:tablet>scales:tablet>cash-drawerstills:tablet>facial-recognitio-fr700:tablet>contact-us:tablet>digital-signage:tablet>barcode-printers:tablet>ncc-pos:tablet>ipad-pos:tablet>hisense-tablets:tablet>quest-tablets:tablet>customer-displays:tablet>kitchen-video:tablet>used:tablet>timestamps:tablet>clover:tablet>at-your-service:tablet>bars:tablet>cafe:tablet>food-trucks:tablet>frozen-yogurt:tablet>stretched-thin:tablet>lathem:tablet>rapidprint:tablet>quiet-print:tablet>age-verification:tablet>time-clocks:tablet>acroprint:tablet>text-insertion:tablet>pcpoll:tablet>android:tablet>ct74:index:about:services:contact-us:restaurant-pos:facial-recognitio-fr700:cash-drawerstills:scales:paperink-ribbons:scanners:tabby:sam4s-cash-registers:sam4s-touch-screen-terminals:comcash-systems:focus-pos-systems:retail-pos:digital-signage:barcode-printers:ncc-pos:ipad-pos:hisense-tablets:quest-tablets:customer-displays:kitchen-video:timestamps:used:clover:at-your-service:bars:cafe:food-trucks:frozen-yogurt:stretched-thin:lathem:rapidprint:quiet-print:age-verification:time-clocks:acroprint:text-insertion:pcpoll:android:ct74"/>
+    <file name="museutils.js" crc="3939489907" ref="phone>index:phone>about:phone>services:phone>restaurant-pos:phone>retail-pos:phone>focus-pos-systems:phone>comcash-systems:phone>sam4s-touch-screen-terminals:phone>sam4s-cash-registers:phone>tabby:phone>scanners:phone>paperink-ribbons:phone>scales:phone>cash-drawerstills:phone>facial-recognitio-fr700:phone>contact-us:phone>products:phone>digital-signage:phone>barcode-printers:phone>ncc-pos:phone>ipad-pos:phone>hisense-tablets:phone>quest-tablets:phone>kitchen-video:phone>customer-displays:phone>used:phone>timestamps:phone>clover:phone>at-your-service:phone>bars:phone>cafe:phone>food-trucks:phone>frozen-yogurt:phone>stretched-thin:phone>lathem:phone>rapidprint:phone>quiet-print:phone>age-verification:phone>time-clocks:phone>acroprint:phone>text-insertion:phone>pcpoll:phone>android:phone>ct74:tablet>index:tablet>about:tablet>services:tablet>restaurant-pos:tablet>retail-pos:tablet>focus-pos-systems:tablet>comcash-systems:tablet>sam4s-touch-screen-terminals:tablet>sam4s-cash-registers:tablet>tabby:tablet>scanners:tablet>paperink-ribbons:tablet>scales:tablet>cash-drawerstills:tablet>facial-recognitio-fr700:tablet>contact-us:tablet>digital-signage:tablet>barcode-printers:tablet>ncc-pos:tablet>ipad-pos:tablet>hisense-tablets:tablet>quest-tablets:tablet>customer-displays:tablet>kitchen-video:tablet>used:tablet>timestamps:tablet>clover:tablet>at-your-service:tablet>bars:tablet>cafe:tablet>food-trucks:tablet>frozen-yogurt:tablet>stretched-thin:tablet>lathem:tablet>rapidprint:tablet>quiet-print:tablet>age-verification:tablet>time-clocks:tablet>acroprint:tablet>text-insertion:tablet>pcpoll:tablet>android:tablet>ct74:index:about:services:contact-us:restaurant-pos:facial-recognitio-fr700:cash-drawerstills:scales:paperink-ribbons:scanners:tabby:sam4s-cash-registers:sam4s-touch-screen-terminals:comcash-systems:focus-pos-systems:retail-pos:digital-signage:barcode-printers:ncc-pos:ipad-pos:hisense-tablets:quest-tablets:customer-displays:kitchen-video:timestamps:used:clover:at-your-service:bars:cafe:food-trucks:frozen-yogurt:stretched-thin:lathem:rapidprint:quiet-print:age-verification:time-clocks:acroprint:text-insertion:pcpoll:android:ct74"/>
+    <file name="whatinput.js" crc="86476730" ref="phone>index:phone>about:phone>services:phone>restaurant-pos:phone>retail-pos:phone>focus-pos-systems:phone>comcash-systems:phone>sam4s-touch-screen-terminals:phone>sam4s-cash-registers:phone>tabby:phone>scanners:phone>paperink-ribbons:phone>scales:phone>cash-drawerstills:phone>facial-recognitio-fr700:phone>contact-us:phone>products:phone>digital-signage:phone>barcode-printers:phone>ncc-pos:phone>ipad-pos:phone>hisense-tablets:phone>quest-tablets:phone>kitchen-video:phone>customer-displays:phone>used:phone>timestamps:phone>clover:phone>at-your-service:phone>bars:phone>cafe:phone>food-trucks:phone>frozen-yogurt:phone>stretched-thin:phone>lathem:phone>rapidprint:phone>quiet-print:phone>age-verification:phone>time-clocks:phone>acroprint:phone>text-insertion:phone>pcpoll:phone>android:phone>ct74:tablet>index:tablet>about:tablet>services:tablet>restaurant-pos:tablet>retail-pos:tablet>focus-pos-systems:tablet>comcash-systems:tablet>sam4s-touch-screen-terminals:tablet>sam4s-cash-registers:tablet>tabby:tablet>scanners:tablet>paperink-ribbons:tablet>scales:tablet>cash-drawerstills:tablet>facial-recognitio-fr700:tablet>contact-us:tablet>digital-signage:tablet>barcode-printers:tablet>ncc-pos:tablet>ipad-pos:tablet>hisense-tablets:tablet>quest-tablets:tablet>customer-displays:tablet>kitchen-video:tablet>used:tablet>timestamps:tablet>clover:tablet>at-your-service:tablet>bars:tablet>cafe:tablet>food-trucks:tablet>frozen-yogurt:tablet>stretched-thin:tablet>lathem:tablet>rapidprint:tablet>quiet-print:tablet>age-verification:tablet>time-clocks:tablet>acroprint:tablet>text-insertion:tablet>pcpoll:tablet>android:tablet>ct74:index:about:services:contact-us:restaurant-pos:facial-recognitio-fr700:cash-drawerstills:scales:paperink-ribbons:scanners:tabby:sam4s-cash-registers:sam4s-touch-screen-terminals:comcash-systems:focus-pos-systems:retail-pos:digital-signage:barcode-printers:ncc-pos:ipad-pos:hisense-tablets:quest-tablets:customer-displays:kitchen-video:timestamps:used:clover:at-your-service:bars:cafe:food-trucks:frozen-yogurt:stretched-thin:lathem:rapidprint:quiet-print:age-verification:time-clocks:acroprint:text-insertion:pcpoll:android:ct74"/>
+    <file name="museconfig.js" crc="128606099" ref="phone>index:phone>about:phone>services:phone>restaurant-pos:phone>retail-pos:phone>focus-pos-systems:phone>comcash-systems:phone>sam4s-touch-screen-terminals:phone>sam4s-cash-registers:phone>tabby:phone>scanners:phone>paperink-ribbons:phone>scales:phone>cash-drawerstills:phone>facial-recognitio-fr700:phone>contact-us:phone>products:phone>digital-signage:phone>barcode-printers:phone>ncc-pos:phone>ipad-pos:phone>hisense-tablets:phone>quest-tablets:phone>kitchen-video:phone>customer-displays:phone>used:phone>timestamps:phone>clover:phone>at-your-service:phone>bars:phone>cafe:phone>food-trucks:phone>frozen-yogurt:phone>stretched-thin:phone>lathem:phone>rapidprint:phone>quiet-print:phone>age-verification:phone>time-clocks:phone>acroprint:phone>text-insertion:phone>pcpoll:phone>android:phone>ct74:tablet>index:tablet>about:tablet>services:tablet>restaurant-pos:tablet>retail-pos:tablet>focus-pos-systems:tablet>comcash-systems:tablet>sam4s-touch-screen-terminals:tablet>sam4s-cash-registers:tablet>tabby:tablet>scanners:tablet>paperink-ribbons:tablet>scales:tablet>cash-drawerstills:tablet>facial-recognitio-fr700:tablet>contact-us:tablet>digital-signage:tablet>barcode-printers:tablet>ncc-pos:tablet>ipad-pos:tablet>hisense-tablets:tablet>quest-tablets:tablet>customer-displays:tablet>kitchen-video:tablet>used:tablet>timestamps:tablet>clover:tablet>at-your-service:tablet>bars:tablet>cafe:tablet>food-trucks:tablet>frozen-yogurt:tablet>stretched-thin:tablet>lathem:tablet>rapidprint:tablet>quiet-print:tablet>age-verification:tablet>time-clocks:tablet>acroprint:tablet>text-insertion:tablet>pcpoll:tablet>android:tablet>ct74:index:about:services:contact-us:restaurant-pos:facial-recognitio-fr700:cash-drawerstills:scales:paperink-ribbons:scanners:tabby:sam4s-cash-registers:sam4s-touch-screen-terminals:comcash-systems:focus-pos-systems:retail-pos:digital-signage:barcode-printers:ncc-pos:ipad-pos:hisense-tablets:quest-tablets:customer-displays:kitchen-video:timestamps:used:clover:at-your-service:bars:cafe:food-trucks:frozen-yogurt:stretched-thin:lathem:rapidprint:quiet-print:age-verification:time-clocks:acroprint:text-insertion:pcpoll:android:ct74"/>
+    <file name="webpro.js" crc="3856315280" ref="phone>index:phone>contact-us:phone>ipad-pos:tablet>index:tablet>contact-us:tablet>ipad-pos:index:contact-us:ipad-pos"/>
+    <file name="musewpslideshow.js" crc="244150766" ref="phone>index:phone>ipad-pos:tablet>index:tablet>ipad-pos:index:ipad-pos"/>
+    <file name="jquery.museoverlay.js" crc="3877667098" ref="phone>index:phone>ipad-pos:tablet>index:tablet>ipad-pos:index:ipad-pos"/>
+    <file name="touchswipe.js" crc="3888935200" ref="phone>index:phone>ipad-pos:tablet>index:tablet>ipad-pos:index:ipad-pos"/>
+    <file name="jquery.musemenu.js" crc="4139692962" ref="phone>index:phone>about:phone>services:phone>restaurant-pos:phone>retail-pos:phone>focus-pos-systems:phone>comcash-systems:phone>sam4s-touch-screen-terminals:phone>sam4s-cash-registers:phone>tabby:phone>scanners:phone>paperink-ribbons:phone>scales:phone>cash-drawerstills:phone>facial-recognitio-fr700:phone>contact-us:phone>products:phone>digital-signage:phone>barcode-printers:phone>ncc-pos:phone>ipad-pos:phone>hisense-tablets:phone>quest-tablets:phone>kitchen-video:phone>customer-displays:phone>used:phone>timestamps:phone>clover:phone>at-your-service:phone>bars:phone>cafe:phone>food-trucks:phone>frozen-yogurt:phone>stretched-thin:phone>lathem:phone>rapidprint:phone>quiet-print:phone>age-verification:phone>time-clocks:phone>acroprint:phone>text-insertion:phone>pcpoll:phone>android:phone>ct74:tablet>index:tablet>about:tablet>services:tablet>restaurant-pos:tablet>retail-pos:tablet>focus-pos-systems:tablet>comcash-systems:tablet>sam4s-touch-screen-terminals:tablet>sam4s-cash-registers:tablet>tabby:tablet>scanners:tablet>paperink-ribbons:tablet>scales:tablet>cash-drawerstills:tablet>facial-recognitio-fr700:tablet>contact-us:tablet>digital-signage:tablet>barcode-printers:tablet>ncc-pos:tablet>ipad-pos:tablet>hisense-tablets:tablet>quest-tablets:tablet>customer-displays:tablet>kitchen-video:tablet>used:tablet>timestamps:tablet>clover:tablet>at-your-service:tablet>bars:tablet>cafe:tablet>food-trucks:tablet>frozen-yogurt:tablet>stretched-thin:tablet>lathem:tablet>rapidprint:tablet>quiet-print:tablet>age-verification:tablet>time-clocks:tablet>acroprint:tablet>text-insertion:tablet>pcpoll:tablet>android:tablet>ct74:index:about:services:contact-us:restaurant-pos:facial-recognitio-fr700:cash-drawerstills:scales:paperink-ribbons:scanners:tabby:sam4s-cash-registers:sam4s-touch-screen-terminals:comcash-systems:focus-pos-systems:retail-pos:digital-signage:barcode-printers:ncc-pos:ipad-pos:hisense-tablets:quest-tablets:customer-displays:kitchen-video:timestamps:used:clover:at-your-service:bars:cafe:food-trucks:frozen-yogurt:stretched-thin:lathem:rapidprint:quiet-print:age-verification:time-clocks:acroprint:text-insertion:pcpoll:android:ct74"/>
+    <file name="jquery.watch.js" crc="522499760" ref="phone>index:phone>about:phone>services:phone>restaurant-pos:phone>retail-pos:phone>focus-pos-systems:phone>comcash-systems:phone>sam4s-touch-screen-terminals:phone>sam4s-cash-registers:phone>tabby:phone>scanners:phone>paperink-ribbons:phone>scales:phone>cash-drawerstills:phone>facial-recognitio-fr700:phone>contact-us:phone>products:phone>digital-signage:phone>barcode-printers:phone>ncc-pos:phone>ipad-pos:phone>hisense-tablets:phone>quest-tablets:phone>kitchen-video:phone>customer-displays:phone>used:phone>timestamps:phone>clover:phone>at-your-service:phone>bars:phone>cafe:phone>food-trucks:phone>frozen-yogurt:phone>stretched-thin:phone>lathem:phone>rapidprint:phone>quiet-print:phone>age-verification:phone>time-clocks:phone>acroprint:phone>text-insertion:phone>pcpoll:phone>android:phone>ct74:tablet>index:tablet>about:tablet>services:tablet>restaurant-pos:tablet>retail-pos:tablet>focus-pos-systems:tablet>comcash-systems:tablet>sam4s-touch-screen-terminals:tablet>sam4s-cash-registers:tablet>tabby:tablet>scanners:tablet>paperink-ribbons:tablet>scales:tablet>cash-drawerstills:tablet>facial-recognitio-fr700:tablet>contact-us:tablet>digital-signage:tablet>barcode-printers:tablet>ncc-pos:tablet>ipad-pos:tablet>hisense-tablets:tablet>quest-tablets:tablet>customer-displays:tablet>kitchen-video:tablet>used:tablet>timestamps:tablet>clover:tablet>at-your-service:tablet>bars:tablet>cafe:tablet>food-trucks:tablet>frozen-yogurt:tablet>stretched-thin:tablet>lathem:tablet>rapidprint:tablet>quiet-print:tablet>age-verification:tablet>time-clocks:tablet>acroprint:tablet>text-insertion:tablet>pcpoll:tablet>android:tablet>ct74:index:about:services:contact-us:restaurant-pos:facial-recognitio-fr700:cash-drawerstills:scales:paperink-ribbons:scanners:tabby:sam4s-cash-registers:sam4s-touch-screen-terminals:comcash-systems:focus-pos-systems:retail-pos:digital-signage:barcode-printers:ncc-pos:ipad-pos:hisense-tablets:quest-tablets:customer-displays:kitchen-video:timestamps:used:clover:at-your-service:bars:cafe:food-trucks:frozen-yogurt:stretched-thin:lathem:rapidprint:quiet-print:age-verification:time-clocks:acroprint:text-insertion:pcpoll:android:ct74"/>
+    <file name="html5shiv.js" crc="4241844378" ref="phone>index:phone>about:phone>services:phone>restaurant-pos:phone>retail-pos:phone>focus-pos-systems:phone>comcash-systems:phone>sam4s-touch-screen-terminals:phone>sam4s-cash-registers:phone>tabby:phone>scanners:phone>paperink-ribbons:phone>scales:phone>cash-drawerstills:phone>facial-recognitio-fr700:phone>contact-us:phone>products:phone>digital-signage:phone>barcode-printers:phone>ncc-pos:phone>ipad-pos:phone>hisense-tablets:phone>quest-tablets:phone>kitchen-video:phone>customer-displays:phone>used:phone>timestamps:phone>clover:phone>at-your-service:phone>bars:phone>cafe:phone>food-trucks:phone>frozen-yogurt:phone>stretched-thin:phone>lathem:phone>rapidprint:phone>quiet-print:phone>age-verification:phone>time-clocks:phone>acroprint:phone>text-insertion:phone>pcpoll:phone>android:phone>ct74:tablet>index:tablet>about:tablet>services:tablet>restaurant-pos:tablet>retail-pos:tablet>focus-pos-systems:tablet>comcash-systems:tablet>sam4s-touch-screen-terminals:tablet>sam4s-cash-registers:tablet>tabby:tablet>scanners:tablet>paperink-ribbons:tablet>scales:tablet>cash-drawerstills:tablet>facial-recognitio-fr700:tablet>contact-us:tablet>digital-signage:tablet>barcode-printers:tablet>ncc-pos:tablet>ipad-pos:tablet>hisense-tablets:tablet>quest-tablets:tablet>customer-displays:tablet>kitchen-video:tablet>used:tablet>timestamps:tablet>clover:tablet>at-your-service:tablet>bars:tablet>cafe:tablet>food-trucks:tablet>frozen-yogurt:tablet>stretched-thin:tablet>lathem:tablet>rapidprint:tablet>quiet-print:tablet>age-verification:tablet>time-clocks:tablet>acroprint:tablet>text-insertion:tablet>pcpoll:tablet>android:tablet>ct74:index:about:services:contact-us:restaurant-pos:facial-recognitio-fr700:cash-drawerstills:scales:paperink-ribbons:scanners:tabby:sam4s-cash-registers:sam4s-touch-screen-terminals:comcash-systems:focus-pos-systems:retail-pos:digital-signage:barcode-printers:ncc-pos:ipad-pos:hisense-tablets:quest-tablets:customer-displays:kitchen-video:timestamps:used:clover:at-your-service:bars:cafe:food-trucks:frozen-yogurt:stretched-thin:lathem:rapidprint:quiet-print:age-verification:time-clocks:acroprint:text-insertion:pcpoll:android:ct74"/>
+    <file name="require.js" crc="4177726516" ref="phone>index:phone>about:phone>services:phone>restaurant-pos:phone>retail-pos:phone>focus-pos-systems:phone>comcash-systems:phone>sam4s-touch-screen-terminals:phone>sam4s-cash-registers:phone>tabby:phone>scanners:phone>paperink-ribbons:phone>scales:phone>cash-drawerstills:phone>facial-recognitio-fr700:phone>contact-us:phone>products:phone>digital-signage:phone>barcode-printers:phone>ncc-pos:phone>ipad-pos:phone>hisense-tablets:phone>quest-tablets:phone>kitchen-video:phone>customer-displays:phone>used:phone>timestamps:phone>clover:phone>at-your-service:phone>bars:phone>cafe:phone>food-trucks:phone>frozen-yogurt:phone>stretched-thin:phone>lathem:phone>rapidprint:phone>quiet-print:phone>age-verification:phone>time-clocks:phone>acroprint:phone>text-insertion:phone>pcpoll:phone>android:phone>ct74:tablet>index:tablet>about:tablet>services:tablet>restaurant-pos:tablet>retail-pos:tablet>focus-pos-systems:tablet>comcash-systems:tablet>sam4s-touch-screen-terminals:tablet>sam4s-cash-registers:tablet>tabby:tablet>scanners:tablet>paperink-ribbons:tablet>scales:tablet>cash-drawerstills:tablet>facial-recognitio-fr700:tablet>contact-us:tablet>digital-signage:tablet>barcode-printers:tablet>ncc-pos:tablet>ipad-pos:tablet>hisense-tablets:tablet>quest-tablets:tablet>customer-displays:tablet>kitchen-video:tablet>used:tablet>timestamps:tablet>clover:tablet>at-your-service:tablet>bars:tablet>cafe:tablet>food-trucks:tablet>frozen-yogurt:tablet>stretched-thin:tablet>lathem:tablet>rapidprint:tablet>quiet-print:tablet>age-verification:tablet>time-clocks:tablet>acroprint:tablet>text-insertion:tablet>pcpoll:tablet>android:tablet>ct74:index:about:services:contact-us:restaurant-pos:facial-recognitio-fr700:cash-drawerstills:scales:paperink-ribbons:scanners:tabby:sam4s-cash-registers:sam4s-touch-screen-terminals:comcash-systems:focus-pos-systems:retail-pos:digital-signage:barcode-printers:ncc-pos:ipad-pos:hisense-tablets:quest-tablets:customer-displays:kitchen-video:timestamps:used:clover:at-your-service:bars:cafe:food-trucks:frozen-yogurt:stretched-thin:lathem:rapidprint:quiet-print:age-verification:time-clocks:acroprint:text-insertion:pcpoll:android:ct74"/>
+  </folder>
+  <folder name="images">
+    <file name="bakersfield_ca_-_sign2.jpg" crc="395944634" seo="true" ref="phone>index:phone>about:phone>services:phone>restaurant-pos:phone>retail-pos:phone>focus-pos-systems:phone>comcash-systems:phone>sam4s-touch-screen-terminals:phone>sam4s-cash-registers:phone>tabby:phone>scanners:phone>paperink-ribbons:phone>scales:phone>cash-drawerstills:phone>facial-recognitio-fr700:phone>contact-us:phone>products:phone>digital-signage:phone>barcode-printers:phone>ncc-pos:phone>ipad-pos:phone>hisense-tablets:phone>quest-tablets:phone>kitchen-video:phone>customer-displays:phone>used:phone>timestamps:phone>clover:phone>at-your-service:phone>bars:phone>cafe:phone>food-trucks:phone>frozen-yogurt:phone>stretched-thin:phone>lathem:phone>rapidprint:phone>quiet-print:phone>age-verification:phone>time-clocks:phone>acroprint:phone>text-insertion:phone>pcpoll:phone>android:phone>ct74:tablet>index:tablet>about:tablet>services:tablet>restaurant-pos:tablet>retail-pos:tablet>focus-pos-systems:tablet>comcash-systems:tablet>sam4s-touch-screen-terminals:tablet>sam4s-cash-registers:tablet>tabby:tablet>scanners:tablet>paperink-ribbons:tablet>scales:tablet>cash-drawerstills:tablet>facial-recognitio-fr700:tablet>contact-us:tablet>digital-signage:tablet>barcode-printers:tablet>ncc-pos:tablet>ipad-pos:tablet>hisense-tablets:tablet>quest-tablets:tablet>customer-displays:tablet>kitchen-video:tablet>used:tablet>timestamps:tablet>clover:tablet>at-your-service:tablet>bars:tablet>cafe:tablet>food-trucks:tablet>frozen-yogurt:tablet>stretched-thin:tablet>lathem:tablet>rapidprint:tablet>quiet-print:tablet>age-verification:tablet>time-clocks:tablet>acroprint:tablet>text-insertion:tablet>pcpoll:tablet>android:tablet>ct74:index:about:services:contact-us:restaurant-pos:facial-recognitio-fr700:cash-drawerstills:scales:paperink-ribbons:scanners:tabby:sam4s-cash-registers:sam4s-touch-screen-terminals:comcash-systems:focus-pos-systems:retail-pos:digital-signage:barcode-printers:ncc-pos:ipad-pos:hisense-tablets:quest-tablets:customer-displays:kitchen-video:timestamps:used:clover:at-your-service:bars:cafe:food-trucks:frozen-yogurt:stretched-thin:lathem:rapidprint:quiet-print:age-verification:time-clocks:acroprint:text-insertion:pcpoll:android:ct74">
+      <caption webpage="pcpoll" alt=""/>
+      <caption webpage="pcpoll" alt=""/>
+      <caption webpage="pcpoll" alt=""/>
+      <caption webpage="customer-displays" alt=""/>
+      <caption webpage="customer-displays" alt=""/>
+      <caption webpage="customer-displays" alt=""/>
+      <caption webpage="paperink-ribbons" alt=""/>
+      <caption webpage="paperink-ribbons" alt=""/>
+      <caption webpage="paperink-ribbons" alt=""/>
+      <caption webpage="rapidprint" alt=""/>
+      <caption webpage="rapidprint" alt=""/>
+      <caption webpage="rapidprint" alt=""/>
+      <caption webpage="facial-recognitio-fr700" alt=""/>
+      <caption webpage="facial-recognitio-fr700" alt=""/>
+      <caption webpage="facial-recognitio-fr700" alt=""/>
+      <caption webpage="kitchen-video" alt=""/>
+      <caption webpage="kitchen-video" alt=""/>
+      <caption webpage="kitchen-video" alt=""/>
+      <caption webpage="services" alt=""/>
+      <caption webpage="services" alt=""/>
+      <caption webpage="services" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="bars" alt=""/>
+      <caption webpage="bars" alt=""/>
+      <caption webpage="bars" alt=""/>
+      <caption webpage="time-clocks" alt=""/>
+      <caption webpage="time-clocks" alt=""/>
+      <caption webpage="time-clocks" alt=""/>
+      <caption webpage="timestamps" alt=""/>
+      <caption webpage="timestamps" alt=""/>
+      <caption webpage="timestamps" alt=""/>
+      <caption webpage="contact-us" alt=""/>
+      <caption webpage="contact-us" alt=""/>
+      <caption webpage="contact-us" alt=""/>
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="lathem" alt=""/>
+      <caption webpage="lathem" alt=""/>
+      <caption webpage="lathem" alt=""/>
+      <caption webpage="food-trucks" alt=""/>
+      <caption webpage="food-trucks" alt=""/>
+      <caption webpage="food-trucks" alt=""/>
+      <caption webpage="cafe" alt=""/>
+      <caption webpage="cafe" alt=""/>
+      <caption webpage="cafe" alt=""/>
+      <caption webpage="clover" alt=""/>
+      <caption webpage="clover" alt=""/>
+      <caption webpage="clover" alt=""/>
+      <caption webpage="at-your-service" alt=""/>
+      <caption webpage="at-your-service" alt=""/>
+      <caption webpage="at-your-service" alt=""/>
+      <caption webpage="ncc-pos" alt=""/>
+      <caption webpage="ncc-pos" alt=""/>
+      <caption webpage="ncc-pos" alt=""/>
+      <caption webpage="android" alt=""/>
+      <caption webpage="android" alt=""/>
+      <caption webpage="android" alt=""/>
+      <caption webpage="restaurant-pos" alt=""/>
+      <caption webpage="restaurant-pos" alt=""/>
+      <caption webpage="restaurant-pos" alt=""/>
+      <caption webpage="quest-tablets" alt=""/>
+      <caption webpage="quest-tablets" alt=""/>
+      <caption webpage="quest-tablets" alt=""/>
+      <caption webpage="ct74" alt=""/>
+      <caption webpage="ct74" alt=""/>
+      <caption webpage="ct74" alt=""/>
+      <caption webpage="stretched-thin" alt=""/>
+      <caption webpage="stretched-thin" alt=""/>
+      <caption webpage="stretched-thin" alt=""/>
+      <caption webpage="barcode-printers" alt=""/>
+      <caption webpage="barcode-printers" alt=""/>
+      <caption webpage="barcode-printers" alt=""/>
+      <caption webpage="quiet-print" alt=""/>
+      <caption webpage="quiet-print" alt=""/>
+      <caption webpage="quiet-print" alt=""/>
+      <caption webpage="comcash-systems" alt=""/>
+      <caption webpage="comcash-systems" alt=""/>
+      <caption webpage="comcash-systems" alt=""/>
+      <caption webpage="tabby" alt=""/>
+      <caption webpage="tabby" alt=""/>
+      <caption webpage="tabby" alt=""/>
+      <caption webpage="acroprint" alt=""/>
+      <caption webpage="acroprint" alt=""/>
+      <caption webpage="acroprint" alt=""/>
+      <caption webpage="scales" alt=""/>
+      <caption webpage="scales" alt=""/>
+      <caption webpage="scales" alt=""/>
+      <caption webpage="hisense-tablets" alt=""/>
+      <caption webpage="hisense-tablets" alt=""/>
+      <caption webpage="hisense-tablets" alt=""/>
+      <caption webpage="about" alt=""/>
+      <caption webpage="about" alt=""/>
+      <caption webpage="about" alt=""/>
+      <caption webpage="scanners" alt=""/>
+      <caption webpage="scanners" alt=""/>
+      <caption webpage="scanners" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="age-verification" alt=""/>
+      <caption webpage="age-verification" alt=""/>
+      <caption webpage="age-verification" alt=""/>
+      <caption webpage="frozen-yogurt" alt=""/>
+      <caption webpage="frozen-yogurt" alt=""/>
+      <caption webpage="frozen-yogurt" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+      <caption webpage="used" alt=""/>
+      <caption webpage="used" alt=""/>
+      <caption webpage="used" alt=""/>
+      <caption webpage="text-insertion" alt=""/>
+      <caption webpage="text-insertion" alt=""/>
+      <caption webpage="text-insertion" alt=""/>
+      <caption webpage="retail-pos" alt=""/>
+      <caption webpage="retail-pos" alt=""/>
+      <caption webpage="retail-pos" alt=""/>
+      <caption webpage="products" alt=""/>
+      <caption webpage="cash-drawerstills" alt=""/>
+      <caption webpage="cash-drawerstills" alt=""/>
+      <caption webpage="cash-drawerstills" alt=""/>
+      <caption webpage="digital-signage" alt=""/>
+      <caption webpage="digital-signage" alt=""/>
+      <caption webpage="digital-signage" alt=""/>
+    </file>
+    <file name="graphic2clr.jpg" crc="224430781" seo="true" ref="phone>index:phone>about:phone>services:phone>restaurant-pos:phone>retail-pos:phone>focus-pos-systems:phone>comcash-systems:phone>sam4s-touch-screen-terminals:phone>sam4s-cash-registers:phone>tabby:phone>scanners:phone>paperink-ribbons:phone>scales:phone>cash-drawerstills:phone>facial-recognitio-fr700:phone>contact-us:phone>products:phone>digital-signage:phone>barcode-printers:phone>ncc-pos:phone>ipad-pos:phone>hisense-tablets:phone>quest-tablets:phone>kitchen-video:phone>customer-displays:phone>used:phone>timestamps:phone>clover:phone>at-your-service:phone>bars:phone>cafe:phone>food-trucks:phone>frozen-yogurt:phone>stretched-thin:phone>lathem:phone>rapidprint:phone>quiet-print:phone>age-verification:phone>time-clocks:phone>acroprint:phone>text-insertion:phone>pcpoll:phone>android:phone>ct74:tablet>index:tablet>about:tablet>services:tablet>restaurant-pos:tablet>retail-pos:tablet>focus-pos-systems:tablet>comcash-systems:tablet>sam4s-touch-screen-terminals:tablet>sam4s-cash-registers:tablet>tabby:tablet>scanners:tablet>paperink-ribbons:tablet>scales:tablet>cash-drawerstills:tablet>facial-recognitio-fr700:tablet>contact-us:tablet>digital-signage:tablet>barcode-printers:tablet>ncc-pos:tablet>ipad-pos:tablet>hisense-tablets:tablet>quest-tablets:tablet>customer-displays:tablet>kitchen-video:tablet>used:tablet>timestamps:tablet>clover:tablet>at-your-service:tablet>bars:tablet>cafe:tablet>food-trucks:tablet>frozen-yogurt:tablet>stretched-thin:tablet>lathem:tablet>rapidprint:tablet>quiet-print:tablet>age-verification:tablet>time-clocks:tablet>acroprint:tablet>text-insertion:tablet>pcpoll:tablet>android:tablet>ct74:index:about:services:contact-us:restaurant-pos:facial-recognitio-fr700:cash-drawerstills:scales:paperink-ribbons:scanners:tabby:sam4s-cash-registers:sam4s-touch-screen-terminals:comcash-systems:focus-pos-systems:retail-pos:digital-signage:barcode-printers:ncc-pos:ipad-pos:hisense-tablets:quest-tablets:customer-displays:kitchen-video:timestamps:used:clover:at-your-service:bars:cafe:food-trucks:frozen-yogurt:stretched-thin:lathem:rapidprint:quiet-print:age-verification:time-clocks:acroprint:text-insertion:pcpoll:android:ct74">
+      <caption webpage="pcpoll" alt=""/>
+      <caption webpage="pcpoll" alt=""/>
+      <caption webpage="pcpoll" alt=""/>
+      <caption webpage="customer-displays" alt=""/>
+      <caption webpage="customer-displays" alt=""/>
+      <caption webpage="customer-displays" alt=""/>
+      <caption webpage="paperink-ribbons" alt=""/>
+      <caption webpage="paperink-ribbons" alt=""/>
+      <caption webpage="paperink-ribbons" alt=""/>
+      <caption webpage="rapidprint" alt=""/>
+      <caption webpage="rapidprint" alt=""/>
+      <caption webpage="rapidprint" alt=""/>
+      <caption webpage="facial-recognitio-fr700" alt=""/>
+      <caption webpage="facial-recognitio-fr700" alt=""/>
+      <caption webpage="facial-recognitio-fr700" alt=""/>
+      <caption webpage="kitchen-video" alt=""/>
+      <caption webpage="kitchen-video" alt=""/>
+      <caption webpage="kitchen-video" alt=""/>
+      <caption webpage="services" alt=""/>
+      <caption webpage="services" alt=""/>
+      <caption webpage="services" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="bars" alt=""/>
+      <caption webpage="bars" alt=""/>
+      <caption webpage="bars" alt=""/>
+      <caption webpage="time-clocks" alt=""/>
+      <caption webpage="time-clocks" alt=""/>
+      <caption webpage="time-clocks" alt=""/>
+      <caption webpage="timestamps" alt=""/>
+      <caption webpage="timestamps" alt=""/>
+      <caption webpage="timestamps" alt=""/>
+      <caption webpage="contact-us" alt=""/>
+      <caption webpage="contact-us" alt=""/>
+      <caption webpage="contact-us" alt=""/>
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="lathem" alt=""/>
+      <caption webpage="lathem" alt=""/>
+      <caption webpage="lathem" alt=""/>
+      <caption webpage="food-trucks" alt=""/>
+      <caption webpage="food-trucks" alt=""/>
+      <caption webpage="food-trucks" alt=""/>
+      <caption webpage="cafe" alt=""/>
+      <caption webpage="cafe" alt=""/>
+      <caption webpage="cafe" alt=""/>
+      <caption webpage="clover" alt=""/>
+      <caption webpage="clover" alt=""/>
+      <caption webpage="clover" alt=""/>
+      <caption webpage="at-your-service" alt=""/>
+      <caption webpage="at-your-service" alt=""/>
+      <caption webpage="at-your-service" alt=""/>
+      <caption webpage="ncc-pos" alt=""/>
+      <caption webpage="ncc-pos" alt=""/>
+      <caption webpage="ncc-pos" alt=""/>
+      <caption webpage="android" alt=""/>
+      <caption webpage="android" alt=""/>
+      <caption webpage="android" alt=""/>
+      <caption webpage="restaurant-pos" alt=""/>
+      <caption webpage="restaurant-pos" alt=""/>
+      <caption webpage="restaurant-pos" alt=""/>
+      <caption webpage="quest-tablets" alt=""/>
+      <caption webpage="quest-tablets" alt=""/>
+      <caption webpage="quest-tablets" alt=""/>
+      <caption webpage="ct74" alt=""/>
+      <caption webpage="ct74" alt=""/>
+      <caption webpage="ct74" alt=""/>
+      <caption webpage="stretched-thin" alt=""/>
+      <caption webpage="stretched-thin" alt=""/>
+      <caption webpage="stretched-thin" alt=""/>
+      <caption webpage="barcode-printers" alt=""/>
+      <caption webpage="barcode-printers" alt=""/>
+      <caption webpage="barcode-printers" alt=""/>
+      <caption webpage="quiet-print" alt=""/>
+      <caption webpage="quiet-print" alt=""/>
+      <caption webpage="quiet-print" alt=""/>
+      <caption webpage="comcash-systems" alt=""/>
+      <caption webpage="comcash-systems" alt=""/>
+      <caption webpage="comcash-systems" alt=""/>
+      <caption webpage="tabby" alt=""/>
+      <caption webpage="tabby" alt=""/>
+      <caption webpage="tabby" alt=""/>
+      <caption webpage="acroprint" alt=""/>
+      <caption webpage="acroprint" alt=""/>
+      <caption webpage="acroprint" alt=""/>
+      <caption webpage="scales" alt=""/>
+      <caption webpage="scales" alt=""/>
+      <caption webpage="scales" alt=""/>
+      <caption webpage="hisense-tablets" alt=""/>
+      <caption webpage="hisense-tablets" alt=""/>
+      <caption webpage="hisense-tablets" alt=""/>
+      <caption webpage="about" alt=""/>
+      <caption webpage="about" alt=""/>
+      <caption webpage="about" alt=""/>
+      <caption webpage="scanners" alt=""/>
+      <caption webpage="scanners" alt=""/>
+      <caption webpage="scanners" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="age-verification" alt=""/>
+      <caption webpage="age-verification" alt=""/>
+      <caption webpage="age-verification" alt=""/>
+      <caption webpage="frozen-yogurt" alt=""/>
+      <caption webpage="frozen-yogurt" alt=""/>
+      <caption webpage="frozen-yogurt" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+      <caption webpage="used" alt=""/>
+      <caption webpage="used" alt=""/>
+      <caption webpage="used" alt=""/>
+      <caption webpage="text-insertion" alt=""/>
+      <caption webpage="text-insertion" alt=""/>
+      <caption webpage="text-insertion" alt=""/>
+      <caption webpage="retail-pos" alt=""/>
+      <caption webpage="retail-pos" alt=""/>
+      <caption webpage="retail-pos" alt=""/>
+      <caption webpage="products" alt=""/>
+      <caption webpage="cash-drawerstills" alt=""/>
+      <caption webpage="cash-drawerstills" alt=""/>
+      <caption webpage="cash-drawerstills" alt=""/>
+      <caption webpage="digital-signage" alt=""/>
+      <caption webpage="digital-signage" alt=""/>
+      <caption webpage="digital-signage" alt=""/>
+    </file>
+    <file name="focusmobpic1.jpg" crc="4029021225" seo="true" ref="phone>index:tablet>index:index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="blank.gif" crc="4208392903" ref="phone>index:phone>ipad-pos:tablet>index:tablet>ipad-pos:index:ipad-pos"/>
+    <file name="android group.jpg" crc="389278601" seo="true" ref="phone>index:tablet>index:index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="cloverpic1.jpg" crc="275768460" seo="true" ref="phone>index:tablet>index:index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="ds1.jpg" crc="201772685" seo="true" ref="phone>index:index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="focuspic1.jpg" crc="4227391717" seo="true" ref="phone>index:tablet>index:index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="nccpic1258x108.jpg" crc="3961942288" seo="true" ref="phone>index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="comcashpic2.jpg" crc="3805395696" seo="true" ref="phone>index:tablet>index:index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="loading.gif" crc="3815509949" ref="phone>index:phone>ipad-pos:tablet>index:tablet>ipad-pos:index:ipad-pos"/>
+    <file name="pos acronym word speech bubble illustration.jpg" crc="181026478" seo="true" ref="phone>index:tablet>index:index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="payment terminal with card on white background top view.jpg" crc="4036669452" seo="true" ref="phone>index:tablet>index:index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="foretell.jpg" crc="94016526" seo="true" ref="phone>index:phone>about:phone>services:phone>restaurant-pos:phone>retail-pos:phone>focus-pos-systems:phone>comcash-systems:phone>sam4s-touch-screen-terminals:phone>sam4s-cash-registers:phone>tabby:phone>scanners:phone>paperink-ribbons:phone>scales:phone>cash-drawerstills:phone>facial-recognitio-fr700:phone>contact-us:phone>products:phone>digital-signage:phone>barcode-printers:phone>ncc-pos:phone>ipad-pos:phone>hisense-tablets:phone>quest-tablets:phone>kitchen-video:phone>customer-displays:phone>used:phone>timestamps:phone>clover:tablet>index:tablet>about:tablet>services:tablet>restaurant-pos:tablet>retail-pos:tablet>focus-pos-systems:tablet>comcash-systems:tablet>sam4s-touch-screen-terminals:tablet>sam4s-cash-registers:tablet>tabby:tablet>scanners:tablet>paperink-ribbons:tablet>scales:tablet>cash-drawerstills:tablet>facial-recognitio-fr700:tablet>contact-us:tablet>digital-signage:tablet>barcode-printers:tablet>ncc-pos:tablet>ipad-pos:tablet>hisense-tablets:tablet>quest-tablets:tablet>customer-displays:tablet>kitchen-video:tablet>used:tablet>timestamps:tablet>clover:index:about:services:contact-us:restaurant-pos:facial-recognitio-fr700:cash-drawerstills:scales:paperink-ribbons:scanners:tabby:sam4s-cash-registers:sam4s-touch-screen-terminals:comcash-systems:focus-pos-systems:retail-pos:digital-signage:barcode-printers:ncc-pos:ipad-pos:hisense-tablets:quest-tablets:customer-displays:kitchen-video:timestamps:used:clover">
+      <caption webpage="customer-displays" alt=""/>
+      <caption webpage="customer-displays" alt=""/>
+      <caption webpage="customer-displays" alt=""/>
+      <caption webpage="paperink-ribbons" alt=""/>
+      <caption webpage="paperink-ribbons" alt=""/>
+      <caption webpage="paperink-ribbons" alt=""/>
+      <caption webpage="facial-recognitio-fr700" alt=""/>
+      <caption webpage="facial-recognitio-fr700" alt=""/>
+      <caption webpage="facial-recognitio-fr700" alt=""/>
+      <caption webpage="kitchen-video" alt=""/>
+      <caption webpage="kitchen-video" alt=""/>
+      <caption webpage="kitchen-video" alt=""/>
+      <caption webpage="services" alt=""/>
+      <caption webpage="services" alt=""/>
+      <caption webpage="services" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="timestamps" alt=""/>
+      <caption webpage="timestamps" alt=""/>
+      <caption webpage="timestamps" alt=""/>
+      <caption webpage="contact-us" alt=""/>
+      <caption webpage="contact-us" alt=""/>
+      <caption webpage="contact-us" alt=""/>
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="clover" alt=""/>
+      <caption webpage="clover" alt=""/>
+      <caption webpage="clover" alt=""/>
+      <caption webpage="ncc-pos" alt=""/>
+      <caption webpage="ncc-pos" alt=""/>
+      <caption webpage="ncc-pos" alt=""/>
+      <caption webpage="restaurant-pos" alt=""/>
+      <caption webpage="restaurant-pos" alt=""/>
+      <caption webpage="restaurant-pos" alt=""/>
+      <caption webpage="quest-tablets" alt=""/>
+      <caption webpage="quest-tablets" alt=""/>
+      <caption webpage="quest-tablets" alt=""/>
+      <caption webpage="barcode-printers" alt=""/>
+      <caption webpage="barcode-printers" alt=""/>
+      <caption webpage="barcode-printers" alt=""/>
+      <caption webpage="comcash-systems" alt=""/>
+      <caption webpage="comcash-systems" alt=""/>
+      <caption webpage="comcash-systems" alt=""/>
+      <caption webpage="tabby" alt=""/>
+      <caption webpage="tabby" alt=""/>
+      <caption webpage="tabby" alt=""/>
+      <caption webpage="scales" alt=""/>
+      <caption webpage="scales" alt=""/>
+      <caption webpage="scales" alt=""/>
+      <caption webpage="hisense-tablets" alt=""/>
+      <caption webpage="hisense-tablets" alt=""/>
+      <caption webpage="hisense-tablets" alt=""/>
+      <caption webpage="about" alt=""/>
+      <caption webpage="about" alt=""/>
+      <caption webpage="about" alt=""/>
+      <caption webpage="scanners" alt=""/>
+      <caption webpage="scanners" alt=""/>
+      <caption webpage="scanners" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+      <caption webpage="used" alt=""/>
+      <caption webpage="used" alt=""/>
+      <caption webpage="used" alt=""/>
+      <caption webpage="retail-pos" alt=""/>
+      <caption webpage="retail-pos" alt=""/>
+      <caption webpage="retail-pos" alt=""/>
+      <caption webpage="products" alt=""/>
+      <caption webpage="cash-drawerstills" alt=""/>
+      <caption webpage="cash-drawerstills" alt=""/>
+      <caption webpage="cash-drawerstills" alt=""/>
+      <caption webpage="digital-signage" alt=""/>
+      <caption webpage="digital-signage" alt=""/>
+      <caption webpage="digital-signage" alt=""/>
+    </file>
+    <file name="img_2697.jpg" crc="3973542645" seo="true" ref="phone>about:tablet>about:about">
+      <caption webpage="about" alt=""/>
+      <caption webpage="about" alt=""/>
+      <caption webpage="about" alt=""/>
+    </file>
+    <file name="cat6cablearizona.jpg" crc="3966485396" seo="true" ref="phone>services:services">
+      <caption webpage="services" alt=""/>
+      <caption webpage="services" alt=""/>
+    </file>
+    <file name="530rt-lg.gif" crc="298655425" seo="true" ref="phone>services:phone>sam4s-cash-registers:tablet>about:tablet>sam4s-cash-registers:about:services:sam4s-cash-registers">
+      <caption webpage="services" alt=""/>
+      <caption webpage="services" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="about" alt=""/>
+      <caption webpage="about" alt=""/>
+      <caption webpage="about" alt=""/>
+      <caption webpage="about" alt=""/>
+    </file>
+    <file name="pos colored cubes.jpg" crc="4265147842" seo="true" ref="phone>restaurant-pos:tablet>focus-pos-systems:focus-pos-systems">
+      <caption webpage="restaurant-pos" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="focuslogo-2013-small.jpg" crc="4219691086" seo="true" ref="phone>restaurant-pos:tablet>restaurant-pos:restaurant-pos">
+      <caption webpage="restaurant-pos" alt=""/>
+      <caption webpage="restaurant-pos" alt=""/>
+      <caption webpage="restaurant-pos" alt=""/>
+    </file>
+    <file name="focus main pic.jpg" crc="3871670829" seo="true" ref="phone>restaurant-pos:tablet>restaurant-pos:restaurant-pos">
+      <caption webpage="restaurant-pos" alt=""/>
+      <caption webpage="restaurant-pos" alt=""/>
+      <caption webpage="restaurant-pos" alt=""/>
+    </file>
+    <file name="ncclogo-web.jpg" crc="14086879" seo="true" ref="phone>restaurant-pos:phone>ncc-pos:tablet>restaurant-pos:tablet>ncc-pos:restaurant-pos:ncc-pos">
+      <caption webpage="restaurant-pos" alt=""/>
+      <caption webpage="restaurant-pos" alt=""/>
+      <caption webpage="restaurant-pos" alt=""/>
+      <caption webpage="ncc-pos" alt=""/>
+      <caption webpage="ncc-pos" alt=""/>
+      <caption webpage="ncc-pos" alt=""/>
+    </file>
+    <file name="titan-150-ncc-lg.gif" crc="289707318" seo="true" ref="phone>restaurant-pos:phone>ncc-pos:tablet>restaurant-pos:tablet>ncc-pos:restaurant-pos:ncc-pos">
+      <caption webpage="restaurant-pos" alt=""/>
+      <caption webpage="restaurant-pos" alt=""/>
+      <caption webpage="restaurant-pos" alt=""/>
+      <caption webpage="ncc-pos" alt=""/>
+      <caption webpage="ncc-pos" alt=""/>
+      <caption webpage="ncc-pos" alt=""/>
+    </file>
+    <file name="comcash.png" crc="405790745" seo="true" ref="phone>retail-pos:tablet>retail-pos:retail-pos">
+      <caption webpage="retail-pos" alt=""/>
+      <caption webpage="retail-pos" alt=""/>
+      <caption webpage="retail-pos" alt=""/>
+    </file>
+    <file name="comcashcloud358x192.png" crc="4165556116" seo="true" ref="phone>retail-pos">
+      <caption webpage="retail-pos" alt=""/>
+    </file>
+    <file name="comcash img_touch-screen-grocery.png" crc="161883842" seo="true" ref="phone>retail-pos:tablet>retail-pos:retail-pos">
+      <caption webpage="retail-pos" alt=""/>
+      <caption webpage="retail-pos" alt=""/>
+      <caption webpage="retail-pos" alt=""/>
+    </file>
+    <file name="bigstock-tablet-computer-52169896-574x405.jpg" crc="4114348487" seo="true" ref="phone>retail-pos:tablet>retail-pos:retail-pos">
+      <caption webpage="retail-pos" alt=""/>
+      <caption webpage="retail-pos" alt=""/>
+      <caption webpage="retail-pos" alt=""/>
+    </file>
+    <file name="bigstock-payment-point-6613566-251-479x318.jpg" crc="4264965941" seo="true" ref="phone>retail-pos:tablet>retail-pos:retail-pos">
+      <caption webpage="retail-pos" alt=""/>
+      <caption webpage="retail-pos" alt=""/>
+      <caption webpage="retail-pos" alt=""/>
+    </file>
+    <file name="focuslogo-2013-small.png" crc="3797572479" seo="true" ref="phone>focus-pos-systems:tablet>focus-pos-systems:focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="focus new wide screen look346x196.jpg" crc="4253989992" seo="true" ref="phone>focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="crsforza2.jpg" crc="263641125" seo="true" ref="phone>focus-pos-systems:tablet>focus-pos-systems:focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="features v3p2.jpg" crc="3919216616" seo="true" ref="phone>focus-pos-systems:tablet>focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="featuresv3p3.jpg" crc="3848374008" seo="true" ref="phone>focus-pos-systems:tablet>focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="features v3p4.jpg" crc="4106427809" seo="true" ref="phone>focus-pos-systems:tablet>focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="mf1.jpg" crc="468512823" seo="true" ref="phone>focus-pos-systems:tablet>focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="mf2.jpg" crc="4130661088" seo="true" ref="phone>focus-pos-systems:tablet>focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="focusmobpic1350x146.jpg" crc="7890548" seo="true" ref="phone>focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="ts 6350x263.jpg" crc="3817803150" seo="true" ref="phone>focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="restaurant-pos-header1.jpg" crc="462556716" seo="true" ref="phone>focus-pos-systems:tablet>focus-pos-systems:focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="fiesta order entry350x263.jpg" crc="4009516835" seo="true" ref="phone>focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="comcashpic22.jpg" crc="173675015" seo="true" ref="phone>comcash-systems:tablet>comcash-systems:comcash-systems">
+      <caption webpage="comcash-systems" alt=""/>
+      <caption webpage="comcash-systems" alt=""/>
+      <caption webpage="comcash-systems" alt=""/>
+    </file>
+    <file name="comcash img_touch-screen-grocery2.png" crc="161883842" seo="true" ref="phone>comcash-systems:tablet>comcash-systems:comcash-systems">
+      <caption webpage="comcash-systems" alt=""/>
+      <caption webpage="comcash-systems" alt=""/>
+      <caption webpage="comcash-systems" alt=""/>
+    </file>
+    <file name="comcash a touchscreen menu.png" crc="4259801085" seo="true" ref="phone>comcash-systems:tablet>comcash-systems:comcash-systems">
+      <caption webpage="comcash-systems" alt=""/>
+      <caption webpage="comcash-systems" alt=""/>
+      <caption webpage="comcash-systems" alt=""/>
+    </file>
+    <file name="comcash pos.png" crc="4292488259" seo="true" ref="phone>comcash-systems:tablet>comcash-systems:comcash-systems">
+      <caption webpage="comcash-systems" alt=""/>
+      <caption webpage="comcash-systems" alt=""/>
+      <caption webpage="comcash-systems" alt=""/>
+    </file>
+    <file name="samnew2.jpg" crc="3823291555" seo="true" ref="phone>sam4s-touch-screen-terminals:phone>sam4s-cash-registers:tablet>sam4s-touch-screen-terminals:tablet>sam4s-cash-registers:sam4s-cash-registers:sam4s-touch-screen-terminals">
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+    </file>
+    <file name="titan160lg.gif" crc="302341292" seo="true" ref="phone>sam4s-touch-screen-terminals:tablet>sam4s-touch-screen-terminals:sam4s-touch-screen-terminals">
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+    </file>
+    <file name="sap-4800b-lg.gif" crc="462495264" seo="true" ref="phone>sam4s-touch-screen-terminals:tablet>sam4s-touch-screen-terminals:sam4s-touch-screen-terminals">
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+    </file>
+    <file name="265-lg.gif" crc="380965475" seo="true" ref="phone>sam4s-cash-registers:tablet>sam4s-cash-registers:sam4s-cash-registers">
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+    </file>
+    <file name="530ft-lg.gif" crc="4038211885" seo="true" ref="phone>sam4s-cash-registers:tablet>sam4s-cash-registers:sam4s-cash-registers">
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+    </file>
+    <file name="5200m-lg.gif" crc="4032224061" seo="true" ref="phone>sam4s-cash-registers:tablet>sam4s-cash-registers:sam4s-cash-registers">
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+    </file>
+    <file name="180u-lg.gif" crc="494785868" seo="true" ref="phone>sam4s-cash-registers:tablet>sam4s-cash-registers:sam4s-cash-registers">
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+      <caption webpage="sam4s-cash-registers" alt=""/>
+    </file>
+    <file name="tabby_logo.jpg" crc="91359624" seo="true" ref="phone>tabby:tablet>tabby:tabby">
+      <caption webpage="tabby" alt=""/>
+      <caption webpage="tabby" alt=""/>
+      <caption webpage="tabby" alt=""/>
+    </file>
+    <file name="tabby_ellix40-lg.gif" crc="3850249565" seo="true" ref="phone>tabby:tablet>tabby:tabby">
+      <caption webpage="tabby" alt=""/>
+      <caption webpage="tabby" alt=""/>
+      <caption webpage="tabby" alt=""/>
+    </file>
+    <file name="ms9520lores-1-.jpg" crc="206172260" seo="true" ref="phone>scanners:tablet>scanners:scanners">
+      <caption webpage="scanners" alt=""/>
+      <caption webpage="scanners" alt=""/>
+      <caption webpage="scanners" alt=""/>
+    </file>
+    <file name="ms7120sm.gif" crc="4218355738" seo="true" ref="phone>scanners:tablet>scanners:scanners">
+      <caption webpage="scanners" alt=""/>
+      <caption webpage="scanners" alt=""/>
+      <caption webpage="scanners" alt=""/>
+    </file>
+    <file name="ms9535-sm.gif" crc="383252564" seo="true" ref="phone>scanners:tablet>scanners:scanners">
+      <caption webpage="scanners" alt=""/>
+      <caption webpage="scanners" alt=""/>
+      <caption webpage="scanners" alt=""/>
+    </file>
+    <file name="code reader.jpg" crc="4155164535" seo="true" ref="phone>scanners:tablet>scanners:scanners">
+      <caption webpage="scanners" alt=""/>
+      <caption webpage="scanners" alt=""/>
+      <caption webpage="scanners" alt=""/>
+    </file>
+    <file name="paper-sm.gif" crc="3844180957" seo="true" ref="phone>paperink-ribbons:tablet>paperink-ribbons:paperink-ribbons">
+      <caption webpage="paperink-ribbons" alt=""/>
+      <caption webpage="paperink-ribbons" alt=""/>
+      <caption webpage="paperink-ribbons" alt=""/>
+    </file>
+    <file name="ribbons.gif" crc="4137528907" seo="true" ref="phone>paperink-ribbons:tablet>paperink-ribbons:paperink-ribbons">
+      <caption webpage="paperink-ribbons" alt=""/>
+      <caption webpage="paperink-ribbons" alt=""/>
+      <caption webpage="paperink-ribbons" alt=""/>
+    </file>
+    <file name="2-ply-carbonless-paper-rolls-17.jpg" crc="474845718" seo="true" ref="phone>paperink-ribbons:tablet>paperink-ribbons:paperink-ribbons">
+      <caption webpage="paperink-ribbons" alt=""/>
+      <caption webpage="paperink-ribbons" alt=""/>
+      <caption webpage="paperink-ribbons" alt=""/>
+    </file>
+    <file name="all-thermal-paper-rolls-17.jpg" crc="336513182" seo="true" ref="phone>paperink-ribbons:tablet>paperink-ribbons:paperink-ribbons">
+      <caption webpage="paperink-ribbons" alt=""/>
+      <caption webpage="paperink-ribbons" alt=""/>
+      <caption webpage="paperink-ribbons" alt=""/>
+    </file>
+    <file name="ap1.gif" crc="3803798834" seo="true" ref="phone>scales:tablet>services:tablet>scales:services:scales">
+      <caption webpage="scales" alt=""/>
+      <caption webpage="scales" alt=""/>
+      <caption webpage="scales" alt=""/>
+      <caption webpage="services" alt=""/>
+      <caption webpage="services" alt=""/>
+    </file>
+    <file name="ppmg8400.jpg" crc="3825209887" seo="true" ref="phone>scales:tablet>scales:scales">
+      <caption webpage="scales" alt=""/>
+      <caption webpage="scales" alt=""/>
+      <caption webpage="scales" alt=""/>
+    </file>
+    <file name="s2kjr_web.jpg" crc="363315537" seo="true" ref="phone>scales:tablet>scales:scales">
+      <caption webpage="scales" alt=""/>
+      <caption webpage="scales" alt=""/>
+      <caption webpage="scales" alt=""/>
+    </file>
+    <file name="cas151.gif" crc="193048143" seo="true" ref="phone>scales:tablet>scales:scales">
+      <caption webpage="scales" alt=""/>
+      <caption webpage="scales" alt=""/>
+      <caption webpage="scales" alt=""/>
+    </file>
+    <file name="mod56-lg.gif" crc="226034367" seo="true" ref="phone>cash-drawerstills:tablet>cash-drawerstills:cash-drawerstills">
+      <caption webpage="cash-drawerstills" alt=""/>
+      <caption webpage="cash-drawerstills" alt=""/>
+      <caption webpage="cash-drawerstills" alt=""/>
+    </file>
+    <file name="mod23-lg.gif" crc="74331742" seo="true" ref="phone>cash-drawerstills:tablet>cash-drawerstills:cash-drawerstills">
+      <caption webpage="cash-drawerstills" alt=""/>
+      <caption webpage="cash-drawerstills" alt=""/>
+      <caption webpage="cash-drawerstills" alt=""/>
+    </file>
+    <file name="mod93ecr-lg.gif" crc="380500206" seo="true" ref="phone>cash-drawerstills:tablet>cash-drawerstills:cash-drawerstills">
+      <caption webpage="cash-drawerstills" alt=""/>
+      <caption webpage="cash-drawerstills" alt=""/>
+      <caption webpage="cash-drawerstills" alt=""/>
+    </file>
+    <file name="till.jpg" crc="4118585191" seo="true" ref="phone>cash-drawerstills:tablet>cash-drawerstills:cash-drawerstills">
+      <caption webpage="cash-drawerstills" alt=""/>
+      <caption webpage="cash-drawerstills" alt=""/>
+      <caption webpage="cash-drawerstills" alt=""/>
+    </file>
+    <file name="md_fr700_4.jpg" crc="3892696126" seo="true" ref="phone>facial-recognitio-fr700:tablet>services:tablet>facial-recognitio-fr700:services:facial-recognitio-fr700">
+      <caption webpage="services" alt=""/>
+      <caption webpage="services" alt=""/>
+      <caption webpage="facial-recognitio-fr700" alt=""/>
+      <caption webpage="facial-recognitio-fr700" alt=""/>
+      <caption webpage="facial-recognitio-fr700" alt=""/>
+    </file>
+    <file name="md_fr700_2.jpg" crc="305334072" seo="true" ref="phone>facial-recognitio-fr700:tablet>facial-recognitio-fr700:facial-recognitio-fr700">
+      <caption webpage="facial-recognitio-fr700" alt=""/>
+      <caption webpage="facial-recognitio-fr700" alt=""/>
+      <caption webpage="facial-recognitio-fr700" alt=""/>
+    </file>
+    <file name="logo-lathem.png" crc="9945327" seo="true" ref="phone>facial-recognitio-fr700:tablet>facial-recognitio-fr700:facial-recognitio-fr700">
+      <caption webpage="facial-recognitio-fr700" alt=""/>
+      <caption webpage="facial-recognitio-fr700" alt=""/>
+      <caption webpage="facial-recognitio-fr700" alt=""/>
+    </file>
+    <file name="captcha.png" crc="362548909" ref="phone>contact-us"/>
+    <file name="brsdsv8337x436.jpg" crc="4140076594" seo="true" ref="phone>digital-signage">
+      <caption webpage="digital-signage" alt=""/>
+    </file>
+    <file name="godex logo.jpg" crc="509430278" seo="true" ref="phone>barcode-printers:tablet>barcode-printers:barcode-printers">
+      <caption webpage="barcode-printers" alt=""/>
+      <caption webpage="barcode-printers" alt=""/>
+      <caption webpage="barcode-printers" alt=""/>
+    </file>
+    <file name="dt2xhdr.jpg" crc="110318375" seo="true" ref="phone>barcode-printers:tablet>barcode-printers:barcode-printers">
+      <caption webpage="barcode-printers" alt=""/>
+      <caption webpage="barcode-printers" alt=""/>
+      <caption webpage="barcode-printers" alt=""/>
+    </file>
+    <file name="dt2xpic.jpg" crc="4165572030" seo="true" ref="phone>barcode-printers:tablet>barcode-printers:barcode-printers">
+      <caption webpage="barcode-printers" alt=""/>
+      <caption webpage="barcode-printers" alt=""/>
+      <caption webpage="barcode-printers" alt=""/>
+    </file>
+    <file name="dt2xinfo1.jpg" crc="4190454411" seo="true" ref="phone>barcode-printers:tablet>barcode-printers:barcode-printers">
+      <caption webpage="barcode-printers" alt=""/>
+      <caption webpage="barcode-printers" alt=""/>
+      <caption webpage="barcode-printers" alt=""/>
+    </file>
+    <file name="nccpic1352x147.jpg" crc="467881615" seo="true" ref="phone>ncc-pos">
+      <caption webpage="ncc-pos" alt=""/>
+    </file>
+    <file name="2015-2-3_ipad-pos-banner.jpg" crc="3992189709" seo="true" ref="phone>ipad-pos:tablet>ipad-pos:ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios1332x249.jpg" crc="333607989" seo="true" ref="phone>ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios2320x240.jpg" crc="3906807210" seo="true" ref="phone>ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios3332x249.jpg" crc="500332344" seo="true" ref="phone>ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios4332x249.jpg" crc="302254358" seo="true" ref="phone>ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios5332x249.jpg" crc="189239725" seo="true" ref="phone>ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios6332x250.jpg" crc="3873295076" seo="true" ref="phone>ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios7332x250.jpg" crc="522931833" seo="true" ref="phone>ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios8.jpg" crc="3784236474" seo="true" ref="phone>ipad-pos:tablet>ipad-pos:ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios160x45.jpg" crc="88752695" seo="true" ref="phone>ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios260x45.jpg" crc="375866368" seo="true" ref="phone>ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios360x45.jpg" crc="281257727" seo="true" ref="phone>ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios460x45.jpg" crc="4281677708" seo="true" ref="phone>ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios560x45.jpg" crc="4214528714" seo="true" ref="phone>ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios660x45.jpg" crc="4096783990" seo="true" ref="phone>ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios760x45.jpg" crc="4044612479" seo="true" ref="phone>ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios8-crop-u5709.jpg" crc="4201219235" seo="true" ref="phone>ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ipadcap1.jpg" crc="387083785" seo="true" ref="phone>ipad-pos:tablet>ipad-pos:ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ipadcap2309x239.jpg" crc="4041107728" seo="true" ref="phone>ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="hm388329x181.jpg" crc="74461797" seo="true" ref="phone>hisense-tablets">
+      <caption webpage="hisense-tablets" alt=""/>
+    </file>
+    <file name="hisense347x236.jpg" crc="4142570192" seo="true" ref="phone>hisense-tablets">
+      <caption webpage="hisense-tablets" alt=""/>
+    </file>
+    <file name="quest-tablet_alt1351x264.jpg" crc="4261537681" seo="true" ref="phone>quest-tablets">
+      <caption webpage="quest-tablets" alt=""/>
+    </file>
+    <file name="mobile-pos---epson-touch-1-19-15.jpg" crc="267780736" seo="true" ref="phone>quest-tablets:tablet>quest-tablets:quest-tablets">
+      <caption webpage="quest-tablets" alt=""/>
+      <caption webpage="quest-tablets" alt=""/>
+      <caption webpage="quest-tablets" alt=""/>
+    </file>
+    <file name="kitchen displays.gif" crc="4290606794" seo="true" ref="phone>kitchen-video:tablet>kitchen-video:kitchen-video">
+      <caption webpage="kitchen-video" alt=""/>
+      <caption webpage="kitchen-video" alt=""/>
+      <caption webpage="kitchen-video" alt=""/>
+    </file>
+    <file name="epad_controller.gif" crc="363747711" seo="true" ref="phone>kitchen-video:tablet>kitchen-video:kitchen-video">
+      <caption webpage="kitchen-video" alt=""/>
+      <caption webpage="kitchen-video" alt=""/>
+      <caption webpage="kitchen-video" alt=""/>
+    </file>
+    <file name="epad_keypad.gif" crc="157001931" seo="true" ref="phone>kitchen-video:tablet>kitchen-video:kitchen-video">
+      <caption webpage="kitchen-video" alt=""/>
+      <caption webpage="kitchen-video" alt=""/>
+      <caption webpage="kitchen-video" alt=""/>
+    </file>
+    <file name="epad_router.gif" crc="10527540" seo="true" ref="phone>kitchen-video:tablet>kitchen-video:kitchen-video">
+      <caption webpage="kitchen-video" alt=""/>
+      <caption webpage="kitchen-video" alt=""/>
+      <caption webpage="kitchen-video" alt=""/>
+    </file>
+    <file name="reardisplays.gif" crc="188369422" seo="true" ref="phone>customer-displays:tablet>customer-displays:customer-displays">
+      <caption webpage="customer-displays" alt=""/>
+      <caption webpage="customer-displays" alt=""/>
+      <caption webpage="customer-displays" alt=""/>
+    </file>
+    <file name="titan-150_9lcd.gif" crc="4239161607" seo="true" ref="phone>customer-displays:tablet>customer-displays:customer-displays">
+      <caption webpage="customer-displays" alt=""/>
+      <caption webpage="customer-displays" alt=""/>
+      <caption webpage="customer-displays" alt=""/>
+    </file>
+    <file name="titan-150_7lcd.gif" crc="443733641" seo="true" ref="phone>customer-displays:tablet>customer-displays:customer-displays">
+      <caption webpage="customer-displays" alt=""/>
+      <caption webpage="customer-displays" alt=""/>
+      <caption webpage="customer-displays" alt=""/>
+    </file>
+    <file name="titan-150_vfd.gif" crc="104651938" seo="true" ref="phone>customer-displays:tablet>customer-displays:customer-displays">
+      <caption webpage="customer-displays" alt=""/>
+      <caption webpage="customer-displays" alt=""/>
+      <caption webpage="customer-displays" alt=""/>
+    </file>
+    <file name="ml700-sm2.gif" crc="4131041933" seo="true" ref="phone>customer-displays:tablet>customer-displays:customer-displays">
+      <caption webpage="customer-displays" alt=""/>
+      <caption webpage="customer-displays" alt=""/>
+      <caption webpage="customer-displays" alt=""/>
+    </file>
+    <file name="sam4s-pole-sm2.gif" crc="61700902" seo="true" ref="phone>customer-displays:tablet>customer-displays:customer-displays">
+      <caption webpage="customer-displays" alt=""/>
+      <caption webpage="customer-displays" alt=""/>
+      <caption webpage="customer-displays" alt=""/>
+    </file>
+    <file name="used7040v2355x429.jpg" crc="462367437" seo="true" ref="phone>used">
+      <caption webpage="used" alt=""/>
+    </file>
+    <file name="lat2273x207.jpg" crc="525650627" seo="true" ref="phone>timestamps">
+      <caption webpage="timestamps" alt=""/>
+      <caption webpage="timestamps" alt=""/>
+    </file>
+    <file name="rapidprint.jpg" crc="4103515410" seo="true" ref="phone>timestamps:phone>rapidprint:tablet>timestamps:tablet>rapidprint:timestamps:rapidprint">
+      <caption webpage="rapidprint" alt=""/>
+      <caption webpage="rapidprint" alt=""/>
+      <caption webpage="rapidprint" alt=""/>
+      <caption webpage="timestamps" alt=""/>
+      <caption webpage="timestamps" alt=""/>
+      <caption webpage="timestamps" alt=""/>
+    </file>
+    <file name="quietprint.jpg" crc="3993640031" seo="true" ref="phone>timestamps:phone>quiet-print:tablet>timestamps:tablet>quiet-print:timestamps:quiet-print">
+      <caption webpage="quiet-print" alt=""/>
+      <caption webpage="quiet-print" alt=""/>
+      <caption webpage="quiet-print" alt=""/>
+      <caption webpage="timestamps" alt=""/>
+      <caption webpage="timestamps" alt=""/>
+      <caption webpage="timestamps" alt=""/>
+    </file>
+    <file name="acloverlogo3.jpg" crc="3933849719" seo="true" ref="phone>clover:phone>at-your-service:phone>bars:phone>cafe:phone>food-trucks:phone>frozen-yogurt:phone>stretched-thin:tablet>clover:tablet>at-your-service:tablet>bars:tablet>cafe:tablet>food-trucks:tablet>frozen-yogurt:tablet>stretched-thin:clover:at-your-service:bars:cafe:food-trucks:frozen-yogurt:stretched-thin">
+      <caption webpage="bars" alt=""/>
+      <caption webpage="bars" alt=""/>
+      <caption webpage="bars" alt=""/>
+      <caption webpage="stretched-thin" alt=""/>
+      <caption webpage="stretched-thin" alt=""/>
+      <caption webpage="stretched-thin" alt=""/>
+      <caption webpage="frozen-yogurt" alt=""/>
+      <caption webpage="frozen-yogurt" alt=""/>
+      <caption webpage="frozen-yogurt" alt=""/>
+      <caption webpage="food-trucks" alt=""/>
+      <caption webpage="food-trucks" alt=""/>
+      <caption webpage="food-trucks" alt=""/>
+      <caption webpage="at-your-service" alt=""/>
+      <caption webpage="at-your-service" alt=""/>
+      <caption webpage="at-your-service" alt=""/>
+      <caption webpage="cafe" alt=""/>
+      <caption webpage="cafe" alt=""/>
+      <caption webpage="cafe" alt=""/>
+      <caption webpage="clover" alt=""/>
+      <caption webpage="clover" alt=""/>
+      <caption webpage="clover" alt=""/>
+    </file>
+    <file name="bs2.jpg" crc="4112678004" seo="true" ref="phone>clover:phone>at-your-service:phone>bars:phone>cafe:phone>food-trucks:phone>frozen-yogurt:phone>stretched-thin:tablet>clover:tablet>at-your-service:tablet>bars:tablet>cafe:tablet>food-trucks:tablet>frozen-yogurt:tablet>stretched-thin:clover:at-your-service:bars:cafe:food-trucks:frozen-yogurt:stretched-thin">
+      <caption webpage="bars" alt=""/>
+      <caption webpage="bars" alt=""/>
+      <caption webpage="bars" alt=""/>
+      <caption webpage="stretched-thin" alt=""/>
+      <caption webpage="stretched-thin" alt=""/>
+      <caption webpage="stretched-thin" alt=""/>
+      <caption webpage="frozen-yogurt" alt=""/>
+      <caption webpage="frozen-yogurt" alt=""/>
+      <caption webpage="frozen-yogurt" alt=""/>
+      <caption webpage="food-trucks" alt=""/>
+      <caption webpage="food-trucks" alt=""/>
+      <caption webpage="food-trucks" alt=""/>
+      <caption webpage="at-your-service" alt=""/>
+      <caption webpage="at-your-service" alt=""/>
+      <caption webpage="at-your-service" alt=""/>
+      <caption webpage="cafe" alt=""/>
+      <caption webpage="cafe" alt=""/>
+      <caption webpage="cafe" alt=""/>
+      <caption webpage="clover" alt=""/>
+      <caption webpage="clover" alt=""/>
+      <caption webpage="clover" alt=""/>
+    </file>
+    <file name="clover1350x157.jpg" crc="493484846" seo="true" ref="phone>clover">
+      <caption webpage="clover" alt=""/>
+    </file>
+    <file name="bluestarfundinglogo.jpg" crc="485073499" seo="true" ref="phone>clover:tablet>clover:clover">
+      <caption webpage="clover" alt=""/>
+      <caption webpage="clover" alt=""/>
+      <caption webpage="clover" alt=""/>
+    </file>
+    <file name="aclover2355x202.jpg" crc="3869889093" seo="true" ref="phone>at-your-service">
+      <caption webpage="at-your-service" alt=""/>
+    </file>
+    <file name="aclover3355x316.jpg" crc="4068387737" seo="true" ref="phone>at-your-service">
+      <caption webpage="at-your-service" alt=""/>
+    </file>
+    <file name="bclover7355x186.jpg" crc="183258251" seo="true" ref="phone>bars">
+      <caption webpage="bars" alt=""/>
+    </file>
+    <file name="bclover8355x196.jpg" crc="441467871" seo="true" ref="phone>bars">
+      <caption webpage="bars" alt=""/>
+    </file>
+    <file name="bclover9.jpg" crc="4188503458" seo="true" ref="phone>bars:tablet>bars:bars">
+      <caption webpage="bars" alt=""/>
+      <caption webpage="bars" alt=""/>
+      <caption webpage="bars" alt=""/>
+    </file>
+    <file name="bclover10355x169.jpg" crc="492884430" seo="true" ref="phone>bars">
+      <caption webpage="bars" alt=""/>
+    </file>
+    <file name="bclover11355x194.jpg" crc="528138768" seo="true" ref="phone>bars">
+      <caption webpage="bars" alt=""/>
+    </file>
+    <file name="bclover12.jpg" crc="453072030" seo="true" ref="phone>bars:tablet>bars:bars">
+      <caption webpage="bars" alt=""/>
+      <caption webpage="bars" alt=""/>
+      <caption webpage="bars" alt=""/>
+    </file>
+    <file name="cclover13345x190.jpg" crc="3778394775" seo="true" ref="phone>cafe">
+      <caption webpage="cafe" alt=""/>
+    </file>
+    <file name="cclover14345x181.jpg" crc="4011483585" seo="true" ref="phone>cafe">
+      <caption webpage="cafe" alt=""/>
+    </file>
+    <file name="cclover15.jpg" crc="121625055" seo="true" ref="phone>cafe:tablet>cafe:cafe">
+      <caption webpage="cafe" alt=""/>
+      <caption webpage="cafe" alt=""/>
+      <caption webpage="cafe" alt=""/>
+    </file>
+    <file name="cclover16345x161.jpg" crc="3902192032" seo="true" ref="phone>cafe">
+      <caption webpage="cafe" alt=""/>
+    </file>
+    <file name="cclover17345x193.jpg" crc="310919451" seo="true" ref="phone>cafe">
+      <caption webpage="cafe" alt=""/>
+    </file>
+    <file name="cclover18.jpg" crc="4103355910" seo="true" ref="phone>cafe:tablet>cafe:cafe">
+      <caption webpage="cafe" alt=""/>
+      <caption webpage="cafe" alt=""/>
+      <caption webpage="cafe" alt=""/>
+    </file>
+    <file name="df2342x176.jpg" crc="99884924" seo="true" ref="phone>food-trucks">
+      <caption webpage="food-trucks" alt=""/>
+    </file>
+    <file name="df3342x178.jpg" crc="299771273" seo="true" ref="phone>food-trucks">
+      <caption webpage="food-trucks" alt=""/>
+    </file>
+    <file name="df4.jpg" crc="4018047969" seo="true" ref="phone>food-trucks:tablet>food-trucks:food-trucks">
+      <caption webpage="food-trucks" alt=""/>
+      <caption webpage="food-trucks" alt=""/>
+      <caption webpage="food-trucks" alt=""/>
+    </file>
+    <file name="df5342x156.jpg" crc="4056737040" seo="true" ref="phone>food-trucks">
+      <caption webpage="food-trucks" alt=""/>
+    </file>
+    <file name="df6342x191.jpg" crc="4218520453" seo="true" ref="phone>food-trucks">
+      <caption webpage="food-trucks" alt=""/>
+    </file>
+    <file name="df7.jpg" crc="448389564" seo="true" ref="phone>food-trucks:tablet>food-trucks:food-trucks">
+      <caption webpage="food-trucks" alt=""/>
+      <caption webpage="food-trucks" alt=""/>
+      <caption webpage="food-trucks" alt=""/>
+    </file>
+    <file name="eclover19357x187.jpg" crc="372179113" seo="true" ref="phone>frozen-yogurt">
+      <caption webpage="frozen-yogurt" alt=""/>
+    </file>
+    <file name="eclover20357x193.jpg" crc="459482249" seo="true" ref="phone>frozen-yogurt">
+      <caption webpage="frozen-yogurt" alt=""/>
+    </file>
+    <file name="eclover21.jpg" crc="3776698637" seo="true" ref="phone>frozen-yogurt:tablet>frozen-yogurt:frozen-yogurt">
+      <caption webpage="frozen-yogurt" alt=""/>
+      <caption webpage="frozen-yogurt" alt=""/>
+      <caption webpage="frozen-yogurt" alt=""/>
+    </file>
+    <file name="eclover22356x163.jpg" crc="338894654" seo="true" ref="phone>frozen-yogurt">
+      <caption webpage="frozen-yogurt" alt=""/>
+    </file>
+    <file name="eclover23356x194.jpg" crc="4002252284" seo="true" ref="phone>frozen-yogurt">
+      <caption webpage="frozen-yogurt" alt=""/>
+    </file>
+    <file name="eclover24.jpg" crc="409448106" seo="true" ref="phone>frozen-yogurt:tablet>frozen-yogurt:frozen-yogurt">
+      <caption webpage="frozen-yogurt" alt=""/>
+      <caption webpage="frozen-yogurt" alt=""/>
+      <caption webpage="frozen-yogurt" alt=""/>
+    </file>
+    <file name="fclover4.jpg" crc="34380393" seo="true" ref="phone>stretched-thin:tablet>stretched-thin:stretched-thin">
+      <caption webpage="stretched-thin" alt=""/>
+      <caption webpage="stretched-thin" alt=""/>
+      <caption webpage="stretched-thin" alt=""/>
+    </file>
+    <file name="fclover5344x186.jpg" crc="298834157" seo="true" ref="phone>stretched-thin">
+      <caption webpage="stretched-thin" alt=""/>
+    </file>
+    <file name="fclover6.jpg" crc="3990618737" seo="true" ref="phone>stretched-thin:tablet>stretched-thin:stretched-thin">
+      <caption webpage="stretched-thin" alt=""/>
+      <caption webpage="stretched-thin" alt=""/>
+      <caption webpage="stretched-thin" alt=""/>
+    </file>
+    <file name="lat1348x168.jpg" crc="3990055925" seo="true" ref="phone>lathem">
+      <caption webpage="lathem" alt=""/>
+    </file>
+    <file name="lat2348x265.jpg" crc="4286548582" seo="true" ref="phone>lathem">
+      <caption webpage="lathem" alt=""/>
+    </file>
+    <file name="lat3348x186.jpg" crc="4040975012" seo="true" ref="phone>lathem">
+      <caption webpage="lathem" alt=""/>
+    </file>
+    <file name="lat4348x264.jpg" crc="387595831" seo="true" ref="phone>lathem">
+      <caption webpage="lathem" alt=""/>
+    </file>
+    <file name="lat5348x189.jpg" crc="353557588" seo="true" ref="phone>lathem">
+      <caption webpage="lathem" alt=""/>
+    </file>
+    <file name="lat6348x265.jpg" crc="444181962" seo="true" ref="phone>lathem">
+      <caption webpage="lathem" alt=""/>
+    </file>
+    <file name="lat7341x217.jpg" crc="126376222" seo="true" ref="phone>lathem">
+      <caption webpage="lathem" alt=""/>
+    </file>
+    <file name="lat8330x232.jpg" crc="3947948441" seo="true" ref="phone>lathem">
+      <caption webpage="lathem" alt=""/>
+    </file>
+    <file name="brochure_code_reader-5000_age_virification_page_1280x362.jpg" crc="3917098556" seo="true" ref="phone>age-verification">
+      <caption webpage="age-verification" alt=""/>
+    </file>
+    <file name="brochure_code_reader-5000_age_virification_page_2280x363.jpg" crc="3806173880" seo="true" ref="phone>age-verification">
+      <caption webpage="age-verification" alt=""/>
+    </file>
+    <file name="lat2261x198.jpg" crc="4216527060" seo="true" ref="phone>time-clocks">
+      <caption webpage="time-clocks" alt=""/>
+      <caption webpage="time-clocks" alt=""/>
+      <caption webpage="time-clocks" alt=""/>
+    </file>
+    <file name="tcx21usa.jpg" crc="214718637" seo="true" ref="phone>time-clocks:tablet>time-clocks:time-clocks">
+      <caption webpage="time-clocks" alt=""/>
+      <caption webpage="time-clocks" alt=""/>
+      <caption webpage="time-clocks" alt=""/>
+    </file>
+    <file name="acroprint faceverify348x415.jpg" crc="252934781" seo="true" ref="phone>acroprint">
+      <caption webpage="acroprint" alt=""/>
+    </file>
+    <file name="text insertion350x455.jpg" crc="4167604490" seo="true" ref="phone>text-insertion">
+      <caption webpage="text-insertion" alt=""/>
+    </file>
+    <file name="tritech logo 20.jpg" crc="290089196" seo="true" ref="phone>pcpoll:tablet>pcpoll:pcpoll">
+      <caption webpage="pcpoll" alt=""/>
+      <caption webpage="pcpoll" alt=""/>
+      <caption webpage="pcpoll" alt=""/>
+    </file>
+    <file name="tri-tech-logo.png" crc="398042945" seo="true" ref="phone>pcpoll:tablet>pcpoll:pcpoll">
+      <caption webpage="pcpoll" alt=""/>
+      <caption webpage="pcpoll" alt=""/>
+      <caption webpage="pcpoll" alt=""/>
+    </file>
+    <file name="sam4pos_logo.jpg" crc="12257728" seo="true" ref="phone>android:tablet>android:android">
+      <caption webpage="android" alt=""/>
+      <caption webpage="android" alt=""/>
+      <caption webpage="android" alt=""/>
+    </file>
+    <file name="sap-530_group_touch.jpg" crc="424104138" seo="true" ref="phone>android:tablet>android:android">
+      <caption webpage="android" alt=""/>
+      <caption webpage="android" alt=""/>
+      <caption webpage="android" alt=""/>
+      <caption webpage="android" alt=""/>
+      <caption webpage="android" alt=""/>
+      <caption webpage="android" alt=""/>
+    </file>
+    <file name="sap-6600 terminal white.jpg" crc="3983113209" seo="true" ref="phone>android:tablet>android:android">
+      <caption webpage="android" alt=""/>
+      <caption webpage="android" alt=""/>
+      <caption webpage="android" alt=""/>
+      <caption webpage="android" alt=""/>
+      <caption webpage="android" alt=""/>
+      <caption webpage="android" alt=""/>
+    </file>
+    <file name="sap-4800ii black - android.jpg" crc="3888263925" seo="true" ref="phone>android:tablet>android:android">
+      <caption webpage="android" alt=""/>
+      <caption webpage="android" alt=""/>
+      <caption webpage="android" alt=""/>
+      <caption webpage="android" alt=""/>
+      <caption webpage="android" alt=""/>
+      <caption webpage="android" alt=""/>
+    </file>
+    <file name="biometric_hero-fg2.png" crc="264380405" seo="true" ref="phone>ct74:tablet>ct74:ct74">
+      <caption webpage="ct74" alt=""/>
+      <caption webpage="ct74" alt=""/>
+      <caption webpage="ct74" alt=""/>
+    </file>
+    <file name="fr700_feature_foolproof.png" crc="4235996464" seo="true" ref="phone>ct74:tablet>ct74:ct74">
+      <caption webpage="ct74" alt=""/>
+      <caption webpage="ct74" alt=""/>
+      <caption webpage="ct74" alt=""/>
+    </file>
+    <file name="ct74_features_ethernet.png" crc="77349856" seo="true" ref="phone>ct74:tablet>ct74:ct74">
+      <caption webpage="ct74" alt=""/>
+      <caption webpage="ct74" alt=""/>
+      <caption webpage="ct74" alt=""/>
+    </file>
+    <file name="ct74_interactive_mode359x682.png" crc="260561261" seo="true" ref="phone>ct74">
+      <caption webpage="ct74" alt=""/>
+    </file>
+    <file name="ct74_feature_access-control207x207.png" crc="409801180" seo="true" ref="phone>ct74">
+      <caption webpage="ct74" alt=""/>
+    </file>
+    <file name="ds12.jpg" crc="43765330" seo="true" ref="tablet>index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="nccpic1454x190.jpg" crc="274598911" seo="true" ref="tablet>index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="tcx21usa2.jpg" crc="187509242" seo="true" ref="tablet>services:services">
+      <caption webpage="services" alt=""/>
+      <caption webpage="services" alt=""/>
+    </file>
+    <file name="comcashcloud474x254.png" crc="4103339151" seo="true" ref="tablet>retail-pos">
+      <caption webpage="retail-pos" alt=""/>
+    </file>
+    <file name="focus new wide screen look495x280.jpg" crc="103144128" seo="true" ref="tablet>focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="focusmobpic1486x203.jpg" crc="89811766" seo="true" ref="tablet>focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="ts 6486x365.jpg" crc="4119218658" seo="true" ref="tablet>focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="fiesta order entry486x365.jpg" crc="392918693" seo="true" ref="tablet>focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="spt-4700-lg.gif" crc="399952503" seo="true" ref="tablet>sam4s-touch-screen-terminals:sam4s-touch-screen-terminals">
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+    </file>
+    <file name="titan-lg.gif" crc="302341292" seo="true" ref="tablet>sam4s-touch-screen-terminals:sam4s-touch-screen-terminals">
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+      <caption webpage="sam4s-touch-screen-terminals" alt=""/>
+    </file>
+    <file name="captcha2.png" crc="362548909" ref="tablet>contact-us"/>
+    <file name="brsdsv8.jpg" crc="4171595961" seo="true" ref="tablet>digital-signage:digital-signage">
+      <caption webpage="digital-signage" alt=""/>
+      <caption webpage="digital-signage" alt=""/>
+    </file>
+    <file name="nccpic1.jpg" crc="245610977" seo="true" ref="tablet>ncc-pos:index:ncc-pos">
+      <caption webpage="index" alt=""/>
+      <caption webpage="ncc-pos" alt=""/>
+      <caption webpage="ncc-pos" alt=""/>
+    </file>
+    <file name="ios1.jpg" crc="301666209" seo="true" ref="tablet>ipad-pos:ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios2.jpg" crc="3965262386" seo="true" ref="tablet>ipad-pos:ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios3.jpg" crc="4133627057" seo="true" ref="tablet>ipad-pos:ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios4.jpg" crc="3834177914" seo="true" ref="tablet>ipad-pos:ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios5.jpg" crc="4018234021" seo="true" ref="tablet>ipad-pos:ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios6.jpg" crc="4245594345" seo="true" ref="tablet>ipad-pos:ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios7.jpg" crc="234520863" seo="true" ref="tablet>ipad-pos:ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ios8-crop-u5354.jpg" crc="4201219235" seo="true" ref="tablet>ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="ipadcap2.jpg" crc="4100161301" seo="true" ref="tablet>ipad-pos:ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="hm388.jpg" crc="4112905370" seo="true" ref="tablet>hisense-tablets:hisense-tablets">
+      <caption webpage="hisense-tablets" alt=""/>
+      <caption webpage="hisense-tablets" alt=""/>
+    </file>
+    <file name="hisense.jpg" crc="228264791" seo="true" ref="tablet>hisense-tablets:hisense-tablets">
+      <caption webpage="hisense-tablets" alt=""/>
+      <caption webpage="hisense-tablets" alt=""/>
+    </file>
+    <file name="quest-tablet_alt1.jpg" crc="3985733245" seo="true" ref="tablet>quest-tablets:quest-tablets">
+      <caption webpage="quest-tablets" alt=""/>
+      <caption webpage="quest-tablets" alt=""/>
+    </file>
+    <file name="used7040v2.jpg" crc="476996037" seo="true" ref="tablet>used:used">
+      <caption webpage="used" alt=""/>
+      <caption webpage="used" alt=""/>
+    </file>
+    <file name="clover1.jpg" crc="80564823" seo="true" ref="tablet>clover:clover">
+      <caption webpage="clover" alt=""/>
+      <caption webpage="clover" alt=""/>
+    </file>
+    <file name="aclover2520x295.jpg" crc="4234571630" seo="true" ref="tablet>at-your-service">
+      <caption webpage="at-your-service" alt=""/>
+    </file>
+    <file name="aclover3520x463.jpg" crc="4181099141" seo="true" ref="tablet>at-your-service">
+      <caption webpage="at-your-service" alt=""/>
+    </file>
+    <file name="bclover7520x273.jpg" crc="159840672" seo="true" ref="tablet>bars">
+      <caption webpage="bars" alt=""/>
+    </file>
+    <file name="bclover8520x287.jpg" crc="4061988219" seo="true" ref="tablet>bars">
+      <caption webpage="bars" alt=""/>
+    </file>
+    <file name="bclover10520x248.jpg" crc="4086110435" seo="true" ref="tablet>bars">
+      <caption webpage="bars" alt=""/>
+    </file>
+    <file name="bclover11520x284.jpg" crc="4198614431" seo="true" ref="tablet>bars">
+      <caption webpage="bars" alt=""/>
+    </file>
+    <file name="cclover13.jpg" crc="3988071586" seo="true" ref="tablet>cafe:cafe">
+      <caption webpage="cafe" alt=""/>
+      <caption webpage="cafe" alt=""/>
+    </file>
+    <file name="cclover14.jpg" crc="4088235937" seo="true" ref="tablet>cafe:cafe">
+      <caption webpage="cafe" alt=""/>
+      <caption webpage="cafe" alt=""/>
+    </file>
+    <file name="cclover16.jpg" crc="4229241359" seo="true" ref="tablet>cafe:cafe">
+      <caption webpage="cafe" alt=""/>
+      <caption webpage="cafe" alt=""/>
+    </file>
+    <file name="cclover17.jpg" crc="3808023084" seo="true" ref="tablet>cafe:cafe">
+      <caption webpage="cafe" alt=""/>
+      <caption webpage="cafe" alt=""/>
+    </file>
+    <file name="df2515x264.jpg" crc="4069204680" seo="true" ref="tablet>food-trucks">
+      <caption webpage="food-trucks" alt=""/>
+    </file>
+    <file name="df3515x268.jpg" crc="113481742" seo="true" ref="tablet>food-trucks">
+      <caption webpage="food-trucks" alt=""/>
+    </file>
+    <file name="df5515x235.jpg" crc="4191964334" seo="true" ref="tablet>food-trucks">
+      <caption webpage="food-trucks" alt=""/>
+    </file>
+    <file name="df6515x287.jpg" crc="95417486" seo="true" ref="tablet>food-trucks">
+      <caption webpage="food-trucks" alt=""/>
+    </file>
+    <file name="eclover19514x269.jpg" crc="336731442" seo="true" ref="tablet>frozen-yogurt">
+      <caption webpage="frozen-yogurt" alt=""/>
+    </file>
+    <file name="eclover20514x279.jpg" crc="535188290" seo="true" ref="tablet>frozen-yogurt">
+      <caption webpage="frozen-yogurt" alt=""/>
+    </file>
+    <file name="eclover22514x235.jpg" crc="4265764678" seo="true" ref="tablet>frozen-yogurt">
+      <caption webpage="frozen-yogurt" alt=""/>
+    </file>
+    <file name="eclover23514x280.jpg" crc="4201686281" seo="true" ref="tablet>frozen-yogurt">
+      <caption webpage="frozen-yogurt" alt=""/>
+    </file>
+    <file name="fclover5.jpg" crc="24881087" seo="true" ref="tablet>stretched-thin:stretched-thin">
+      <caption webpage="stretched-thin" alt=""/>
+      <caption webpage="stretched-thin" alt=""/>
+    </file>
+    <file name="lat1517x249.jpg" crc="3967156819" seo="true" ref="tablet>lathem">
+      <caption webpage="lathem" alt=""/>
+    </file>
+    <file name="lat2.jpg" crc="228075951" seo="true" ref="tablet>lathem:lathem">
+      <caption webpage="lathem" alt=""/>
+      <caption webpage="lathem" alt=""/>
+    </file>
+    <file name="lat3.jpg" crc="3827781389" seo="true" ref="tablet>lathem:lathem">
+      <caption webpage="lathem" alt=""/>
+      <caption webpage="lathem" alt=""/>
+    </file>
+    <file name="lat4.jpg" crc="4287492316" seo="true" ref="tablet>lathem:lathem">
+      <caption webpage="lathem" alt=""/>
+      <caption webpage="lathem" alt=""/>
+    </file>
+    <file name="lat5.jpg" crc="4000590333" seo="true" ref="tablet>lathem:lathem">
+      <caption webpage="lathem" alt=""/>
+      <caption webpage="lathem" alt=""/>
+    </file>
+    <file name="lat6516x393.jpg" crc="238630454" seo="true" ref="tablet>lathem">
+      <caption webpage="lathem" alt=""/>
+    </file>
+    <file name="lat7505x322.jpg" crc="83697070" seo="true" ref="tablet>lathem">
+      <caption webpage="lathem" alt=""/>
+    </file>
+    <file name="lat8490x344.jpg" crc="3980243698" seo="true" ref="tablet>lathem">
+      <caption webpage="lathem" alt=""/>
+    </file>
+    <file name="brochure_code_reader-5000_age_virification_page_1.jpg" crc="3906634175" seo="true" ref="tablet>age-verification:age-verification">
+      <caption webpage="age-verification" alt=""/>
+      <caption webpage="age-verification" alt=""/>
+    </file>
+    <file name="brochure_code_reader-5000_age_virification_page_2.jpg" crc="535536949" seo="true" ref="tablet>age-verification">
+      <caption webpage="age-verification" alt=""/>
+    </file>
+    <file name="acroprint faceverify516x613.jpg" crc="3937564959" seo="true" ref="tablet>acroprint">
+      <caption webpage="acroprint" alt=""/>
+    </file>
+    <file name="text insertion.jpg" crc="4280771253" seo="true" ref="tablet>text-insertion:text-insertion">
+      <caption webpage="text-insertion" alt=""/>
+      <caption webpage="text-insertion" alt=""/>
+    </file>
+    <file name="ct74_interactive_mode.png" crc="4288095682" seo="true" ref="tablet>ct74:ct74">
+      <caption webpage="ct74" alt=""/>
+      <caption webpage="ct74" alt=""/>
+    </file>
+    <file name="ct74_feature_access-control.png" crc="288403144" seo="true" ref="tablet>ct74:ct74">
+      <caption webpage="ct74" alt=""/>
+      <caption webpage="ct74" alt=""/>
+    </file>
+    <file name="benny121819v3.jpg" crc="102555103" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="captcha3.png" crc="362548909" ref="contact-us"/>
+    <file name="focus new wide screen look.jpg" crc="143870835" seo="true" ref="focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="features v3.jpg" crc="4166547552" seo="true" ref="focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="mffeat.jpg" crc="4232245853" seo="true" ref="focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="focusmobpic12.jpg" crc="4128388704" seo="true" ref="focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="ts 6.jpg" crc="3814629150" seo="true" ref="focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="fiesta order entry.jpg" crc="478118575" seo="true" ref="focus-pos-systems">
+      <caption webpage="focus-pos-systems" alt=""/>
+    </file>
+    <file name="comcashcloud.png" crc="4067080349" seo="true" ref="retail-pos">
+      <caption webpage="retail-pos" alt=""/>
+    </file>
+    <file name="dt2x_dt4x_browbrs_page_3.jpg" crc="4053537340" seo="true" ref="barcode-printers">
+      <caption webpage="barcode-printers" alt=""/>
+    </file>
+    <file name="ios8-crop-u5012.jpg" crc="4201219235" seo="true" ref="ipad-pos">
+      <caption webpage="ipad-pos" alt=""/>
+    </file>
+    <file name="aclover2.jpg" crc="207802417" seo="true" ref="at-your-service">
+      <caption webpage="at-your-service" alt=""/>
+    </file>
+    <file name="aclover3.jpg" crc="3781456266" seo="true" ref="at-your-service">
+      <caption webpage="at-your-service" alt=""/>
+    </file>
+    <file name="bclover7.jpg" crc="3947285061" seo="true" ref="bars">
+      <caption webpage="bars" alt=""/>
+    </file>
+    <file name="bclover8.jpg" crc="132713530" seo="true" ref="bars">
+      <caption webpage="bars" alt=""/>
+    </file>
+    <file name="bclover10.jpg" crc="469156242" seo="true" ref="bars">
+      <caption webpage="bars" alt=""/>
+    </file>
+    <file name="bclover11.jpg" crc="4045673680" seo="true" ref="bars">
+      <caption webpage="bars" alt=""/>
+    </file>
+    <file name="df2.jpg" crc="4166134448" seo="true" ref="food-trucks">
+      <caption webpage="food-trucks" alt=""/>
+    </file>
+    <file name="df3.jpg" crc="3791250889" seo="true" ref="food-trucks">
+      <caption webpage="food-trucks" alt=""/>
+    </file>
+    <file name="df5.jpg" crc="293442817" seo="true" ref="food-trucks">
+      <caption webpage="food-trucks" alt=""/>
+    </file>
+    <file name="df6.jpg" crc="4053818527" seo="true" ref="food-trucks">
+      <caption webpage="food-trucks" alt=""/>
+    </file>
+    <file name="eclover19.jpg" crc="3888913158" seo="true" ref="frozen-yogurt">
+      <caption webpage="frozen-yogurt" alt=""/>
+    </file>
+    <file name="eclover20.jpg" crc="4018833807" seo="true" ref="frozen-yogurt">
+      <caption webpage="frozen-yogurt" alt=""/>
+    </file>
+    <file name="eclover22.jpg" crc="253196845" seo="true" ref="frozen-yogurt">
+      <caption webpage="frozen-yogurt" alt=""/>
+    </file>
+    <file name="eclover23.jpg" crc="396885350" seo="true" ref="frozen-yogurt">
+      <caption webpage="frozen-yogurt" alt=""/>
+    </file>
+    <file name="lat1.jpg" crc="495384833" seo="true" ref="lathem">
+      <caption webpage="lathem" alt=""/>
+    </file>
+    <file name="lat6.jpg" crc="3913589869" seo="true" ref="lathem">
+      <caption webpage="lathem" alt=""/>
+    </file>
+    <file name="lat7.jpg" crc="4098155353" seo="true" ref="lathem">
+      <caption webpage="lathem" alt=""/>
+    </file>
+    <file name="lat8.jpg" crc="4134603457" seo="true" ref="lathem">
+      <caption webpage="lathem" alt=""/>
+    </file>
+    <file name="brochure_code_reader-5000_age_virification_page_22.jpg" crc="3907766878" seo="true" ref="age-verification">
+      <caption webpage="age-verification" alt=""/>
+    </file>
+    <file name="acroprint faceverify.jpg" crc="217777110" seo="true" ref="acroprint">
+      <caption webpage="acroprint" alt=""/>
+    </file>
+  </folder>
+  <folder name="tablet">
+    <folder name="css">
+      <file name="master_a-master.css" crc="4274816500" ref="tablet>focus-pos-systems:tablet>comcash-systems:tablet>ct74:tablet>sam4s-touch-screen-terminals:tablet>sam4s-cash-registers:tablet>tabby:tablet>scanners:tablet>paperink-ribbons:tablet>scales:tablet>cash-drawerstills:tablet>ncc-pos:tablet>facial-recognitio-fr700:tablet>ipad-pos:tablet>digital-signage:tablet>quest-tablets:tablet>barcode-printers:tablet>hisense-tablets:tablet>customer-displays:tablet>used:tablet>kitchen-video:tablet>timestamps:tablet>clover:tablet>at-your-service:tablet>bars:tablet>cafe:tablet>food-trucks:tablet>frozen-yogurt:tablet>lathem:tablet>stretched-thin:tablet>rapidprint:tablet>age-verification:tablet>quiet-print:tablet>time-clocks:tablet>text-insertion:tablet>acroprint:tablet>pcpoll:tablet>index:tablet>about:tablet>android:tablet>restaurant-pos:tablet>services:tablet>retail-pos"/>
+      <file name="master_b-master.css" crc="426027592" ref="tablet>contact-us"/>
+      <file name="focus-pos-systems.css" crc="3840897580" ref="tablet>focus-pos-systems"/>
+      <file name="iefonts_focus-pos-systems.css" crc="111402004" ref="tablet>focus-pos-systems"/>
+      <file name="comcash-systems.css" crc="3969882658" ref="tablet>comcash-systems"/>
+      <file name="ct74.css" crc="3871214772" ref="tablet>ct74"/>
+      <file name="sam4s-touch-screen-terminals.css" crc="3830471691" ref="tablet>sam4s-touch-screen-terminals"/>
+      <file name="sam4s-cash-registers.css" crc="3853960848" ref="tablet>sam4s-cash-registers"/>
+      <file name="tabby.css" crc="61180124" ref="tablet>tabby"/>
+      <file name="scanners.css" crc="4201155892" ref="tablet>scanners"/>
+      <file name="paperink-ribbons.css" crc="4272154713" ref="tablet>paperink-ribbons"/>
+      <file name="scales.css" crc="4108264222" ref="tablet>scales"/>
+      <file name="cash-drawerstills.css" crc="212623514" ref="tablet>cash-drawerstills"/>
+      <file name="ncc-pos.css" crc="255789105" ref="tablet>ncc-pos"/>
+      <file name="facial-recognitio-fr700.css" crc="535852354" ref="tablet>facial-recognitio-fr700"/>
+      <file name="ipad-pos.css" crc="4294724031" ref="tablet>ipad-pos"/>
+      <file name="contact-us.css" crc="271989118" ref="tablet>contact-us"/>
+      <file name="digital-signage.css" crc="4219486071" ref="tablet>digital-signage"/>
+      <file name="quest-tablets.css" crc="172834735" ref="tablet>quest-tablets"/>
+      <file name="barcode-printers.css" crc="3880292680" ref="tablet>barcode-printers"/>
+      <file name="hisense-tablets.css" crc="208483878" ref="tablet>hisense-tablets"/>
+      <file name="customer-displays.css" crc="4285654072" ref="tablet>customer-displays"/>
+      <file name="used.css" crc="385791767" ref="tablet>used"/>
+      <file name="kitchen-video.css" crc="425046898" ref="tablet>kitchen-video"/>
+      <file name="timestamps.css" crc="413159763" ref="tablet>timestamps"/>
+      <file name="clover.css" crc="4246043790" ref="tablet>clover"/>
+      <file name="at-your-service.css" crc="190250830" ref="tablet>at-your-service"/>
+      <file name="bars.css" crc="286582898" ref="tablet>bars"/>
+      <file name="cafe.css" crc="56721812" ref="tablet>cafe"/>
+      <file name="food-trucks.css" crc="426625490" ref="tablet>food-trucks"/>
+      <file name="frozen-yogurt.css" crc="60826074" ref="tablet>frozen-yogurt"/>
+      <file name="lathem.css" crc="371145492" ref="tablet>lathem"/>
+      <file name="stretched-thin.css" crc="4070801914" ref="tablet>stretched-thin"/>
+      <file name="rapidprint.css" crc="4284083455" ref="tablet>rapidprint"/>
+      <file name="age-verification.css" crc="148626652" ref="tablet>age-verification"/>
+      <file name="quiet-print.css" crc="4234405816" ref="tablet>quiet-print"/>
+      <file name="time-clocks.css" crc="432145296" ref="tablet>time-clocks"/>
+      <file name="text-insertion.css" crc="318824593" ref="tablet>text-insertion"/>
+      <file name="acroprint.css" crc="4258507569" ref="tablet>acroprint"/>
+      <file name="pcpoll.css" crc="4245205847" ref="tablet>pcpoll"/>
+      <file name="index.css" crc="501051119" ref="tablet>index"/>
+      <file name="iefonts_index.css" crc="4077343221" ref="tablet>index"/>
+      <file name="about.css" crc="4148449830" ref="tablet>about"/>
+      <file name="android.css" crc="4202909877" ref="tablet>android"/>
+      <file name="restaurant-pos.css" crc="344432136" ref="tablet>restaurant-pos"/>
+      <file name="services.css" crc="4242184309" ref="tablet>services"/>
+      <file name="iefonts_services.css" crc="128004115" ref="tablet>services"/>
+      <file name="retail-pos.css" crc="216870613" ref="tablet>retail-pos"/>
+    </folder>
+    <file name="index.html" crc="4157313511" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="about.html" crc="4134077060" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="services.html" crc="3993399087" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="restaurant-pos.html" crc="4223842670" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="retail-pos.html" crc="3951361089" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="focus-pos-systems.html" crc="4169569962" seo="true" mt="1588096025899" redirect="true"/>
+    <file name="comcash-systems.html" crc="3778550742" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="sam4s-touch-screen-terminals.html" crc="3919972303" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="sam4s-cash-registers.html" crc="4130886240" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="tabby.html" crc="4161805533" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="scanners.html" crc="4090582455" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="paperink-ribbons.html" crc="107020530" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="scales.html" crc="4042029153" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="cash-drawerstills.html" crc="438080016" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="facial-recognitio-fr700.html" crc="95910018" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="contact-us.html" crc="3979270132" seo="true" mt="1578600608555" redirect="true"/>
+    <file name="digital-signage.html" crc="316708712" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="barcode-printers.html" crc="499616683" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="ncc-pos.html" crc="7793118" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="ipad-pos.html" crc="129739673" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="hisense-tablets.html" crc="83940167" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="quest-tablets.html" crc="263352280" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="customer-displays.html" crc="530585827" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="kitchen-video.html" crc="3905226114" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="used.html" crc="4197865990" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="timestamps.html" crc="3931718406" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="clover.html" crc="3894495876" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="at-your-service.html" crc="3923213556" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="bars.html" crc="3828382438" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="cafe.html" crc="4233373719" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="food-trucks.html" crc="4078448101" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="frozen-yogurt.html" crc="531810176" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="stretched-thin.html" crc="3882488457" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="lathem.html" crc="499108824" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="rapidprint.html" crc="3902989720" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="quiet-print.html" crc="4039119437" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="age-verification.html" crc="971873" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="time-clocks.html" crc="331026606" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="acroprint.html" crc="527391148" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="text-insertion.html" crc="24681464" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="pcpoll.html" crc="3878961745" seo="true" mt="1580849818391" redirect="true"/>
+    <file name="android.html" crc="3939347104" seo="true" mt="1578600515636" redirect="true"/>
+    <file name="ct74.html" crc="18713696" seo="true" mt="1578600515636" redirect="true"/>
+  </folder>
+  <folder name="phone">
+    <folder name="css">
+      <file name="master_b-master.css" crc="4263624151" ref="phone>retail-pos:phone>focus-pos-systems:phone>comcash-systems:phone>sam4s-touch-screen-terminals:phone>sam4s-cash-registers:phone>tabby:phone>scanners:phone>paperink-ribbons:phone>scales:phone>cash-drawerstills:phone>facial-recognitio-fr700:phone>contact-us:phone>products:phone>digital-signage:phone>barcode-printers:phone>ncc-pos:phone>ipad-pos:phone>hisense-tablets:phone>quest-tablets:phone>kitchen-video:phone>customer-displays:phone>used:phone>clover:phone>timestamps:phone>at-your-service:phone>bars:phone>cafe:phone>food-trucks:phone>frozen-yogurt:phone>stretched-thin:phone>lathem:phone>rapidprint:phone>quiet-print:phone>age-verification:phone>time-clocks:phone>text-insertion:phone>acroprint:phone>android:phone>pcpoll:phone>ct74:phone>about:phone>services:phone>restaurant-pos"/>
+      <file name="master_a-master.css" crc="419779633" ref="phone>index"/>
+      <file name="retail-pos.css" crc="430857195" ref="phone>retail-pos"/>
+      <file name="iefonts_retail-pos.css" crc="3964570035" ref="phone>retail-pos"/>
+      <file name="focus-pos-systems.css" crc="532167794" ref="phone>focus-pos-systems"/>
+      <file name="iefonts_focus-pos-systems.css" crc="4003266141" ref="phone>focus-pos-systems"/>
+      <file name="comcash-systems.css" crc="137552230" ref="phone>comcash-systems"/>
+      <file name="iefonts_comcash-systems.css" crc="4159405635" ref="phone>comcash-systems"/>
+      <file name="sam4s-touch-screen-terminals.css" crc="4178458977" ref="phone>sam4s-touch-screen-terminals"/>
+      <file name="iefonts_sam4s-touch-screen-terminals.css" crc="120047815" ref="phone>sam4s-touch-screen-terminals"/>
+      <file name="sam4s-cash-registers.css" crc="165766794" ref="phone>sam4s-cash-registers"/>
+      <file name="iefonts_sam4s-cash-registers.css" crc="4172895464" ref="phone>sam4s-cash-registers"/>
+      <file name="tabby.css" crc="4293893003" ref="phone>tabby"/>
+      <file name="iefonts_tabby.css" crc="164955043" ref="phone>tabby"/>
+      <file name="scanners.css" crc="411348776" ref="phone>scanners"/>
+      <file name="iefonts_scanners.css" crc="3843096885" ref="phone>scanners"/>
+      <file name="paperink-ribbons.css" crc="123558743" ref="phone>paperink-ribbons"/>
+      <file name="iefonts_paperink-ribbons.css" crc="105964503" ref="phone>paperink-ribbons"/>
+      <file name="scales.css" crc="3899600466" ref="phone>scales"/>
+      <file name="iefonts_scales.css" crc="4115392494" ref="phone>scales"/>
+      <file name="cash-drawerstills.css" crc="4247234773" ref="phone>cash-drawerstills"/>
+      <file name="iefonts_cash-drawerstills.css" crc="454163309" ref="phone>cash-drawerstills"/>
+      <file name="facial-recognitio-fr700.css" crc="325712373" ref="phone>facial-recognitio-fr700"/>
+      <file name="iefonts_facial-recognitio-fr700.css" crc="258658361" ref="phone>facial-recognitio-fr700"/>
+      <file name="contact-us.css" crc="4145678599" ref="phone>contact-us"/>
+      <file name="iefonts_contact-us.css" crc="196103924" ref="phone>contact-us"/>
+      <file name="products.css" crc="443752372" ref="phone>products"/>
+      <file name="iefonts_products.css" crc="4175525683" ref="phone>products"/>
+      <file name="digital-signage.css" crc="4202549757" ref="phone>digital-signage"/>
+      <file name="iefonts_digital-signage.css" crc="6426538" ref="phone>digital-signage"/>
+      <file name="barcode-printers.css" crc="302961782" ref="phone>barcode-printers"/>
+      <file name="iefonts_barcode-printers.css" crc="463660292" ref="phone>barcode-printers"/>
+      <file name="ncc-pos.css" crc="4019345805" ref="phone>ncc-pos"/>
+      <file name="iefonts_ncc-pos.css" crc="3882035328" ref="phone>ncc-pos"/>
+      <file name="ipad-pos.css" crc="4168518051" ref="phone>ipad-pos"/>
+      <file name="iefonts_ipad-pos.css" crc="4069725606" ref="phone>ipad-pos"/>
+      <file name="hisense-tablets.css" crc="4181493638" ref="phone>hisense-tablets"/>
+      <file name="iefonts_hisense-tablets.css" crc="476466295" ref="phone>hisense-tablets"/>
+      <file name="quest-tablets.css" crc="160593293" ref="phone>quest-tablets"/>
+      <file name="iefonts_quest-tablets.css" crc="3901492869" ref="phone>quest-tablets"/>
+      <file name="kitchen-video.css" crc="177998444" ref="phone>kitchen-video"/>
+      <file name="iefonts_kitchen-video.css" crc="518345565" ref="phone>kitchen-video"/>
+      <file name="customer-displays.css" crc="358111112" ref="phone>customer-displays"/>
+      <file name="iefonts_customer-displays.css" crc="4219788731" ref="phone>customer-displays"/>
+      <file name="used.css" crc="4278204575" ref="phone>used"/>
+      <file name="iefonts_used.css" crc="297270515" ref="phone>used"/>
+      <file name="clover.css" crc="3785886036" ref="phone>clover"/>
+      <file name="iefonts_clover.css" crc="484827120" ref="phone>clover"/>
+      <file name="timestamps.css" crc="105400251" ref="phone>timestamps"/>
+      <file name="iefonts_timestamps.css" crc="4056550050" ref="phone>timestamps"/>
+      <file name="at-your-service.css" crc="354174559" ref="phone>at-your-service"/>
+      <file name="iefonts_at-your-service.css" crc="3834757600" ref="phone>at-your-service"/>
+      <file name="bars.css" crc="4151472792" ref="phone>bars"/>
+      <file name="iefonts_bars.css" crc="156548909" ref="phone>bars"/>
+      <file name="cafe.css" crc="70051167" ref="phone>cafe"/>
+      <file name="iefonts_cafe.css" crc="4258040934" ref="phone>cafe"/>
+      <file name="food-trucks.css" crc="4064734796" ref="phone>food-trucks"/>
+      <file name="iefonts_food-trucks.css" crc="44145752" ref="phone>food-trucks"/>
+      <file name="frozen-yogurt.css" crc="4268701005" ref="phone>frozen-yogurt"/>
+      <file name="iefonts_frozen-yogurt.css" crc="4008139994" ref="phone>frozen-yogurt"/>
+      <file name="stretched-thin.css" crc="14008220" ref="phone>stretched-thin"/>
+      <file name="iefonts_stretched-thin.css" crc="170802067" ref="phone>stretched-thin"/>
+      <file name="lathem.css" crc="3900437534" ref="phone>lathem"/>
+      <file name="iefonts_lathem.css" crc="3803882920" ref="phone>lathem"/>
+      <file name="rapidprint.css" crc="3879465130" ref="phone>rapidprint"/>
+      <file name="iefonts_rapidprint.css" crc="3782580518" ref="phone>rapidprint"/>
+      <file name="quiet-print.css" crc="425615436" ref="phone>quiet-print"/>
+      <file name="iefonts_quiet-print.css" crc="243573704" ref="phone>quiet-print"/>
+      <file name="age-verification.css" crc="4036927891" ref="phone>age-verification"/>
+      <file name="iefonts_age-verification.css" crc="3776889581" ref="phone>age-verification"/>
+      <file name="time-clocks.css" crc="3835062927" ref="phone>time-clocks"/>
+      <file name="iefonts_time-clocks.css" crc="510143027" ref="phone>time-clocks"/>
+      <file name="text-insertion.css" crc="4151125382" ref="phone>text-insertion"/>
+      <file name="iefonts_text-insertion.css" crc="491556630" ref="phone>text-insertion"/>
+      <file name="acroprint.css" crc="97162004" ref="phone>acroprint"/>
+      <file name="iefonts_acroprint.css" crc="4291589451" ref="phone>acroprint"/>
+      <file name="android.css" crc="44391914" ref="phone>android"/>
+      <file name="iefonts_android.css" crc="196103924" ref="phone>android"/>
+      <file name="pcpoll.css" crc="3864024531" ref="phone>pcpoll"/>
+      <file name="iefonts_pcpoll.css" crc="196103924" ref="phone>pcpoll"/>
+      <file name="ct74.css" crc="3769873448" ref="phone>ct74"/>
+      <file name="iefonts_ct74.css" crc="196103924" ref="phone>ct74"/>
+      <file name="index.css" crc="182963957" ref="phone>index"/>
+      <file name="iefonts_index.css" crc="3928999672" ref="phone>index"/>
+      <file name="about.css" crc="3874662033" ref="phone>about"/>
+      <file name="iefonts_about.css" crc="3950215521" ref="phone>about"/>
+      <file name="services.css" crc="4098000312" ref="phone>services"/>
+      <file name="iefonts_services.css" crc="328628905" ref="phone>services"/>
+      <file name="restaurant-pos.css" crc="4169500685" ref="phone>restaurant-pos"/>
+      <file name="iefonts_restaurant-pos.css" crc="4290723764" ref="phone>restaurant-pos"/>
+    </folder>
+    <file name="index.html" crc="248412691" seo="true" mt="1578600564214" redirect="true"/>
+    <file name="about.html" crc="4090200876" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="services.html" crc="215471917" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="restaurant-pos.html" crc="3963862691" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="retail-pos.html" crc="4249330913" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="focus-pos-systems.html" crc="3968920894" seo="true" mt="1588096116915" redirect="true"/>
+    <file name="comcash-systems.html" crc="492156134" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="sam4s-touch-screen-terminals.html" crc="143565027" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="sam4s-cash-registers.html" crc="136671476" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="tabby.html" crc="50269116" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="scanners.html" crc="3918315319" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="paperink-ribbons.html" crc="4054205899" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="scales.html" crc="229119929" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="cash-drawerstills.html" crc="392040988" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="facial-recognitio-fr700.html" crc="293300802" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="contact-us.html" crc="3794295306" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="products.html" crc="287860606" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="digital-signage.html" crc="3844089811" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="barcode-printers.html" crc="218715026" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="ncc-pos.html" crc="4126182421" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="ipad-pos.html" crc="269545865" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="hisense-tablets.html" crc="3893716599" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="quest-tablets.html" crc="4149596294" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="kitchen-video.html" crc="3834310334" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="customer-displays.html" crc="4185159047" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="used.html" crc="484768520" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="timestamps.html" crc="242256217" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="clover.html" crc="3842066417" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="at-your-service.html" crc="3870248087" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="bars.html" crc="4016238567" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="cafe.html" crc="4128607240" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="food-trucks.html" crc="433137010" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="frozen-yogurt.html" crc="7652895" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="stretched-thin.html" crc="3981636212" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="lathem.html" crc="3854163187" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="rapidprint.html" crc="153445746" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="quiet-print.html" crc="390475176" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="age-verification.html" crc="496047474" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="time-clocks.html" crc="119253627" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="acroprint.html" crc="304369403" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="text-insertion.html" crc="456170923" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="pcpoll.html" crc="334601074" seo="true" mt="1580849903674" redirect="true"/>
+    <file name="android.html" crc="3866519945" seo="true" mt="1578600586511" redirect="true"/>
+    <file name="ct74.html" crc="154408464" seo="true" mt="1578600586511" redirect="true"/>
+  </folder>
+  <file name="index.html" crc="152350635" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="about.html" crc="512081174" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="services.html" crc="307598035" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="contact-us.html" crc="4201170656" seo="true" mt="1578600642968" redirect="true"/>
+  <file name="restaurant-pos.html" crc="4076325461" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="facial-recognitio-fr700.html" crc="3980747788" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="cash-drawerstills.html" crc="3991217930" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="scales.html" crc="3844084646" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="paperink-ribbons.html" crc="4011896081" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="scanners.html" crc="3835611470" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="tabby.html" crc="421691880" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="sam4s-cash-registers.html" crc="4175302118" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="sam4s-touch-screen-terminals.html" crc="4017359523" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="comcash-systems.html" crc="3987618970" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="focus-pos-systems.html" crc="140976844" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="retail-pos.html" crc="52288779" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="digital-signage.html" crc="3850340416" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="barcode-printers.html" crc="3944004931" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="ncc-pos.html" crc="4091913545" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="ipad-pos.html" crc="4077235267" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="hisense-tablets.html" crc="4031193204" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="quest-tablets.html" crc="4175949282" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="customer-displays.html" crc="3946880237" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="kitchen-video.html" crc="4265744301" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="timestamps.html" crc="3998609810" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="used.html" crc="3840245636" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="clover.html" crc="86192620" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="at-your-service.html" crc="4111777203" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="bars.html" crc="4132588330" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="cafe.html" crc="4106268265" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="food-trucks.html" crc="4173281768" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="frozen-yogurt.html" crc="366583799" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="stretched-thin.html" crc="381431610" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="lathem.html" crc="4033573134" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="rapidprint.html" crc="318199135" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="quiet-print.html" crc="4019222109" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="age-verification.html" crc="4098485205" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="time-clocks.html" crc="136267870" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="acroprint.html" crc="3944908081" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="text-insertion.html" crc="4081867719" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="pcpoll.html" crc="4185362815" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="android.html" crc="3764146448" seo="true" mt="1610067313499" redirect="true"/>
+  <file name="ct74.html" crc="3771593256" seo="true" mt="1610067313499" redirect="true"/>
+</manifest>

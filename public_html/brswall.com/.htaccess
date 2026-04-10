@@ -1,0 +1,7 @@
+# Begin Muse Generated redirects
+# End Muse Generated redirects
+
+RewriteEngine On 
+RewriteCond %{SERVER_PORT} 80
+RewriteCond %{HTTP_HOST} ^(www\.)?brswall\.com
+RewriteRule ^(.*)$ https://www.brswall.com/$1 [R,L]

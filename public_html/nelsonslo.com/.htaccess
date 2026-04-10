@@ -1,0 +1,6 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP_HOST} ^(www\.)?nelsonslo\.com$ [NC]
+RewriteRule ^(.*)$ https://www.nelsonslo.com/$1 [L,R=301]
+</IfModule>

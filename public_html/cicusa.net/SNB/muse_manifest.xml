@@ -1,0 +1,658 @@
+<manifest alg="2" build="2017.0.2.363" opt="true" iceEnabled="true" iceMarkupVersion="2" iceEnabledOptions="link,responsive,cachebuster,textStyling" ftp_hostname="ftp://cicusa.net" ftp_rootfolder="/SNB" exportTarget="FTP" domain="http://www.cicusa.net/SNB" resolutions="1x" timestamp="1488177187715">
+  <folder name="css">
+    <file name="site_global.css" crc="4005700472"/>
+    <file name="master_a-master.css" crc="4075900716" ref="swirls:milkshakes:floatfrezice:burgers:location:sides:drinksaddons:salads:menu:contact:index:sandwiches:kids-favorites"/>
+    <file name="swirls.css" crc="44314488" ref="swirls"/>
+    <file name="milkshakes.css" crc="3879368412" ref="milkshakes"/>
+    <file name="floatfrezice.css" crc="452058473" ref="floatfrezice"/>
+    <file name="burgers.css" crc="130973612" ref="burgers"/>
+    <file name="iefonts_burgers.css" crc="3945741671" ref="burgers"/>
+    <file name="location.css" crc="475371955" ref="location"/>
+    <file name="sides.css" crc="3981595764" ref="sides"/>
+    <file name="drinksaddons.css" crc="3922935317" ref="drinksaddons"/>
+    <file name="salads.css" crc="448698467" ref="salads"/>
+    <file name="menu.css" crc="14180054" ref="menu"/>
+    <file name="contact.css" crc="4000297943" ref="contact"/>
+    <file name="index.css" crc="3978780016" ref="index"/>
+    <file name="sandwiches.css" crc="234229315" ref="sandwiches"/>
+    <file name="kids-favorites.css" crc="310069828" ref="kids-favorites"/>
+  </folder>
+  <folder name="scripts">
+    <file name="jquery-1.8.3.min.js" crc="209076791" ref="phone>index:phone>product:phone>location:phone>contact:phone>burgers:phone>sandwiches:phone>sides:phone>salad-choices:phone>kids-favorites:phone>milkshakes:phone>swirls:phone>floatsfrezice:phone>drinkaddons:phone>salads:tablet>index:tablet>menu:tablet>burgers:tablet>sandwiches:tablet>sides:tablet>kids-favorites:tablet>milkshakes:tablet>swirls:tablet>floatfrezice:tablet>drinksaddons:tablet>salads:tablet>location:tablet>contact:index:menu:location:contact:burgers:sandwiches:sides:kids-favorites:milkshakes:swirls:floatfrezice:drinksaddons:salads"/>
+    <file name="museutils.js" crc="4232573551" ref="phone>index:phone>product:phone>location:phone>contact:phone>burgers:phone>sandwiches:phone>sides:phone>salad-choices:phone>kids-favorites:phone>milkshakes:phone>swirls:phone>floatsfrezice:phone>drinkaddons:phone>salads:tablet>index:tablet>menu:tablet>burgers:tablet>sandwiches:tablet>sides:tablet>kids-favorites:tablet>milkshakes:tablet>swirls:tablet>floatfrezice:tablet>drinksaddons:tablet>salads:tablet>location:tablet>contact:index:menu:location:contact:burgers:sandwiches:sides:kids-favorites:milkshakes:swirls:floatfrezice:drinksaddons:salads"/>
+    <file name="whatinput.js" crc="86476730" ref="phone>index:phone>product:phone>location:phone>contact:phone>burgers:phone>sandwiches:phone>sides:phone>salad-choices:phone>kids-favorites:phone>milkshakes:phone>swirls:phone>floatsfrezice:phone>drinkaddons:phone>salads:tablet>index:tablet>menu:tablet>burgers:tablet>sandwiches:tablet>sides:tablet>kids-favorites:tablet>milkshakes:tablet>swirls:tablet>floatfrezice:tablet>drinksaddons:tablet>salads:tablet>location:tablet>contact:index:menu:location:contact:burgers:sandwiches:sides:kids-favorites:milkshakes:swirls:floatfrezice:drinksaddons:salads"/>
+    <file name="museconfig.js" crc="4152223963" ref="phone>index:phone>product:phone>location:phone>contact:phone>burgers:phone>sandwiches:phone>sides:phone>salad-choices:phone>kids-favorites:phone>milkshakes:phone>swirls:phone>floatsfrezice:phone>drinkaddons:phone>salads:tablet>index:tablet>menu:tablet>burgers:tablet>sandwiches:tablet>sides:tablet>kids-favorites:tablet>milkshakes:tablet>swirls:tablet>floatfrezice:tablet>drinksaddons:tablet>salads:tablet>location:tablet>contact:index:menu:location:contact:burgers:sandwiches:sides:kids-favorites:milkshakes:swirls:floatfrezice:drinksaddons:salads"/>
+    <file name="jquery.musemenu.js" crc="38860304" ref="phone>index:phone>product:phone>location:phone>contact:phone>burgers:phone>sandwiches:phone>sides:phone>salad-choices:phone>kids-favorites:phone>milkshakes:phone>swirls:phone>floatsfrezice:phone>drinkaddons:phone>salads:tablet>index:tablet>menu:tablet>burgers:tablet>sandwiches:tablet>sides:tablet>kids-favorites:tablet>milkshakes:tablet>swirls:tablet>floatfrezice:tablet>drinksaddons:tablet>salads:tablet>location:tablet>contact:index:menu:location:contact:burgers:sandwiches:sides:kids-favorites:milkshakes:swirls:floatfrezice:drinksaddons:salads"/>
+    <file name="webpro.js" crc="3770351119" ref="phone>index:phone>contact:tablet>index:tablet>contact:index:contact"/>
+    <file name="musewpslideshow.js" crc="4244742588" ref="phone>index:tablet>index:index"/>
+    <file name="jquery.museoverlay.js" crc="432750910" ref="phone>index:tablet>index:index"/>
+    <file name="touchswipe.js" crc="3912873526" ref="phone>index:tablet>index:index"/>
+    <file name="jquery.musepolyfill.bgsize.js" crc="3880853905" ref="phone>index:phone>product:phone>location:phone>contact:phone>burgers:phone>sandwiches:phone>sides:phone>salad-choices:phone>kids-favorites:phone>milkshakes:phone>swirls:phone>floatsfrezice:phone>drinkaddons:phone>salads"/>
+    <file name="jquery.watch.js" crc="3844535323" ref="phone>index:phone>product:phone>location:phone>contact:phone>burgers:phone>sandwiches:phone>sides:phone>salad-choices:phone>kids-favorites:phone>milkshakes:phone>swirls:phone>floatsfrezice:phone>drinkaddons:phone>salads:tablet>index:tablet>menu:tablet>burgers:tablet>sandwiches:tablet>sides:tablet>kids-favorites:tablet>milkshakes:tablet>swirls:tablet>floatfrezice:tablet>drinksaddons:tablet>salads:tablet>location:tablet>contact:index:menu:location:contact:burgers:sandwiches:sides:kids-favorites:milkshakes:swirls:floatfrezice:drinksaddons:salads"/>
+    <file name="html5shiv.js" crc="4241844378" ref="phone>index:phone>product:phone>location:phone>contact:phone>burgers:phone>sandwiches:phone>sides:phone>salad-choices:phone>kids-favorites:phone>milkshakes:phone>swirls:phone>floatsfrezice:phone>drinkaddons:phone>salads:tablet>index:tablet>menu:tablet>burgers:tablet>sandwiches:tablet>sides:tablet>kids-favorites:tablet>milkshakes:tablet>swirls:tablet>floatfrezice:tablet>drinksaddons:tablet>salads:tablet>location:tablet>contact:index:menu:location:contact:burgers:sandwiches:sides:kids-favorites:milkshakes:swirls:floatfrezice:drinksaddons:salads"/>
+    <file name="require.js" crc="4234670167" ref="phone>index:phone>product:phone>location:phone>contact:phone>burgers:phone>sandwiches:phone>sides:phone>salad-choices:phone>kids-favorites:phone>milkshakes:phone>swirls:phone>floatsfrezice:phone>drinkaddons:phone>salads:tablet>index:tablet>menu:tablet>burgers:tablet>sandwiches:tablet>sides:tablet>kids-favorites:tablet>milkshakes:tablet>swirls:tablet>floatfrezice:tablet>drinksaddons:tablet>salads:tablet>location:tablet>contact:index:menu:location:contact:burgers:sandwiches:sides:kids-favorites:milkshakes:swirls:floatfrezice:drinksaddons:salads"/>
+  </folder>
+  <folder name="images">
+    <file name="blank.gif" crc="4208392903" ref="phone>index:tablet>index:index"/>
+    <file name="img_7054154x109.jpg" crc="9636039" seo="true" ref="phone>index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="burger1160x800.jpg" crc="218350567" seo="true" ref="phone>index:index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="fries1160x800.jpg" crc="129120678" seo="true" ref="phone>index:index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="salad1160x800.jpg" crc="3852438750" seo="true" ref="phone>index:index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="orings1160x800.jpg" crc="4248414910" seo="true" ref="phone>index:index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="shakes1160x800.jpg" crc="480099427" seo="true" ref="phone>index:index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="split1160x800.jpg" crc="338525630" seo="true" ref="phone>index:index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="loading.gif" crc="3815509949" ref="phone>index:tablet>index:index"/>
+    <file name="portrait woman closeup eating a hamburger380x253.jpg" crc="3963425029" seo="true" ref="phone>index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="dribble.png" crc="267414294" seo="true" ref="phone>index:phone>product:phone>location:phone>contact:phone>burgers:phone>sandwiches:phone>sides:phone>salad-choices:phone>kids-favorites:phone>milkshakes:phone>swirls:phone>floatsfrezice:phone>drinkaddons:phone>salads:tablet>index:tablet>menu:tablet>burgers:tablet>sandwiches:tablet>sides:tablet>kids-favorites:tablet>milkshakes:tablet>swirls:tablet>floatfrezice:tablet>drinksaddons:tablet>salads:tablet>location:tablet>contact:index:menu:location:contact:burgers:sandwiches:sides:kids-favorites:milkshakes:swirls:floatfrezice:drinksaddons:salads">
+      <caption webpage="contact" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="milkshakes" alt=""/>
+      <caption webpage="milkshakes" alt=""/>
+      <caption webpage="milkshakes" alt=""/>
+      <caption webpage="location" alt=""/>
+      <caption webpage="location" alt=""/>
+      <caption webpage="location" alt=""/>
+      <caption webpage="product" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="drinksaddons" alt=""/>
+      <caption webpage="drinksaddons" alt=""/>
+      <caption webpage="floatfrezice" alt=""/>
+      <caption webpage="floatfrezice" alt=""/>
+      <caption webpage="salad-choices" alt=""/>
+      <caption webpage="sides" alt=""/>
+      <caption webpage="sides" alt=""/>
+      <caption webpage="sides" alt=""/>
+      <caption webpage="kids-favorites" alt=""/>
+      <caption webpage="kids-favorites" alt=""/>
+      <caption webpage="kids-favorites" alt=""/>
+      <caption webpage="floatsfrezice" alt=""/>
+      <caption webpage="burgers" alt=""/>
+      <caption webpage="burgers" alt=""/>
+      <caption webpage="burgers" alt=""/>
+      <caption webpage="salads" alt=""/>
+      <caption webpage="salads" alt=""/>
+      <caption webpage="salads" alt=""/>
+      <caption webpage="drinkaddons" alt=""/>
+      <caption webpage="sandwiches" alt=""/>
+      <caption webpage="sandwiches" alt=""/>
+      <caption webpage="sandwiches" alt=""/>
+      <caption webpage="swirls" alt=""/>
+      <caption webpage="swirls" alt=""/>
+      <caption webpage="swirls" alt=""/>
+      <caption webpage="menu" alt=""/>
+      <caption webpage="menu" alt=""/>
+    </file>
+    <file name="facebook.png" crc="388568102" seo="true" ref="phone>index:phone>product:phone>location:phone>contact:phone>burgers:phone>sandwiches:phone>sides:phone>salad-choices:phone>kids-favorites:phone>milkshakes:phone>swirls:phone>floatsfrezice:phone>drinkaddons:phone>salads:tablet>index:tablet>menu:tablet>burgers:tablet>sandwiches:tablet>sides:tablet>kids-favorites:tablet>milkshakes:tablet>swirls:tablet>floatfrezice:tablet>drinksaddons:tablet>salads:tablet>location:tablet>contact:index:menu:location:contact:burgers:sandwiches:sides:kids-favorites:milkshakes:swirls:floatfrezice:drinksaddons:salads">
+      <caption webpage="contact" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="milkshakes" alt=""/>
+      <caption webpage="milkshakes" alt=""/>
+      <caption webpage="milkshakes" alt=""/>
+      <caption webpage="location" alt=""/>
+      <caption webpage="location" alt=""/>
+      <caption webpage="location" alt=""/>
+      <caption webpage="product" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="drinksaddons" alt=""/>
+      <caption webpage="drinksaddons" alt=""/>
+      <caption webpage="floatfrezice" alt=""/>
+      <caption webpage="floatfrezice" alt=""/>
+      <caption webpage="salad-choices" alt=""/>
+      <caption webpage="sides" alt=""/>
+      <caption webpage="sides" alt=""/>
+      <caption webpage="sides" alt=""/>
+      <caption webpage="kids-favorites" alt=""/>
+      <caption webpage="kids-favorites" alt=""/>
+      <caption webpage="kids-favorites" alt=""/>
+      <caption webpage="floatsfrezice" alt=""/>
+      <caption webpage="burgers" alt=""/>
+      <caption webpage="burgers" alt=""/>
+      <caption webpage="burgers" alt=""/>
+      <caption webpage="salads" alt=""/>
+      <caption webpage="salads" alt=""/>
+      <caption webpage="salads" alt=""/>
+      <caption webpage="drinkaddons" alt=""/>
+      <caption webpage="sandwiches" alt=""/>
+      <caption webpage="sandwiches" alt=""/>
+      <caption webpage="sandwiches" alt=""/>
+      <caption webpage="swirls" alt=""/>
+      <caption webpage="swirls" alt=""/>
+      <caption webpage="swirls" alt=""/>
+      <caption webpage="menu" alt=""/>
+      <caption webpage="menu" alt=""/>
+    </file>
+    <file name="rss.png" crc="4264116971" seo="true" ref="phone>index:phone>product:phone>location:phone>contact:phone>burgers:phone>sandwiches:phone>sides:phone>salad-choices:phone>kids-favorites:phone>milkshakes:phone>swirls:phone>floatsfrezice:phone>drinkaddons:phone>salads:tablet>index:tablet>menu:tablet>burgers:tablet>sandwiches:tablet>sides:tablet>kids-favorites:tablet>milkshakes:tablet>swirls:tablet>floatfrezice:tablet>drinksaddons:tablet>salads:tablet>location:tablet>contact:index:menu:location:contact:burgers:sandwiches:sides:kids-favorites:milkshakes:swirls:floatfrezice:drinksaddons:salads">
+      <caption webpage="contact" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="milkshakes" alt=""/>
+      <caption webpage="milkshakes" alt=""/>
+      <caption webpage="milkshakes" alt=""/>
+      <caption webpage="location" alt=""/>
+      <caption webpage="location" alt=""/>
+      <caption webpage="location" alt=""/>
+      <caption webpage="product" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="drinksaddons" alt=""/>
+      <caption webpage="drinksaddons" alt=""/>
+      <caption webpage="floatfrezice" alt=""/>
+      <caption webpage="floatfrezice" alt=""/>
+      <caption webpage="salad-choices" alt=""/>
+      <caption webpage="sides" alt=""/>
+      <caption webpage="sides" alt=""/>
+      <caption webpage="sides" alt=""/>
+      <caption webpage="kids-favorites" alt=""/>
+      <caption webpage="kids-favorites" alt=""/>
+      <caption webpage="kids-favorites" alt=""/>
+      <caption webpage="floatsfrezice" alt=""/>
+      <caption webpage="burgers" alt=""/>
+      <caption webpage="burgers" alt=""/>
+      <caption webpage="burgers" alt=""/>
+      <caption webpage="salads" alt=""/>
+      <caption webpage="salads" alt=""/>
+      <caption webpage="salads" alt=""/>
+      <caption webpage="drinkaddons" alt=""/>
+      <caption webpage="sandwiches" alt=""/>
+      <caption webpage="sandwiches" alt=""/>
+      <caption webpage="sandwiches" alt=""/>
+      <caption webpage="swirls" alt=""/>
+      <caption webpage="swirls" alt=""/>
+      <caption webpage="swirls" alt=""/>
+      <caption webpage="menu" alt=""/>
+      <caption webpage="menu" alt=""/>
+    </file>
+    <file name="twitter.png" crc="411006314" seo="true" ref="phone>index:phone>product:phone>location:phone>contact:phone>burgers:phone>sandwiches:phone>sides:phone>salad-choices:phone>kids-favorites:phone>milkshakes:phone>swirls:phone>floatsfrezice:phone>drinkaddons:phone>salads:tablet>index:tablet>menu:tablet>burgers:tablet>sandwiches:tablet>sides:tablet>kids-favorites:tablet>milkshakes:tablet>swirls:tablet>floatfrezice:tablet>drinksaddons:tablet>salads:tablet>location:tablet>contact:index:menu:location:contact:burgers:sandwiches:sides:kids-favorites:milkshakes:swirls:floatfrezice:drinksaddons:salads">
+      <caption webpage="contact" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="milkshakes" alt=""/>
+      <caption webpage="milkshakes" alt=""/>
+      <caption webpage="milkshakes" alt=""/>
+      <caption webpage="location" alt=""/>
+      <caption webpage="location" alt=""/>
+      <caption webpage="location" alt=""/>
+      <caption webpage="product" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="drinksaddons" alt=""/>
+      <caption webpage="drinksaddons" alt=""/>
+      <caption webpage="floatfrezice" alt=""/>
+      <caption webpage="floatfrezice" alt=""/>
+      <caption webpage="salad-choices" alt=""/>
+      <caption webpage="sides" alt=""/>
+      <caption webpage="sides" alt=""/>
+      <caption webpage="sides" alt=""/>
+      <caption webpage="kids-favorites" alt=""/>
+      <caption webpage="kids-favorites" alt=""/>
+      <caption webpage="kids-favorites" alt=""/>
+      <caption webpage="floatsfrezice" alt=""/>
+      <caption webpage="burgers" alt=""/>
+      <caption webpage="burgers" alt=""/>
+      <caption webpage="burgers" alt=""/>
+      <caption webpage="salads" alt=""/>
+      <caption webpage="salads" alt=""/>
+      <caption webpage="salads" alt=""/>
+      <caption webpage="drinkaddons" alt=""/>
+      <caption webpage="sandwiches" alt=""/>
+      <caption webpage="sandwiches" alt=""/>
+      <caption webpage="sandwiches" alt=""/>
+      <caption webpage="swirls" alt=""/>
+      <caption webpage="swirls" alt=""/>
+      <caption webpage="swirls" alt=""/>
+      <caption webpage="menu" alt=""/>
+      <caption webpage="menu" alt=""/>
+    </file>
+    <file name="youtube.png" crc="280532321" seo="true" ref="phone>index:phone>product:phone>location:phone>contact:phone>burgers:phone>sandwiches:phone>sides:phone>salad-choices:phone>kids-favorites:phone>milkshakes:phone>swirls:phone>floatsfrezice:phone>drinkaddons:phone>salads:tablet>index:tablet>menu:tablet>burgers:tablet>sandwiches:tablet>sides:tablet>kids-favorites:tablet>milkshakes:tablet>swirls:tablet>floatfrezice:tablet>drinksaddons:tablet>salads:tablet>location:tablet>contact:index:menu:location:contact:burgers:sandwiches:sides:kids-favorites:milkshakes:swirls:floatfrezice:drinksaddons:salads">
+      <caption webpage="contact" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="milkshakes" alt=""/>
+      <caption webpage="milkshakes" alt=""/>
+      <caption webpage="milkshakes" alt=""/>
+      <caption webpage="location" alt=""/>
+      <caption webpage="location" alt=""/>
+      <caption webpage="location" alt=""/>
+      <caption webpage="product" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="drinksaddons" alt=""/>
+      <caption webpage="drinksaddons" alt=""/>
+      <caption webpage="floatfrezice" alt=""/>
+      <caption webpage="floatfrezice" alt=""/>
+      <caption webpage="salad-choices" alt=""/>
+      <caption webpage="sides" alt=""/>
+      <caption webpage="sides" alt=""/>
+      <caption webpage="sides" alt=""/>
+      <caption webpage="kids-favorites" alt=""/>
+      <caption webpage="kids-favorites" alt=""/>
+      <caption webpage="kids-favorites" alt=""/>
+      <caption webpage="floatsfrezice" alt=""/>
+      <caption webpage="burgers" alt=""/>
+      <caption webpage="burgers" alt=""/>
+      <caption webpage="burgers" alt=""/>
+      <caption webpage="salads" alt=""/>
+      <caption webpage="salads" alt=""/>
+      <caption webpage="salads" alt=""/>
+      <caption webpage="drinkaddons" alt=""/>
+      <caption webpage="sandwiches" alt=""/>
+      <caption webpage="sandwiches" alt=""/>
+      <caption webpage="sandwiches" alt=""/>
+      <caption webpage="swirls" alt=""/>
+      <caption webpage="swirls" alt=""/>
+      <caption webpage="swirls" alt=""/>
+      <caption webpage="menu" alt=""/>
+      <caption webpage="menu" alt=""/>
+    </file>
+    <file name="master_bg.jpg" crc="412167533" ref="phone>index:phone>product:phone>location:phone>contact:phone>burgers:phone>sandwiches:phone>sides:phone>salad-choices:phone>kids-favorites:phone>milkshakes:phone>swirls:phone>floatsfrezice:phone>drinkaddons:phone>salads">
+      <caption webpage="contact" alt=""/>
+      <caption webpage="milkshakes" alt=""/>
+      <caption webpage="location" alt=""/>
+      <caption webpage="product" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="salad-choices" alt=""/>
+      <caption webpage="sides" alt=""/>
+      <caption webpage="kids-favorites" alt=""/>
+      <caption webpage="floatsfrezice" alt=""/>
+      <caption webpage="burgers" alt=""/>
+      <caption webpage="salads" alt=""/>
+      <caption webpage="drinkaddons" alt=""/>
+      <caption webpage="sandwiches" alt=""/>
+      <caption webpage="swirls" alt=""/>
+    </file>
+    <file name="cute girl biting hamburger295x197.jpg" crc="145105944" seo="true" ref="phone>product">
+      <caption webpage="product" alt=""/>
+    </file>
+    <file name="img_7048.jpg" crc="499904164" seo="true" ref="phone>product:phone>burgers:tablet>menu:tablet>burgers:menu:burgers">
+      <caption webpage="burgers" alt=""/>
+      <caption webpage="burgers" alt=""/>
+      <caption webpage="burgers" alt=""/>
+      <caption webpage="product" alt=""/>
+      <caption webpage="menu" alt=""/>
+      <caption webpage="menu" alt=""/>
+    </file>
+    <file name="img_705585x65.jpg" crc="4242623855" seo="true" ref="phone>product">
+      <caption webpage="product" alt=""/>
+    </file>
+    <file name="img_7058.jpg" crc="4149468863" seo="true" ref="phone>product:phone>milkshakes:tablet>menu:tablet>milkshakes:menu:milkshakes">
+      <caption webpage="menu" alt=""/>
+      <caption webpage="menu" alt=""/>
+      <caption webpage="product" alt=""/>
+      <caption webpage="milkshakes" alt=""/>
+      <caption webpage="milkshakes" alt=""/>
+      <caption webpage="milkshakes" alt=""/>
+    </file>
+    <file name="captcha.png" crc="362548909" ref="phone>contact"/>
+    <file name="little girl eating a sandwich isolated202x286.jpg" crc="489236180" seo="true" ref="phone>burgers">
+      <caption webpage="burgers" alt=""/>
+    </file>
+    <file name="chicken sandwich185x124.jpg" crc="4005598147" seo="true" ref="phone>sandwiches">
+      <caption webpage="sandwiches" alt=""/>
+    </file>
+    <file name="img_7056.jpg" crc="3901482846" seo="true" ref="phone>sides:tablet>sides:sides">
+      <caption webpage="sides" alt=""/>
+      <caption webpage="sides" alt=""/>
+      <caption webpage="sides" alt=""/>
+    </file>
+    <file name="img_7055198x150.jpg" crc="508162332" seo="true" ref="phone>salad-choices">
+      <caption webpage="salad-choices" alt=""/>
+    </file>
+    <file name="little girl eating a sandwich isolated102x143.jpg" crc="46105841" seo="true" ref="phone>kids-favorites">
+      <caption webpage="kids-favorites" alt=""/>
+      <caption webpage="kids-favorites" alt=""/>
+    </file>
+    <file name="img_7057.jpg" crc="4091535558" seo="true" ref="phone>floatsfrezice:tablet>floatfrezice:floatfrezice">
+      <caption webpage="floatsfrezice" alt=""/>
+      <caption webpage="floatfrezice" alt=""/>
+      <caption webpage="floatfrezice" alt=""/>
+    </file>
+    <file name="img_7055160x121.jpg" crc="4044379967" seo="true" ref="phone>salads">
+      <caption webpage="salads" alt=""/>
+      <caption webpage="salads" alt=""/>
+    </file>
+    <file name="burger1160x800758x523.jpg" crc="3908935560" seo="true" ref="tablet>index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="fries1160x800758x523.jpg" crc="3822030749" seo="true" ref="tablet>index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="salad1160x800758x523.jpg" crc="3831415989" seo="true" ref="tablet>index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="orings1160x800758x523.jpg" crc="3855396668" seo="true" ref="tablet>index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="shakes1160x800758x523.jpg" crc="135368364" seo="true" ref="tablet>index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="split1160x800758x523.jpg" crc="4208937629" seo="true" ref="tablet>index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="img_7054203x143.jpg" crc="396137519" seo="true" ref="tablet>index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="portrait woman closeup eating a hamburger767x510.jpg" crc="4139354909" seo="true" ref="tablet>index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="img_7054.jpg" crc="143626761" ref="tablet>index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="img_7054-u19225-r-fr.png" crc="196837852" ref="tablet>index:index"/>
+    <file name="cute girl biting hamburger.jpg" crc="4164692556" seo="true" ref="tablet>menu:menu">
+      <caption webpage="menu" alt=""/>
+      <caption webpage="menu" alt=""/>
+    </file>
+    <file name="img_7055215x162.jpg" crc="123865741" seo="true" ref="tablet>menu">
+      <caption webpage="menu" alt=""/>
+      <caption webpage="menu" alt=""/>
+    </file>
+    <file name="little girl eating a sandwich isolated.jpg" crc="4088294843" seo="true" ref="tablet>burgers:burgers">
+      <caption webpage="burgers" alt=""/>
+      <caption webpage="burgers" alt=""/>
+    </file>
+    <file name="chicken sandwich464x310.jpg" crc="114472699" seo="true" ref="tablet>sandwiches">
+      <caption webpage="sandwiches" alt=""/>
+    </file>
+    <file name="captcha2.png" crc="362548909" ref="tablet>contact"/>
+    <file name="portrait woman closeup eating a hamburger-crop-u12513.jpg" crc="342927050" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="img_70542.jpg" crc="3978483642" seo="true" ref="index:menu:location:contact:burgers:sandwiches:sides:kids-favorites:milkshakes:swirls:floatfrezice:drinksaddons:salads">
+      <caption webpage="contact" alt=""/>
+      <caption webpage="milkshakes" alt=""/>
+      <caption webpage="location" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="drinksaddons" alt=""/>
+      <caption webpage="floatfrezice" alt=""/>
+      <caption webpage="burgers" alt=""/>
+      <caption webpage="sides" alt=""/>
+      <caption webpage="kids-favorites" alt=""/>
+      <caption webpage="swirls" alt=""/>
+      <caption webpage="salads" alt=""/>
+      <caption webpage="sandwiches" alt=""/>
+      <caption webpage="menu" alt=""/>
+    </file>
+    <file name="distressed_overlay.png" crc="4098533155" seo="true" ref="menu">
+      <caption webpage="menu" alt=""/>
+      <caption webpage="menu" alt=""/>
+    </file>
+    <file name="captcha3.png" crc="362548909" ref="contact"/>
+    <file name="chicken sandwich.jpg" crc="515977012" seo="true" ref="sandwiches">
+      <caption webpage="sandwiches" alt=""/>
+    </file>
+    <file name="little girl eating a sandwich isolated237x336.jpg" crc="4234769690" seo="true" ref="kids-favorites">
+      <caption webpage="kids-favorites" alt=""/>
+    </file>
+    <file name="img_7055.jpg" crc="344552147" seo="true" ref="salads">
+      <caption webpage="salads" alt=""/>
+    </file>
+  </folder>
+  <folder name="tablet">
+    <folder name="css">
+      <file name="master_a-master.css" crc="420137724" ref="tablet>location:tablet>menu:tablet>burgers:tablet>sandwiches:tablet>sides:tablet>kids-favorites:tablet>milkshakes:tablet>swirls:tablet>floatfrezice:tablet>drinksaddons:tablet>salads:tablet>index:tablet>contact"/>
+      <file name="location.css" crc="125356701" ref="tablet>location"/>
+      <file name="menu.css" crc="468288852" ref="tablet>menu"/>
+      <file name="burgers.css" crc="69265047" ref="tablet>burgers"/>
+      <file name="iefonts_burgers.css" crc="4147479340" ref="tablet>burgers"/>
+      <file name="sandwiches.css" crc="4216253670" ref="tablet>sandwiches"/>
+      <file name="sides.css" crc="3819632948" ref="tablet>sides"/>
+      <file name="kids-favorites.css" crc="3771169080" ref="tablet>kids-favorites"/>
+      <file name="milkshakes.css" crc="81817106" ref="tablet>milkshakes"/>
+      <file name="swirls.css" crc="4108998276" ref="tablet>swirls"/>
+      <file name="floatfrezice.css" crc="125598566" ref="tablet>floatfrezice"/>
+      <file name="drinksaddons.css" crc="3953870590" ref="tablet>drinksaddons"/>
+      <file name="salads.css" crc="428330436" ref="tablet>salads"/>
+      <file name="index.css" crc="341265416" ref="tablet>index"/>
+      <file name="contact.css" crc="398229331" ref="tablet>contact"/>
+    </folder>
+    <file name="index.html" crc="212340439" seo="true" mt="1488174620063" redirect="true"/>
+    <file name="menu.html" crc="4011388314" seo="true" mt="1488174620063" redirect="true"/>
+    <file name="burgers.html" crc="3866875494" seo="true" mt="1488174620063" redirect="true"/>
+    <file name="sandwiches.html" crc="4069095146" seo="true" mt="1488174620063" redirect="true"/>
+    <file name="sides.html" crc="380170432" seo="true" mt="1488174620063" redirect="true"/>
+    <file name="kids-favorites.html" crc="3955923434" seo="true" mt="1488174620063" redirect="true"/>
+    <file name="milkshakes.html" crc="4008323672" seo="true" mt="1488174620063" redirect="true"/>
+    <file name="swirls.html" crc="214567918" seo="true" mt="1488174620063" redirect="true"/>
+    <file name="floatfrezice.html" crc="3978721390" seo="true" mt="1488175099741" redirect="true"/>
+    <file name="drinksaddons.html" crc="229249917" seo="true" mt="1488174991970" redirect="true"/>
+    <file name="salads.html" crc="3822605829" seo="true" mt="1488174620063" redirect="true"/>
+    <file name="location.html" crc="4175994759" seo="true" mt="1488174620063" redirect="true"/>
+    <file name="contact.html" crc="193853198" seo="true" mt="1488174620063" redirect="true"/>
+  </folder>
+  <folder name="phone">
+    <folder name="css">
+      <file name="master_a-master.css" crc="191680388" ref="phone>floatsfrezice:phone>salad-choices:phone>drinkaddons:phone>swirls:phone>kids-favorites:phone>sandwiches:phone>index:phone>product:phone>salads:phone>location:phone>sides:phone>milkshakes:phone>contact:phone>burgers"/>
+      <file name="floatsfrezice.css" crc="3959986853" ref="phone>floatsfrezice"/>
+      <file name="salad-choices.css" crc="4063600903" ref="phone>salad-choices"/>
+      <file name="drinkaddons.css" crc="3809503491" ref="phone>drinkaddons"/>
+      <file name="swirls.css" crc="3964952464" ref="phone>swirls"/>
+      <file name="kids-favorites.css" crc="3856187333" ref="phone>kids-favorites"/>
+      <file name="sandwiches.css" crc="235435787" ref="phone>sandwiches"/>
+      <file name="index.css" crc="3912231679" ref="phone>index"/>
+      <file name="product.css" crc="482142211" ref="phone>product"/>
+      <file name="salads.css" crc="3862784111" ref="phone>salads"/>
+      <file name="location.css" crc="110647792" ref="phone>location"/>
+      <file name="sides.css" crc="141513046" ref="phone>sides"/>
+      <file name="milkshakes.css" crc="3807987698" ref="phone>milkshakes"/>
+      <file name="contact.css" crc="535703553" ref="phone>contact"/>
+      <file name="burgers.css" crc="283976590" ref="phone>burgers"/>
+      <file name="iefonts_burgers.css" crc="230807874" ref="phone>burgers"/>
+    </folder>
+    <file name="index.html" crc="198303563" seo="true" mt="1488175728397" redirect="true"/>
+    <file name="product.html" crc="74797189" seo="true" mt="1488175728397" redirect="true"/>
+    <file name="location.html" crc="352504554" seo="true" mt="1488175728397" redirect="true"/>
+    <file name="contact.html" crc="4289794781" seo="true" mt="1488175728397" redirect="true"/>
+    <file name="burgers.html" crc="4102492083" seo="true" mt="1488176213889" redirect="true"/>
+    <file name="sandwiches.html" crc="320894032" seo="true" mt="1488176257491" redirect="true"/>
+    <file name="sides.html" crc="103423316" seo="true" mt="1488176300547" redirect="true"/>
+    <file name="salad-choices.html" crc="4132120665" seo="true" mt="1488176325486" redirect="true"/>
+    <file name="kids-favorites.html" crc="467969985" seo="true" mt="1488176352027" redirect="true"/>
+    <file name="milkshakes.html" crc="525070668" seo="true" mt="1488176373088" redirect="true"/>
+    <file name="swirls.html" crc="426782213" seo="true" mt="1488176400803" redirect="true"/>
+    <file name="floatsfrezice.html" crc="220482041" seo="true" mt="1488176435993" redirect="true"/>
+    <file name="drinkaddons.html" crc="3911479196" seo="true" mt="1488175728397" redirect="true"/>
+    <file name="salads.html" crc="98966937" seo="true" mt="1488176471107" redirect="true"/>
+  </folder>
+  <file name="index.html" crc="474104482" seo="true" mt="1488158408195" redirect="true"/>
+  <file name="menu.html" crc="107946170" seo="true" mt="1488158408195" redirect="true"/>
+  <file name="location.html" crc="314907040" seo="true" mt="1488158408195" redirect="true"/>
+  <file name="contact.html" crc="4194792551" seo="true" mt="1488158408195" redirect="true"/>
+  <file name="burgers.html" crc="4197005962" seo="true" mt="1488158408195" redirect="true"/>
+  <file name="sandwiches.html" crc="95174234" seo="true" mt="1488173037008" redirect="true"/>
+  <file name="sides.html" crc="3899887003" seo="true" mt="1488173154577" redirect="true"/>
+  <file name="kids-favorites.html" crc="4255504899" seo="true" mt="1488158408195" redirect="true"/>
+  <file name="milkshakes.html" crc="115742942" seo="true" mt="1488173283804" redirect="true"/>
+  <file name="swirls.html" crc="218399141" seo="true" mt="1488158408195" redirect="true"/>
+  <file name="floatfrezice.html" crc="4113737441" seo="true" mt="1488173525855" redirect="true"/>
+  <file name="drinksaddons.html" crc="4016029144" seo="true" mt="1488173397767" redirect="true"/>
+  <file name="salads.html" crc="24367260" seo="true" mt="1488158408195" redirect="true"/>
+  <site>
+    <paragraphStyle className="normal_text" uid="U49"/>
+    <paragraphStyle className="bodytext" uid="U200"/>
+    <paragraphStyle className="bodytext-white" uid="U497"/>
+    <paragraphStyle className="heading1" uid="U498"/>
+    <paragraphStyle className="heading2" uid="U886"/>
+    <nestedListStyle className="nls-None" uid="U3165"/>
+  </site>
+  <renditions>
+    <rendition device="desktop">
+      <page name="HOME" filename="index.html" muse_href="page:U73" master="U6101">
+        <breakpoint uid="U3205" maxwidth="1080" minwidth="0" squishy="true"/>
+      </page>
+      <masterPage name="A-Master" master="U56" uid="U6101">
+        <breakpoint uid="U27971" maxwidth="1084" minwidth="0" squishy="false"/>
+      </masterPage>
+      <masterPage name="None" master="null" uid="U56">
+        <breakpoint uid="U3201" maxwidth="1160" minwidth="0" squishy="false"/>
+      </masterPage>
+      <page name="Menu" filename="menu.html" muse_href="page:U104" master="U6101">
+        <breakpoint uid="U3200" maxwidth="1080" minwidth="0" squishy="true"/>
+      </page>
+      <page name="Location" filename="location.html" muse_href="page:U113" master="U6101">
+        <breakpoint uid="U3207" maxwidth="1080" minwidth="0" squishy="true"/>
+      </page>
+      <page name="Contact" filename="contact.html" muse_href="page:U122" master="U6101">
+        <breakpoint uid="U3202" maxwidth="1080" minwidth="0" squishy="true"/>
+      </page>
+      <page name="Burgers" filename="burgers.html" muse_href="page:U4859" master="U6101">
+        <breakpoint uid="U4789" maxwidth="1080" minwidth="0" squishy="true"/>
+      </page>
+      <page name="Sandwiches" filename="sandwiches.html" muse_href="page:U5021" master="U6101">
+        <breakpoint uid="U4951" maxwidth="1080" minwidth="0" squishy="true"/>
+      </page>
+      <page name="Sides" filename="sides.html" muse_href="page:U5177" master="U6101">
+        <breakpoint uid="U5107" maxwidth="1080" minwidth="0" squishy="true"/>
+      </page>
+      <page name="Kids favorites" filename="kids-favorites.html" muse_href="page:U5489" master="U6101">
+        <breakpoint uid="U5419" maxwidth="1080" minwidth="0" squishy="true"/>
+      </page>
+      <page name="Milkshakes" filename="milkshakes.html" muse_href="page:U10057" master="U6101">
+        <breakpoint uid="U9987" maxwidth="1080" minwidth="0" squishy="true"/>
+      </page>
+      <page name="Swirls" filename="swirls.html" muse_href="page:U10184" master="U6101">
+        <breakpoint uid="U10114" maxwidth="1080" minwidth="0" squishy="true"/>
+      </page>
+      <page name="FloatFRezICE" filename="floatfrezice.html" muse_href="page:U10311" master="U6101">
+        <breakpoint uid="U10241" maxwidth="1080" minwidth="0" squishy="true"/>
+      </page>
+      <page name="Drinksaddons" filename="drinksaddons.html" muse_href="page:U10438" master="U6101">
+        <breakpoint uid="U10368" maxwidth="1080" minwidth="0" squishy="true"/>
+      </page>
+      <page name="Salads" filename="salads.html" muse_href="page:U13791" master="U6101">
+        <breakpoint uid="U13721" maxwidth="1080" minwidth="0" squishy="false"/>
+      </page>
+    </rendition>
+    <rendition device="tablet">
+      <page name="HOME" filename="index.html" muse_href="page:U18077" master="U17936">
+        <breakpoint uid="U18007" maxwidth="768" minwidth="0" squishy="false"/>
+      </page>
+      <masterPage name="A-Master" master="U17866" uid="U17936">
+        <breakpoint uid="U17937" maxwidth="768" minwidth="0" squishy="false"/>
+      </masterPage>
+      <masterPage name="None" master="null" uid="U17866">
+        <breakpoint uid="U17867" maxwidth="768" minwidth="0" squishy="false"/>
+      </masterPage>
+      <page name="Menu" filename="menu.html" muse_href="page:U18149" master="U17936">
+        <breakpoint uid="U18079" maxwidth="768" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Burgers" filename="burgers.html" muse_href="page:U18221" master="U17936">
+        <breakpoint uid="U18151" maxwidth="768" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Sandwiches" filename="sandwiches.html" muse_href="page:U18293" master="U17936">
+        <breakpoint uid="U18223" maxwidth="768" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Sides" filename="sides.html" muse_href="page:U18365" master="U17936">
+        <breakpoint uid="U18295" maxwidth="768" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Kids favorites" filename="kids-favorites.html" muse_href="page:U18509" master="U17936">
+        <breakpoint uid="U18439" maxwidth="768" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Milkshakes" filename="milkshakes.html" muse_href="page:U18581" master="U17936">
+        <breakpoint uid="U18511" maxwidth="768" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Swirls" filename="swirls.html" muse_href="page:U18653" master="U17936">
+        <breakpoint uid="U18583" maxwidth="768" minwidth="0" squishy="false"/>
+      </page>
+      <page name="FloatFRezICE" filename="floatfrezice.html" muse_href="page:U18725" master="U17936">
+        <breakpoint uid="U18655" maxwidth="768" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Drinksaddons" filename="drinksaddons.html" muse_href="page:U18797" master="U17936">
+        <breakpoint uid="U18727" maxwidth="768" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Salads" filename="salads.html" muse_href="page:U18869" master="U17936">
+        <breakpoint uid="U18799" maxwidth="768" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Location" filename="location.html" muse_href="page:U18941" master="U17936">
+        <breakpoint uid="U18871" maxwidth="768" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Contact" filename="contact.html" muse_href="page:U19013" master="U17936">
+        <breakpoint uid="U18943" maxwidth="768" minwidth="0" squishy="false"/>
+      </page>
+    </rendition>
+    <rendition device="phone">
+      <page name="HOME" filename="index.html" muse_href="page:U1048" master="U1036">
+        <breakpoint uid="U3203" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <masterPage name="A-Master" master="U1031" uid="U1036">
+        <breakpoint uid="U3204" maxwidth="380" minwidth="0" squishy="false"/>
+      </masterPage>
+      <masterPage name="None" master="null" uid="U1031">
+        <breakpoint uid="U3199" maxwidth="380" minwidth="0" squishy="false"/>
+      </masterPage>
+      <page name="PRODUCT" filename="product.html" muse_href="page:U1056" master="U1036">
+        <breakpoint uid="U3197" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="LOCATION" filename="location.html" muse_href="page:U1064" master="U1036">
+        <breakpoint uid="U3198" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Contact" filename="contact.html" muse_href="page:U1072" master="U1036">
+        <breakpoint uid="U3208" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Burgers" filename="burgers.html" muse_href="page:U21338" master="U1036">
+        <breakpoint uid="U21268" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Sandwiches" filename="sandwiches.html" muse_href="page:U21577" master="U1036">
+        <breakpoint uid="U21507" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Sides" filename="sides.html" muse_href="page:U21649" master="U1036">
+        <breakpoint uid="U21579" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Salad Choices" filename="salad-choices.html" muse_href="page:U21721" master="U1036">
+        <breakpoint uid="U21651" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Kids favorites" filename="kids-favorites.html" muse_href="page:U21793" master="U1036">
+        <breakpoint uid="U21723" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Milkshakes" filename="milkshakes.html" muse_href="page:U21865" master="U1036">
+        <breakpoint uid="U21795" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Swirls" filename="swirls.html" muse_href="page:U21937" master="U1036">
+        <breakpoint uid="U21867" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="FloatsFrezIce" filename="floatsfrezice.html" muse_href="page:U22009" master="U1036">
+        <breakpoint uid="U21939" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Drinkaddons" filename="drinkaddons.html" muse_href="page:U22081" master="U1036">
+        <breakpoint uid="U22011" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Salads" filename="salads.html" muse_href="page:U22153" master="U1036">
+        <breakpoint uid="U22083" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+    </rendition>
+  </renditions>
+</manifest>

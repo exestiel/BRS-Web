@@ -1,0 +1,627 @@
+<manifest alg="2" build="2017.0.4.363" opt="true" iceEnabled="true" iceMarkupVersion="2" iceEnabledOptions="link,responsive,cachebuster,textStyling" ftp_hostname="ftp://cicusa.net" ftp_rootfolder="/BRSWall" exportTarget="FTP" domain="http://cicusa.net/BRSWall" resolutions="1x" timestamp="1501785516381">
+  <folder name="css">
+    <file name="site_global.css" crc="4009575324"/>
+    <file name="master_red.css" crc="3810994061" ref="index:brochures"/>
+    <file name="index.css" crc="515032012" ref="index"/>
+    <file name="iefonts_index.css" crc="3804312615" ref="index"/>
+    <file name="brochures.css" crc="181553753" ref="brochures"/>
+  </folder>
+  <folder name="assets">
+    <file name="2017-price-book.pdf" crc="286102106" seo="true" mt="1484339783000"/>
+    <file name="brochure_epad.pdf" crc="4032215535" seo="true" mt="1468016770000"/>
+    <file name="brochure_er180u.pdf" crc="519682493" seo="true" mt="1470077425000"/>
+    <file name="brochure_gd7.pdf" crc="233197292" seo="true" mt="1423094554000"/>
+    <file name="brochure_hm518.pdf" crc="4196735402" seo="true" mt="1460570942000"/>
+    <file name="brochure_titan-160.pdf" crc="108326433" seo="true" mt="1485892577000"/>
+    <file name="brsbrochure_er265.pdf" crc="4097711172" seo="true" mt="1433189138000"/>
+    <file name="brsbrochure_er-5200m_5240m.pdf" crc="400453916" seo="true" mt="1433187808000"/>
+    <file name="brsbrochure-sps-500_series.pdf" crc="27189119" seo="true" mt="1433189540000"/>
+    <file name="dialtran.pdf" crc="493489347" seo="true" mt="1423158218000"/>
+    <file name="dt2x_dt4x_browbrs.pdf" crc="58114504" seo="true" mt="1444694201000"/>
+    <file name="era520_530ss.pdf" crc="4066907830" seo="true" mt="1423158268000"/>
+    <file name="fr700-4p-brochure.pdf" crc="3875508493" seo="true" mt="1423094509000"/>
+    <file name="2017-odv2.pdf" crc="4271859808" seo="true" mt="1485547332000"/>
+    <file name="2017-price-bookv2.pdf" crc="4175660838" seo="true" mt="1485547209000"/>
+    <file name="brochure_btp-m300.pdf" crc="4001003374" seo="true" mt="1485894028000"/>
+    <file name="brochure_sps2000qs.pdf" crc="4082372802" seo="true" mt="1485891838000"/>
+    <file name="brochure_er-900_series.pdf" crc="3814423959" seo="true" mt="1485892379000"/>
+    <file name="brochure_er-5215m.pdf" crc="291801903" seo="true" mt="1485892418000"/>
+    <file name="brochure_er5115ii.pdf" crc="3768729895" seo="true" mt="1485892445000"/>
+    <file name="brochure_er285m.pdf" crc="23999374" seo="true" mt="1485892490000"/>
+    <file name="s-2000---brochure-v042707.pdf" crc="4172163291" seo="true" mt="1485911701000"/>
+    <file name="s2000jr-brochure-e.pdf" crc="3995843220" seo="true" mt="1485911562000"/>
+    <file name="ap-1.pdf" crc="369647145" seo="true" mt="1485911489000"/>
+    <file name="tcx21_b.pdf" crc="3919292563" seo="true" mt="1485910485000"/>
+    <file name="pix21_b.pdf" crc="31977664" seo="true" mt="1485910415000"/>
+    <file name="mjr7000_b.pdf" crc="3781250221" seo="true" mt="1485910382000"/>
+    <file name="brochure_titan-160_ncc_relection_hospitality.pdf" crc="4022644518" seo="true" mt="1485909631000"/>
+    <file name="brochure_titan-160_ncc_relection_retail.pdf" crc="257470438" seo="true" mt="1485909661000"/>
+    <file name="brochure_btp-r180ii.pdf" crc="325571544" seo="true" mt="1485909517000"/>
+    <file name="brochure_btp-r580ii.pdf" crc="4152772671" seo="true" mt="1485909480000"/>
+    <file name="brochure_btp-r880np.pdf" crc="3907351392" seo="true" mt="1485909419000"/>
+    <file name="brochure_btp-r980iii.pdf" crc="4029743083" seo="true" mt="1485909387000"/>
+    <file name="brsdsv8.pdf" crc="472299664" seo="true" mt="1441213473000"/>
+    <file name="rpfullproductbroc.pdf" crc="450181940" seo="true" mt="1485976079000"/>
+    <file name="breeze-performance-aio-v10-5-15.pdf" crc="91136819" seo="true" mt="1485975330000"/>
+    <file name="orion-performance-v6-16-15.pdf" crc="3869139775" seo="true" mt="1485974561000"/>
+    <file name="quest-windows-tablet-v-8-14-15.pdf" crc="205903967" seo="true" mt="1485974490000"/>
+    <file name="bro-7000.pdf" crc="4170219865" seo="true" mt="1486067925000"/>
+    <file name="brochure_er-650_series.pdf" crc="494557520" seo="true" mt="1486067747000"/>
+    <file name="bro-390m.pdf" crc="450615555" seo="true" mt="1486067549000"/>
+    <file name="sam4s_er290.pdf" crc="3986574103" seo="true" mt="1486067393000"/>
+    <file name="voyager-95x0-general-duty-scanner-data-sheet-en.pdf" crc="324583384" seo="true" mt="1486066873000"/>
+    <file name="orbit-7120-orbitcg-7180-hands-free-scanner-data-sheet-en.pdf" crc="366328330" seo="true" mt="1486066797000"/>
+    <file name="brochure_model_93pos.pdf" crc="51243237" seo="true" mt="1486065621000"/>
+    <file name="cas-lp1000n-v20161110-e.pdf" crc="3875729194" seo="true" mt="1486063541000"/>
+    <file name="cas-pdii-brochure-e.pdf" crc="285645032" seo="true" mt="1486063383000"/>
+  </folder>
+  <folder name="scripts">
+    <file name="jquery-1.8.3.min.js" crc="209076791" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>contact:phone>news:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3:index:brochures"/>
+    <file name="museutils.js" crc="4216313831" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>contact:phone>news:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3:index:brochures"/>
+    <file name="whatinput.js" crc="86476730" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>contact:phone>news:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3:index:brochures"/>
+    <file name="museconfig.js" crc="4177022356" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>contact:phone>news:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3:index:brochures"/>
+    <file name="jquery.watch.js" crc="460461809" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>contact:phone>news:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3:index:brochures"/>
+    <file name="webpro.js" crc="4143865194" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>contact:phone>news:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3:index"/>
+    <file name="musewpslideshow.js" crc="3781122836" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>contact:phone>news:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3:index"/>
+    <file name="jquery.museoverlay.js" crc="4030747646" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>contact:phone>news:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3:index"/>
+    <file name="touchswipe.js" crc="4200445185" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>contact:phone>news:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3:index"/>
+    <file name="require.js" crc="3951022091" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>contact:phone>news:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3:index:brochures"/>
+  </folder>
+  <folder name="images">
+    <file name="grid.png" crc="196005927" seo="true" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>contact:phone>news:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3">
+      <caption webpage="work2" alt=""/>
+      <caption webpage="news3" alt=""/>
+      <caption webpage="news" alt=""/>
+      <caption webpage="contact3" alt=""/>
+      <caption webpage="home3" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="about3" alt=""/>
+      <caption webpage="about2" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="work" alt=""/>
+      <caption webpage="contact2" alt=""/>
+      <caption webpage="home2" alt=""/>
+      <caption webpage="news2" alt=""/>
+      <caption webpage="work3" alt=""/>
+      <caption webpage="about" alt=""/>
+    </file>
+    <file name="home.png" crc="3992881126" seo="true" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>contact:phone>news:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3">
+      <caption webpage="work2" alt=""/>
+      <caption webpage="news3" alt=""/>
+      <caption webpage="news" alt=""/>
+      <caption webpage="contact3" alt=""/>
+      <caption webpage="contact3" alt=""/>
+      <caption webpage="home3" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="about3" alt=""/>
+      <caption webpage="about2" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="work" alt=""/>
+      <caption webpage="contact2" alt=""/>
+      <caption webpage="contact2" alt=""/>
+      <caption webpage="home2" alt=""/>
+      <caption webpage="news2" alt=""/>
+      <caption webpage="work3" alt=""/>
+      <caption webpage="about" alt=""/>
+    </file>
+    <file name="about.png" crc="3836580388" seo="true" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>contact:phone>news:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3">
+      <caption webpage="work2" alt=""/>
+      <caption webpage="news3" alt=""/>
+      <caption webpage="news" alt=""/>
+      <caption webpage="contact3" alt=""/>
+      <caption webpage="home3" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="about3" alt=""/>
+      <caption webpage="about2" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="work" alt=""/>
+      <caption webpage="contact2" alt=""/>
+      <caption webpage="home2" alt=""/>
+      <caption webpage="news2" alt=""/>
+      <caption webpage="work3" alt=""/>
+      <caption webpage="about" alt=""/>
+    </file>
+    <file name="work.png" crc="37016192" seo="true" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>contact:phone>news:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3">
+      <caption webpage="work2" alt=""/>
+      <caption webpage="news3" alt=""/>
+      <caption webpage="news" alt=""/>
+      <caption webpage="contact3" alt=""/>
+      <caption webpage="home3" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="about3" alt=""/>
+      <caption webpage="about2" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="work" alt=""/>
+      <caption webpage="contact2" alt=""/>
+      <caption webpage="home2" alt=""/>
+      <caption webpage="news2" alt=""/>
+      <caption webpage="work3" alt=""/>
+      <caption webpage="about" alt=""/>
+    </file>
+    <file name="news.png" crc="365710425" seo="true" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>contact:phone>news:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3">
+      <caption webpage="work2" alt=""/>
+      <caption webpage="news3" alt=""/>
+      <caption webpage="news" alt=""/>
+      <caption webpage="contact3" alt=""/>
+      <caption webpage="home3" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="about3" alt=""/>
+      <caption webpage="about2" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="work" alt=""/>
+      <caption webpage="contact2" alt=""/>
+      <caption webpage="home2" alt=""/>
+      <caption webpage="news2" alt=""/>
+      <caption webpage="work3" alt=""/>
+      <caption webpage="about" alt=""/>
+    </file>
+    <file name="phone.png" crc="4194709506" seo="true" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>contact:phone>news:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3">
+      <caption webpage="work2" alt=""/>
+      <caption webpage="news3" alt=""/>
+      <caption webpage="news" alt=""/>
+      <caption webpage="contact3" alt=""/>
+      <caption webpage="contact3" alt=""/>
+      <caption webpage="home3" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="about3" alt=""/>
+      <caption webpage="about2" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="work" alt=""/>
+      <caption webpage="contact2" alt=""/>
+      <caption webpage="contact2" alt=""/>
+      <caption webpage="home2" alt=""/>
+      <caption webpage="news2" alt=""/>
+      <caption webpage="work3" alt=""/>
+      <caption webpage="about" alt=""/>
+    </file>
+    <file name="1.jpg" crc="4156739638" seo="true" ref="phone>index:phone>about:phone>work:phone>contact:phone>news">
+      <caption webpage="index" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="news" alt=""/>
+      <caption webpage="about" alt=""/>
+      <caption webpage="work" alt=""/>
+    </file>
+    <file name="2.jpg" crc="226416771" seo="true" ref="phone>index:phone>about:phone>work:phone>contact:phone>news">
+      <caption webpage="index" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="news" alt=""/>
+      <caption webpage="about" alt=""/>
+      <caption webpage="work" alt=""/>
+    </file>
+    <file name="arrows.png" crc="4263359184" seo="true" ref="phone>index:phone>home2:phone>home3:phone>work:phone>work2:phone>work3">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="home2" alt=""/>
+      <caption webpage="home2" alt=""/>
+      <caption webpage="work" alt=""/>
+      <caption webpage="work" alt=""/>
+      <caption webpage="work3" alt=""/>
+      <caption webpage="work3" alt=""/>
+      <caption webpage="work2" alt=""/>
+      <caption webpage="work2" alt=""/>
+      <caption webpage="home3" alt=""/>
+      <caption webpage="home3" alt=""/>
+    </file>
+    <file name="3.jpg" crc="261865606" seo="true" ref="phone>index:phone>about:phone>work:phone>news:index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="news" alt=""/>
+      <caption webpage="about" alt=""/>
+      <caption webpage="work" alt=""/>
+    </file>
+    <file name="blank.gif" crc="4208392903" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>news:phone>about2:phone>work2:phone>news2:phone>about3:phone>work3:phone>news3:index"/>
+    <file name="3(1).jpg" crc="4207470925" seo="true" ref="phone>index:phone>about:phone>work:phone>news">
+      <caption webpage="index" alt=""/>
+      <caption webpage="news" alt=""/>
+      <caption webpage="about" alt=""/>
+      <caption webpage="work" alt=""/>
+    </file>
+    <file name="3(2).jpg" crc="66606663" seo="true" ref="phone>index:phone>about:phone>work:phone>news">
+      <caption webpage="index" alt=""/>
+      <caption webpage="news" alt=""/>
+      <caption webpage="about" alt=""/>
+      <caption webpage="work" alt=""/>
+    </file>
+    <file name="loading.gif" crc="3815509949" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>news:phone>about2:phone>work2:phone>news2:phone>about3:phone>work3:phone>news3:index"/>
+    <file name="twitter.png" crc="214988947" seo="true" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>contact:phone>news:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3">
+      <caption webpage="work2" alt=""/>
+      <caption webpage="news3" alt=""/>
+      <caption webpage="news" alt=""/>
+      <caption webpage="contact3" alt=""/>
+      <caption webpage="home3" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="about3" alt=""/>
+      <caption webpage="about2" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="work" alt=""/>
+      <caption webpage="contact2" alt=""/>
+      <caption webpage="home2" alt=""/>
+      <caption webpage="news2" alt=""/>
+      <caption webpage="work3" alt=""/>
+      <caption webpage="about" alt=""/>
+    </file>
+    <file name="facebook.png" crc="4004513099" seo="true" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>contact:phone>news:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3">
+      <caption webpage="work2" alt=""/>
+      <caption webpage="news3" alt=""/>
+      <caption webpage="news" alt=""/>
+      <caption webpage="contact3" alt=""/>
+      <caption webpage="home3" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="about3" alt=""/>
+      <caption webpage="about2" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="work" alt=""/>
+      <caption webpage="contact2" alt=""/>
+      <caption webpage="home2" alt=""/>
+      <caption webpage="news2" alt=""/>
+      <caption webpage="work3" alt=""/>
+      <caption webpage="about" alt=""/>
+    </file>
+    <file name="linkedin.png" crc="3918869041" seo="true" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>contact:phone>news:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3">
+      <caption webpage="work2" alt=""/>
+      <caption webpage="news3" alt=""/>
+      <caption webpage="news" alt=""/>
+      <caption webpage="contact3" alt=""/>
+      <caption webpage="home3" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="about3" alt=""/>
+      <caption webpage="about2" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="work" alt=""/>
+      <caption webpage="contact2" alt=""/>
+      <caption webpage="home2" alt=""/>
+      <caption webpage="news2" alt=""/>
+      <caption webpage="work3" alt=""/>
+      <caption webpage="about" alt=""/>
+    </file>
+    <file name="youtube.png" crc="464058723" seo="true" ref="phone>index:phone>home2:phone>home3:phone>about:phone>work:phone>contact:phone>news:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3">
+      <caption webpage="work2" alt=""/>
+      <caption webpage="news3" alt=""/>
+      <caption webpage="news" alt=""/>
+      <caption webpage="contact3" alt=""/>
+      <caption webpage="home3" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="about3" alt=""/>
+      <caption webpage="about2" alt=""/>
+      <caption webpage="contact" alt=""/>
+      <caption webpage="work" alt=""/>
+      <caption webpage="contact2" alt=""/>
+      <caption webpage="home2" alt=""/>
+      <caption webpage="news2" alt=""/>
+      <caption webpage="work3" alt=""/>
+      <caption webpage="about" alt=""/>
+    </file>
+    <file name="356x208.jpg" crc="62514106" seo="true" ref="phone>home2:phone>home3:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3">
+      <caption webpage="work2" alt=""/>
+      <caption webpage="contact2" alt=""/>
+      <caption webpage="news3" alt=""/>
+      <caption webpage="about2" alt=""/>
+      <caption webpage="home3" alt=""/>
+      <caption webpage="home2" alt=""/>
+      <caption webpage="news2" alt=""/>
+      <caption webpage="about3" alt=""/>
+      <caption webpage="work3" alt=""/>
+      <caption webpage="contact3" alt=""/>
+    </file>
+    <file name="176x208.jpg" crc="4173568010" seo="true" ref="phone>home2:phone>home3:phone>about2:phone>work2:phone>contact2:phone>news2:phone>about3:phone>work3:phone>contact3:phone>news3">
+      <caption webpage="work2" alt=""/>
+      <caption webpage="contact2" alt=""/>
+      <caption webpage="news3" alt=""/>
+      <caption webpage="about2" alt=""/>
+      <caption webpage="home3" alt=""/>
+      <caption webpage="home2" alt=""/>
+      <caption webpage="news2" alt=""/>
+      <caption webpage="about3" alt=""/>
+      <caption webpage="work3" alt=""/>
+      <caption webpage="contact3" alt=""/>
+    </file>
+    <file name="492x236(1).jpg" crc="290182027" seo="true" ref="phone>home2:phone>home3:phone>about2:phone>work2:phone>news2:phone>about3:phone>work3:phone>news3">
+      <caption webpage="work2" alt=""/>
+      <caption webpage="work3" alt=""/>
+      <caption webpage="news3" alt=""/>
+      <caption webpage="about2" alt=""/>
+      <caption webpage="home3" alt=""/>
+      <caption webpage="home2" alt=""/>
+      <caption webpage="news2" alt=""/>
+      <caption webpage="about3" alt=""/>
+    </file>
+    <file name="492x236(2).jpg" crc="4042188659" seo="true" ref="phone>home2:phone>home3:phone>about2:phone>work2:phone>news2:phone>about3:phone>work3:phone>news3">
+      <caption webpage="work2" alt=""/>
+      <caption webpage="work3" alt=""/>
+      <caption webpage="news3" alt=""/>
+      <caption webpage="about2" alt=""/>
+      <caption webpage="home3" alt=""/>
+      <caption webpage="home2" alt=""/>
+      <caption webpage="news2" alt=""/>
+      <caption webpage="about3" alt=""/>
+    </file>
+    <file name="492x236.jpg" crc="212918145" seo="true" ref="phone>home2:phone>home3:phone>about2:phone>work2:phone>news2:phone>about3:phone>work3:phone>news3">
+      <caption webpage="work2" alt=""/>
+      <caption webpage="work3" alt=""/>
+      <caption webpage="news3" alt=""/>
+      <caption webpage="about2" alt=""/>
+      <caption webpage="home3" alt=""/>
+      <caption webpage="home2" alt=""/>
+      <caption webpage="news2" alt=""/>
+      <caption webpage="about3" alt=""/>
+    </file>
+    <file name="email-u17371.png" crc="4019198167" ref="phone>contact"/>
+    <file name="email-u18386.png" crc="4019198167" ref="phone>contact2"/>
+    <file name="email-u19355.png" crc="4019198167" ref="phone>contact3"/>
+    <file name="1(1).jpg" crc="56156150" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="1(2).jpg" crc="4118621632" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="1(3).jpg" crc="4194992712" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="bakersfield_ca_-_sign2.jpg" crc="3821538067" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="180u-lg.gif" crc="494785868" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="265-lg.gif" crc="380965475" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="530ft-lg.gif" crc="4038211885" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="5200m-lg.gif" crc="4032224061" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="breeze-20front-right-20view.jpg" crc="4192589660" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="er-180u.jpg" crc="231449584" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="quest-tablet_alt1.jpg" crc="115330853" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="spt-4500-ncc-lg.gif" crc="144189888" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="titan160lg.gif" crc="302341292" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="6.jpg" crc="183274093" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="focusmobpic1.jpg" crc="4285417255" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="8(3).jpg" crc="73572362" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="8(1).jpg" crc="4055844052" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="8.jpg" crc="3893562741" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="8(2).jpg" crc="3843253727" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="8(4).jpg" crc="4129916323" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="8(5).jpg" crc="3841368819" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="8(6).jpg" crc="4290609958" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="2002nplg.gif" crc="3924632145" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="734ss.jpg" crc="4016673707" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="bclover10.jpg" crc="3989384633" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="tcx21usa.jpg" crc="317588891" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="2017 odbrochures_page_1 (2).jpg" crc="4208774841" seo="true" ref="brochures">
+      <caption webpage="brochures" alt=""/>
+    </file>
+    <file name="2017 odbrochures_page_2 (2).jpg" crc="3909034453" seo="true" ref="brochures">
+      <caption webpage="brochures" alt=""/>
+    </file>
+    <file name="2017 odbrochures_page_3 (3).jpg" crc="111197188" seo="true" ref="brochures">
+      <caption webpage="brochures" alt=""/>
+    </file>
+  </folder>
+  <folder name="phone">
+    <folder name="css">
+      <file name="master_red.css" crc="3889809863" ref="phone>contact:phone>news:phone>work:phone>about:phone>index"/>
+      <file name="master_blue.css" crc="4157811025" ref="phone>news2:phone>work2:phone>contact2:phone>home2:phone>about2"/>
+      <file name="master_green.css" crc="86259242" ref="phone>home3:phone>news3:phone>about3:phone>contact3:phone>work3"/>
+      <file name="contact.css" crc="368178303" ref="phone>contact"/>
+      <file name="iefonts_contact.css" crc="318671706" ref="phone>contact"/>
+      <file name="news2.css" crc="4140138972" ref="phone>news2"/>
+      <file name="iefonts_news2.css" crc="4038246939" ref="phone>news2"/>
+      <file name="work2.css" crc="99763410" ref="phone>work2"/>
+      <file name="iefonts_work2.css" crc="216209890" ref="phone>work2"/>
+      <file name="home3.css" crc="3870520107" ref="phone>home3"/>
+      <file name="iefonts_home3.css" crc="3827235332" ref="phone>home3"/>
+      <file name="news.css" crc="4034993018" ref="phone>news"/>
+      <file name="iefonts_news.css" crc="3781092712" ref="phone>news"/>
+      <file name="news3.css" crc="4213659078" ref="phone>news3"/>
+      <file name="iefonts_news3.css" crc="464996985" ref="phone>news3"/>
+      <file name="work.css" crc="480275181" ref="phone>work"/>
+      <file name="iefonts_work.css" crc="487153514" ref="phone>work"/>
+      <file name="about3.css" crc="385716512" ref="phone>about3"/>
+      <file name="iefonts_about3.css" crc="4284860587" ref="phone>about3"/>
+      <file name="contact2.css" crc="4116380900" ref="phone>contact2"/>
+      <file name="iefonts_contact2.css" crc="3917968827" ref="phone>contact2"/>
+      <file name="about.css" crc="66046806" ref="phone>about"/>
+      <file name="iefonts_about.css" crc="4156058759" ref="phone>about"/>
+      <file name="index.css" crc="512148639" ref="phone>index"/>
+      <file name="iefonts_index.css" crc="64581827" ref="phone>index"/>
+      <file name="contact3.css" crc="3781062297" ref="phone>contact3"/>
+      <file name="iefonts_contact3.css" crc="3990294089" ref="phone>contact3"/>
+      <file name="home2.css" crc="4059916570" ref="phone>home2"/>
+      <file name="iefonts_home2.css" crc="4234467874" ref="phone>home2"/>
+      <file name="work3.css" crc="250353877" ref="phone>work3"/>
+      <file name="iefonts_work3.css" crc="3876561623" ref="phone>work3"/>
+      <file name="about2.css" crc="4257784492" ref="phone>about2"/>
+      <file name="iefonts_about2.css" crc="61016094" ref="phone>about2"/>
+    </folder>
+    <file name="index.html" crc="101611208" seo="true" mt="1484175620041" redirect="true"/>
+    <file name="home2.html" crc="128297949" seo="true" mt="1485802396347" redirect="true"/>
+    <file name="home3.html" crc="523985647" seo="true" mt="1485802401439" redirect="true"/>
+    <file name="about.html" crc="335412812" seo="true" mt="1484340424996" redirect="true"/>
+    <file name="work.html" crc="49636586" seo="true" mt="1484340430195" redirect="true"/>
+    <file name="contact.html" crc="4134424257" seo="true" mt="1484340435061" redirect="true"/>
+    <file name="news.html" crc="504547611" seo="true" mt="1484340440569" redirect="true"/>
+    <file name="about2.html" crc="371049019" seo="true" mt="1485802408205" redirect="true"/>
+    <file name="work2.html" crc="3839500084" seo="true" mt="1485802414044" redirect="true"/>
+    <file name="contact2.html" crc="3813434790" seo="true" mt="1485802419575" redirect="true"/>
+    <file name="news2.html" crc="288793256" seo="true" mt="1485802424331" redirect="true"/>
+    <file name="about3.html" crc="3807258079" seo="true" mt="1485802428487" redirect="true"/>
+    <file name="work3.html" crc="3986264871" seo="true" mt="1485802433193" redirect="true"/>
+    <file name="contact3.html" crc="120214726" seo="true" mt="1485802443476" redirect="true"/>
+    <file name="news3.html" crc="4030645260" seo="true" mt="1485802438445" redirect="true"/>
+  </folder>
+  <file name="index.html" crc="123128697" seo="true" mt="1501785469372" redirect="true"/>
+  <file name="brochures.html" crc="314136255" seo="true" mt="1501784249442" redirect="true"/>
+  <site>
+    <asset filename="2017-price-book.pdf" muse_href="upload:U25829"/>
+    <asset filename="brochure_epad.pdf" muse_href="upload:U27376"/>
+    <asset filename="brochure_er180u.pdf" muse_href="upload:U27381"/>
+    <asset filename="brochure_gd7.pdf" muse_href="upload:U27386"/>
+    <asset filename="brochure_hm518.pdf" muse_href="upload:U27391"/>
+    <asset filename="brochure_titan-160.pdf" muse_href="upload:U27396"/>
+    <asset filename="brsbrochure_er265.pdf" muse_href="upload:U27404"/>
+    <asset filename="brsbrochure_er-5200m_5240m.pdf" muse_href="upload:U27409"/>
+    <asset filename="brsbrochure-sps-500_series.pdf" muse_href="upload:U27417"/>
+    <asset filename="dialtran.pdf" muse_href="upload:U27422"/>
+    <asset filename="dt2x_dt4x_browbrs.pdf" muse_href="upload:U27427"/>
+    <asset filename="era520_530ss.pdf" muse_href="upload:U27432"/>
+    <asset filename="fr700-4p-brochure.pdf" muse_href="upload:U27437"/>
+    <asset filename="2017-odv2.pdf" muse_href="upload:U27448"/>
+    <asset filename="2017-price-bookv2.pdf" muse_href="upload:U27450"/>
+    <asset filename="brochure_btp-m300.pdf" muse_href="upload:U27901"/>
+    <asset filename="brochure_sps2000qs.pdf" muse_href="upload:U27909"/>
+    <asset filename="brochure_er-900_series.pdf" muse_href="upload:U27935"/>
+    <asset filename="brochure_er-5215m.pdf" muse_href="upload:U27943"/>
+    <asset filename="brochure_er5115ii.pdf" muse_href="upload:U27964"/>
+    <asset filename="brochure_er285m.pdf" muse_href="upload:U27972"/>
+    <asset filename="s-2000---brochure-v042707.pdf" muse_href="upload:U27980"/>
+    <asset filename="s2000jr-brochure-e.pdf" muse_href="upload:U28000"/>
+    <asset filename="ap-1.pdf" muse_href="upload:U28008"/>
+    <asset filename="tcx21_b.pdf" muse_href="upload:U28016"/>
+    <asset filename="pix21_b.pdf" muse_href="upload:U28030"/>
+    <asset filename="mjr7000_b.pdf" muse_href="upload:U28038"/>
+    <asset filename="brochure_titan-160_ncc_relection_hospitality.pdf" muse_href="upload:U28040"/>
+    <asset filename="brochure_titan-160_ncc_relection_retail.pdf" muse_href="upload:U28042"/>
+    <asset filename="brochure_btp-r180ii.pdf" muse_href="upload:U28074"/>
+    <asset filename="brochure_btp-r580ii.pdf" muse_href="upload:U28076"/>
+    <asset filename="brochure_btp-r880np.pdf" muse_href="upload:U28078"/>
+    <asset filename="brochure_btp-r980iii.pdf" muse_href="upload:U28080"/>
+    <asset filename="brsdsv8.pdf" muse_href="upload:U28112"/>
+    <asset filename="rpfullproductbroc.pdf" muse_href="upload:U28138"/>
+    <asset filename="breeze-performance-aio-v10-5-15.pdf" muse_href="upload:U28176"/>
+    <asset filename="orion-performance-v6-16-15.pdf" muse_href="upload:U28190"/>
+    <asset filename="quest-windows-tablet-v-8-14-15.pdf" muse_href="upload:U28228"/>
+    <asset filename="bro-7000.pdf" muse_href="upload:U28248"/>
+    <asset filename="brochure_er-650_series.pdf" muse_href="upload:U28262"/>
+    <asset filename="bro-390m.pdf" muse_href="upload:U28270"/>
+    <asset filename="sam4s_er290.pdf" muse_href="upload:U28284"/>
+    <asset filename="voyager-95x0-general-duty-scanner-data-sheet-en.pdf" muse_href="upload:U28286"/>
+    <asset filename="orbit-7120-orbitcg-7180-hands-free-scanner-data-sheet-en.pdf" muse_href="upload:U28294"/>
+    <asset filename="brochure_model_93pos.pdf" muse_href="upload:U28302"/>
+    <asset filename="cas-lp1000n-v20161110-e.pdf" muse_href="upload:U28316"/>
+    <asset filename="cas-pdii-brochure-e.pdf" muse_href="upload:U28318"/>
+    <paragraphStyle className="normal_text" uid="U49"/>
+    <paragraphStyle className="bodytext" uid="U11822"/>
+    <paragraphStyle className="heading3" uid="U11823"/>
+    <paragraphStyle className="heading2" uid="U11824"/>
+    <paragraphStyle className="footer1" uid="U11913"/>
+    <paragraphStyle className="heading1" uid="U11978"/>
+    <textLinkStyle className="ts-Default-Link-Style--copy" uid="U854"/>
+    <nestedListStyle className="nls-None" uid="U19570"/>
+  </site>
+  <renditions>
+    <rendition device="desktop">
+      <page name="Home" filename="index.html" muse_href="page:U65" master="U57">
+        <breakpoint uid="U19698" maxwidth="1180" minwidth="0" squishy="false"/>
+      </page>
+      <masterPage name="Red" master="U54" uid="U57">
+        <breakpoint uid="U19710" maxwidth="1180" minwidth="0" squishy="false"/>
+      </masterPage>
+      <masterPage name="None" master="null" uid="U54">
+        <breakpoint uid="U19681" maxwidth="1180" minwidth="0" squishy="false"/>
+      </masterPage>
+      <page name="Brochures" filename="brochures.html" muse_href="page:U27677" master="U57">
+        <breakpoint uid="U27457" maxwidth="1180" minwidth="0" squishy="false"/>
+      </page>
+    </rendition>
+    <rendition device="phone">
+      <page name="Home" filename="index.html" muse_href="page:U2761" master="U2753">
+        <breakpoint uid="U19712" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <masterPage name="Red" master="U2750" uid="U2753">
+        <breakpoint uid="U19692" maxwidth="380" minwidth="0" squishy="false"/>
+      </masterPage>
+      <masterPage name="None" master="null" uid="U2750">
+        <breakpoint uid="U19718" maxwidth="380" minwidth="0" squishy="false"/>
+      </masterPage>
+      <page name="Home2" filename="home2.html" muse_href="page:U2791" master="U5727">
+        <breakpoint uid="U19702" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <masterPage name="Blue" master="U2750" uid="U5727">
+        <breakpoint uid="U19703" maxwidth="380" minwidth="0" squishy="false"/>
+      </masterPage>
+      <page name="Home3" filename="home3.html" muse_href="page:U2815" master="U5781">
+        <breakpoint uid="U19700" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <masterPage name="Green" master="U2750" uid="U5781">
+        <breakpoint uid="U19706" maxwidth="380" minwidth="0" squishy="false"/>
+      </masterPage>
+      <page name="About" filename="about.html" muse_href="page:U6473" master="U2753">
+        <breakpoint uid="U19684" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Work" filename="work.html" muse_href="page:U6576" master="U2753">
+        <breakpoint uid="U19696" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Contact" filename="contact.html" muse_href="page:U6679" master="U2753">
+        <breakpoint uid="U19708" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="News" filename="news.html" muse_href="page:U6782" master="U2753">
+        <breakpoint uid="U19693" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="About2" filename="about2.html" muse_href="page:U7774" master="U5727">
+        <breakpoint uid="U19717" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Work2" filename="work2.html" muse_href="page:U7876" master="U5727">
+        <breakpoint uid="U19691" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Contact2" filename="contact2.html" muse_href="page:U7929" master="U5727">
+        <breakpoint uid="U19711" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="News2" filename="news2.html" muse_href="page:U8022" master="U5727">
+        <breakpoint uid="U19687" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="About3" filename="about3.html" muse_href="page:U8133" master="U5781">
+        <breakpoint uid="U19683" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Work3" filename="work3.html" muse_href="page:U8235" master="U5781">
+        <breakpoint uid="U19713" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="Contact3" filename="contact3.html" muse_href="page:U8288" master="U5781">
+        <breakpoint uid="U19689" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+      <page name="News3" filename="news3.html" muse_href="page:U8381" master="U5781">
+        <breakpoint uid="U19688" maxwidth="380" minwidth="0" squishy="false"/>
+      </page>
+    </rendition>
+  </renditions>
+</manifest>
